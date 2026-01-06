@@ -1,0 +1,404 @@
+2025-12-11 13:43:41 - INFO - Modo: Browsers separados (até 8 simultâneos)
+2025-12-11 13:43:45 - INFO - ✅ Nome da execução: costa
+2025-12-11 13:43:45 - INFO - ✅ 5 protocolo(s) válido(s) encontrado(s)
+2025-12-11 13:43:45 - INFO - 🚀 Modo: Browsers separados (layout em grade)
+2025-12-11 13:43:45 - INFO - 🚀 Iniciando: 5 protocolo(s)
+2025-12-11 13:43:45 - INFO -    Download anexos: OFF
+2025-12-11 13:43:45 - INFO -    Exportar histórico: ON
+2025-12-11 13:43:45 - INFO - 
+2025-12-11 13:43:45 - INFO - 🔢 Máximo de browsers simultâneos: 8
+2025-12-11 13:43:45 - INFO -    [1] CNPJ: 27289076001611 | Protocolo: 20251107-212028 → Grid (0,0)
+2025-12-11 13:43:45 - INFO -    [2] CNPJ: 27289076001379 | Protocolo: 20251107-212020 → Grid (0,1)
+2025-12-11 13:43:45 - INFO - [1611] Iniciando navegador Chrome...
+2025-12-11 13:43:45 - INFO -    [3] CNPJ: 27289076001530 | Protocolo: 20251107-212015 → Grid (0,2)
+2025-12-11 13:43:45 - INFO - [1379] Iniciando navegador Chrome...
+2025-12-11 13:43:45 - INFO - [1530] Iniciando navegador Chrome...
+2025-12-11 13:43:45 - INFO -    [4] CNPJ: 27289076001450 | Protocolo: 20251105-210382 → Grid (0,3)
+2025-12-11 13:43:45 - INFO - [1450] Iniciando navegador Chrome...
+2025-12-11 13:43:45 - INFO -    [5] CNPJ: 27289076001026 | Protocolo: 20251107-212025 → Grid (1,0)
+2025-12-11 13:43:45 - INFO - [1026] Iniciando navegador Chrome...
+2025-12-11 13:43:48 - INFO - [1611] Browser posicionado em grid (0,0): 0,0 (1256x675)
+2025-12-11 13:43:48 - INFO - [1611] 📡 Testando carregamento inicial...
+2025-12-11 13:43:48 - INFO - [1026] Browser posicionado em grid (1,0): 0,675 (1256x675)
+2025-12-11 13:43:48 - INFO - [1450] Browser posicionado em grid (0,3): 3768,0 (1256x675)
+2025-12-11 13:43:48 - INFO - [1530] Browser posicionado em grid (0,2): 2512,0 (1256x675)
+2025-12-11 13:43:48 - INFO - [1026] 📡 Testando carregamento inicial...
+2025-12-11 13:43:48 - INFO - [1530] 📡 Testando carregamento inicial...
+2025-12-11 13:43:48 - INFO - [1450] 📡 Testando carregamento inicial...
+2025-12-11 13:43:57 - INFO - [1379] Browser posicionado em grid (0,1): 1256,0 (1256x675)
+2025-12-11 13:43:57 - INFO - [1379] 📡 Testando carregamento inicial...
+2025-12-11 13:44:00 - INFO - [1026] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x6065c1bd038a <unknown>
+#1 0x6065c168ab0b <unknown>
+#2 0x6065c16dc5b4 <unknown>
+#3 0x6065c16dc7f1 <unknown>
+#4 0x6065c172b3e4 <unknown>
+#5 0x6065c1728748 <unknown>
+#6 0x6065c16ceaaf <unknown>
+#7 0x6065c16cf7b1 <unknown>
+#8 0x6065c1b9a0ef <unknown>
+#9 0x6065c1b9d1c2 <unknown>
+#10 0x6065c1b833a3 <unknown>
+#11 0x6065c1b9d997 <unknown>
+#12 0x6065c1b6cade <unknown>
+#13 0x6065c1bbe4e8 <unknown>
+#14 0x6065c1bbe704 <unknown>
+#15 0x6065c1bcf15c <unknown>
+#16 0x717bd7d27aa4 <unknown>
+#17 0x717bd7db4c6c <unknown>
+
+2025-12-11 13:44:00 - INFO - [1450] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x64987f32f38a <unknown>
+#1 0x64987ede9b0b <unknown>
+#2 0x64987ee3b5b4 <unknown>
+#3 0x64987ee3b7f1 <unknown>
+#4 0x64987ee8a3e4 <unknown>
+#5 0x64987ee87748 <unknown>
+#6 0x64987ee2daaf <unknown>
+#7 0x64987ee2e7b1 <unknown>
+#8 0x64987f2f90ef <unknown>
+#9 0x64987f2fc1c2 <unknown>
+#10 0x64987f2e23a3 <unknown>
+#11 0x64987f2fc997 <unknown>
+#12 0x64987f2cbade <unknown>
+#13 0x64987f31d4e8 <unknown>
+#14 0x64987f31d704 <unknown>
+#15 0x64987f32e15c <unknown>
+#16 0x7d66d5166aa4 <unknown>
+#17 0x7d66d51f3c6c <unknown>
+
+2025-12-11 13:44:00 - INFO - [1530] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x5d0f654f638a <unknown>
+#1 0x5d0f64fb0b0b <unknown>
+#2 0x5d0f650025b4 <unknown>
+#3 0x5d0f650027f1 <unknown>
+#4 0x5d0f650513e4 <unknown>
+#5 0x5d0f6504e748 <unknown>
+#6 0x5d0f64ff4aaf <unknown>
+#7 0x5d0f64ff57b1 <unknown>
+#8 0x5d0f654c00ef <unknown>
+#9 0x5d0f654c31c2 <unknown>
+#10 0x5d0f654a93a3 <unknown>
+#11 0x5d0f654c3997 <unknown>
+#12 0x5d0f65492ade <unknown>
+#13 0x5d0f654e44e8 <unknown>
+#14 0x5d0f654e4704 <unknown>
+#15 0x5d0f654f515c <unknown>
+#16 0x768892d3daa4 <unknown>
+#17 0x768892dcac6c <unknown>
+
+2025-12-11 13:44:00 - INFO - [1026] ⚠️ Falha ao abrir navegador (tentativa 1/3): Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:00 - INFO - [1450] ⚠️ Falha ao abrir navegador (tentativa 1/3): Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:00 - INFO - [1530] ⚠️ Falha ao abrir navegador (tentativa 1/3): Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:00 - INFO - [1611] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x5c7ad812e38a <unknown>
+#1 0x5c7ad7be8b0b <unknown>
+#2 0x5c7ad7c3a5b4 <unknown>
+#3 0x5c7ad7c3a7f1 <unknown>
+#4 0x5c7ad7c893e4 <unknown>
+#5 0x5c7ad7c86748 <unknown>
+#6 0x5c7ad7c2caaf <unknown>
+#7 0x5c7ad7c2d7b1 <unknown>
+#8 0x5c7ad80f80ef <unknown>
+#9 0x5c7ad80fb1c2 <unknown>
+#10 0x5c7ad80e13a3 <unknown>
+#11 0x5c7ad80fb997 <unknown>
+#12 0x5c7ad80caade <unknown>
+#13 0x5c7ad811c4e8 <unknown>
+#14 0x5c7ad811c704 <unknown>
+#15 0x5c7ad812d15c <unknown>
+#16 0x7c6bb795faa4 <unknown>
+#17 0x7c6bb79ecc6c <unknown>
+
+2025-12-11 13:44:00 - INFO - [1611] ⚠️ Falha ao abrir navegador (tentativa 1/3): Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:00 - INFO - [1530] 🔄 Tentativa 2/3 de abrir navegador...
+2025-12-11 13:44:00 - INFO - [1026] 🔄 Tentativa 2/3 de abrir navegador...
+2025-12-11 13:44:00 - INFO - [1611] 🔄 Tentativa 2/3 de abrir navegador...
+2025-12-11 13:44:00 - INFO - [1450] 🔄 Tentativa 2/3 de abrir navegador...
+2025-12-11 13:44:03 - INFO - [1026] Browser posicionado em grid (1,0): 0,675 (1256x675)
+2025-12-11 13:44:03 - INFO - [1026] 📡 Testando carregamento inicial...
+2025-12-11 13:44:03 - INFO - [1450] Browser posicionado em grid (0,3): 3768,0 (1256x675)
+2025-12-11 13:44:03 - INFO - [1450] 📡 Testando carregamento inicial...
+2025-12-11 13:44:03 - INFO - [1611] Browser posicionado em grid (0,0): 0,0 (1256x675)
+2025-12-11 13:44:03 - INFO - [1611] 📡 Testando carregamento inicial...
+2025-12-11 13:44:03 - INFO - [1530] Browser posicionado em grid (0,2): 2512,0 (1256x675)
+2025-12-11 13:44:03 - INFO - [1530] 📡 Testando carregamento inicial...
+2025-12-11 13:44:09 - INFO - [1379] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x59d510ec238a <unknown>
+#1 0x59d51097cb0b <unknown>
+#2 0x59d5109ce5b4 <unknown>
+#3 0x59d5109ce7f1 <unknown>
+#4 0x59d510a1d3e4 <unknown>
+#5 0x59d510a1a748 <unknown>
+#6 0x59d5109c0aaf <unknown>
+#7 0x59d5109c17b1 <unknown>
+#8 0x59d510e8c0ef <unknown>
+#9 0x59d510e8f1c2 <unknown>
+#10 0x59d510e753a3 <unknown>
+#11 0x59d510e8f997 <unknown>
+#12 0x59d510e5eade <unknown>
+#13 0x59d510eb04e8 <unknown>
+#14 0x59d510eb0704 <unknown>
+#15 0x59d510ec115c <unknown>
+#16 0x7c825d2b1aa4 <unknown>
+#17 0x7c825d33ec6c <unknown>
+
+2025-12-11 13:44:09 - INFO - [1379] ⚠️ Falha ao abrir navegador (tentativa 1/3): Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:09 - INFO - [1379] 🔄 Tentativa 2/3 de abrir navegador...
+2025-12-11 13:44:12 - INFO - [1379] Browser posicionado em grid (0,1): 1256,0 (1256x675)
+2025-12-11 13:44:12 - INFO - [1379] 📡 Testando carregamento inicial...
+2025-12-11 13:44:15 - INFO - [1026] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x60fd01be638a <unknown>
+#1 0x60fd016a0b0b <unknown>
+#2 0x60fd016f25b4 <unknown>
+#3 0x60fd016f27f1 <unknown>
+#4 0x60fd017413e4 <unknown>
+#5 0x60fd0173e748 <unknown>
+#6 0x60fd016e4aaf <unknown>
+#7 0x60fd016e57b1 <unknown>
+#8 0x60fd01bb00ef <unknown>
+#9 0x60fd01bb31c2 <unknown>
+#10 0x60fd01b993a3 <unknown>
+#11 0x60fd01bb3997 <unknown>
+#12 0x60fd01b82ade <unknown>
+#13 0x60fd01bd44e8 <unknown>
+#14 0x60fd01bd4704 <unknown>
+#15 0x60fd01be515c <unknown>
+#16 0x764817487aa4 <unknown>
+#17 0x764817514c6c <unknown>
+
+2025-12-11 13:44:15 - INFO - [1026] ⚠️ Falha ao abrir navegador (tentativa 2/3): Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:15 - INFO - [1450] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x621f6d4c938a <unknown>
+#1 0x621f6cf83b0b <unknown>
+#2 0x621f6cfd55b4 <unknown>
+#3 0x621f6cfd57f1 <unknown>
+#4 0x621f6d0243e4 <unknown>
+#5 0x621f6d021748 <unknown>
+#6 0x621f6cfc7aaf <unknown>
+#7 0x621f6cfc87b1 <unknown>
+#8 0x621f6d4930ef <unknown>
+#9 0x621f6d4961c2 <unknown>
+#10 0x621f6d47c3a3 <unknown>
+#11 0x621f6d496997 <unknown>
+#12 0x621f6d465ade <unknown>
+#13 0x621f6d4b74e8 <unknown>
+#14 0x621f6d4b7704 <unknown>
+#15 0x621f6d4c815c <unknown>
+#16 0x70603ccbcaa4 <unknown>
+#17 0x70603cd49c6c <unknown>
+
+2025-12-11 13:44:15 - INFO - [1450] ⚠️ Falha ao abrir navegador (tentativa 2/3): Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:15 - INFO - [1026] 🔄 Tentativa 3/3 de abrir navegador...
+2025-12-11 13:44:15 - INFO - [1450] 🔄 Tentativa 3/3 de abrir navegador...
+2025-12-11 13:44:15 - INFO - [1611] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x6126178c038a <unknown>
+#1 0x61261737ab0b <unknown>
+#2 0x6126173cc5b4 <unknown>
+#3 0x6126173cc7f1 <unknown>
+#4 0x61261741b3e4 <unknown>
+#5 0x612617418748 <unknown>
+#6 0x6126173beaaf <unknown>
+#7 0x6126173bf7b1 <unknown>
+#8 0x61261788a0ef <unknown>
+#9 0x61261788d1c2 <unknown>
+#10 0x6126178733a3 <unknown>
+#11 0x61261788d997 <unknown>
+#12 0x61261785cade <unknown>
+#13 0x6126178ae4e8 <unknown>
+#14 0x6126178ae704 <unknown>
+#15 0x6126178bf15c <unknown>
+#16 0x7593cac0daa4 <unknown>
+#17 0x7593cac9ac6c <unknown>
+
+2025-12-11 13:44:15 - INFO - [1611] ⚠️ Falha ao abrir navegador (tentativa 2/3): Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:15 - INFO - [1530] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x58e61be4f38a <unknown>
+#1 0x58e61b909b0b <unknown>
+#2 0x58e61b95b5b4 <unknown>
+#3 0x58e61b95b7f1 <unknown>
+#4 0x58e61b9aa3e4 <unknown>
+#5 0x58e61b9a7748 <unknown>
+#6 0x58e61b94daaf <unknown>
+#7 0x58e61b94e7b1 <unknown>
+#8 0x58e61be190ef <unknown>
+#9 0x58e61be1c1c2 <unknown>
+#10 0x58e61be023a3 <unknown>
+#11 0x58e61be1c997 <unknown>
+#12 0x58e61bdebade <unknown>
+#13 0x58e61be3d4e8 <unknown>
+#14 0x58e61be3d704 <unknown>
+#15 0x58e61be4e15c <unknown>
+#16 0x731e6ba46aa4 <unknown>
+#17 0x731e6bad3c6c <unknown>
+
+2025-12-11 13:44:15 - INFO - [1530] ⚠️ Falha ao abrir navegador (tentativa 2/3): Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:16 - INFO - [1611] 🔄 Tentativa 3/3 de abrir navegador...
+2025-12-11 13:44:16 - INFO - [1530] 🔄 Tentativa 3/3 de abrir navegador...
+2025-12-11 13:44:18 - INFO - [1026] Browser posicionado em grid (1,0): 0,675 (1256x675)
+2025-12-11 13:44:18 - INFO - [1026] 📡 Testando carregamento inicial...
+2025-12-11 13:44:19 - INFO - [1450] Browser posicionado em grid (0,3): 3768,0 (1256x675)
+2025-12-11 13:44:19 - INFO - [1450] 📡 Testando carregamento inicial...
+2025-12-11 13:44:19 - INFO - [1611] Browser posicionado em grid (0,0): 0,0 (1256x675)
+2025-12-11 13:44:19 - INFO - [1611] 📡 Testando carregamento inicial...
+2025-12-11 13:44:19 - INFO - [1530] Browser posicionado em grid (0,2): 2512,0 (1256x675)
+2025-12-11 13:44:19 - INFO - [1530] 📡 Testando carregamento inicial...
+2025-12-11 13:44:24 - INFO - [1379] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x63aec78d238a <unknown>
+#1 0x63aec738cb0b <unknown>
+#2 0x63aec73de5b4 <unknown>
+#3 0x63aec73de7f1 <unknown>
+#4 0x63aec742d3e4 <unknown>
+#5 0x63aec742a748 <unknown>
+#6 0x63aec73d0aaf <unknown>
+#7 0x63aec73d17b1 <unknown>
+#8 0x63aec789c0ef <unknown>
+#9 0x63aec789f1c2 <unknown>
+#10 0x63aec78853a3 <unknown>
+#11 0x63aec789f997 <unknown>
+#12 0x63aec786eade <unknown>
+#13 0x63aec78c04e8 <unknown>
+#14 0x63aec78c0704 <unknown>
+#15 0x63aec78d115c <unknown>
+#16 0x7d934b9e6aa4 <unknown>
+#17 0x7d934ba73c6c <unknown>
+
+2025-12-11 13:44:24 - INFO - [1379] ⚠️ Falha ao abrir navegador (tentativa 2/3): Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:24 - INFO - [1379] 🔄 Tentativa 3/3 de abrir navegador...
+2025-12-11 13:44:27 - INFO - [1379] Browser posicionado em grid (0,1): 1256,0 (1256x675)
+2025-12-11 13:44:27 - INFO - [1379] 📡 Testando carregamento inicial...
+2025-12-11 13:44:31 - INFO - [1026] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x5f4bcfde838a <unknown>
+#1 0x5f4bcf8a2b0b <unknown>
+#2 0x5f4bcf8f45b4 <unknown>
+#3 0x5f4bcf8f47f1 <unknown>
+#4 0x5f4bcf9433e4 <unknown>
+#5 0x5f4bcf940748 <unknown>
+#6 0x5f4bcf8e6aaf <unknown>
+#7 0x5f4bcf8e77b1 <unknown>
+#8 0x5f4bcfdb20ef <unknown>
+#9 0x5f4bcfdb51c2 <unknown>
+#10 0x5f4bcfd9b3a3 <unknown>
+#11 0x5f4bcfdb5997 <unknown>
+#12 0x5f4bcfd84ade <unknown>
+#13 0x5f4bcfdd64e8 <unknown>
+#14 0x5f4bcfdd6704 <unknown>
+#15 0x5f4bcfde715c <unknown>
+#16 0x7069fd393aa4 <unknown>
+#17 0x7069fd420c6c <unknown>
+
+2025-12-11 13:44:31 - INFO - [1026] ❌ Erro ao criar driver após 3 tentativas: Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:31 - INFO - [1026] ❌ Erro fatal no CNPJ 27289076001026: Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:31 - INFO -    ❌ CNPJ 27289076001026 | Protocolo 20251107-212025: falha
+2025-12-11 13:44:31 - INFO - [1450] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x5aa67c5d038a <unknown>
+#1 0x5aa67c08ab0b <unknown>
+#2 0x5aa67c0dc5b4 <unknown>
+#3 0x5aa67c0dc7f1 <unknown>
+#4 0x5aa67c12b3e4 <unknown>
+#5 0x5aa67c128748 <unknown>
+#6 0x5aa67c0ceaaf <unknown>
+#7 0x5aa67c0cf7b1 <unknown>
+#8 0x5aa67c59a0ef <unknown>
+#9 0x5aa67c59d1c2 <unknown>
+#10 0x5aa67c5833a3 <unknown>
+#11 0x5aa67c59d997 <unknown>
+#12 0x5aa67c56cade <unknown>
+#13 0x5aa67c5be4e8 <unknown>
+#14 0x5aa67c5be704 <unknown>
+#15 0x5aa67c5cf15c <unknown>
+#16 0x7fc312d3daa4 <unknown>
+#17 0x7fc312dcac6c <unknown>
+
+2025-12-11 13:44:31 - INFO - [1450] ❌ Erro ao criar driver após 3 tentativas: Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:31 - INFO - [1450] ❌ Erro fatal no CNPJ 27289076001450: Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:31 - INFO -    ❌ CNPJ 27289076001450 | Protocolo 20251105-210382: falha
+2025-12-11 13:44:31 - INFO - [1611] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x5664a841238a <unknown>
+#1 0x5664a7eccb0b <unknown>
+#2 0x5664a7f1e5b4 <unknown>
+#3 0x5664a7f1e7f1 <unknown>
+#4 0x5664a7f6d3e4 <unknown>
+#5 0x5664a7f6a748 <unknown>
+#6 0x5664a7f10aaf <unknown>
+#7 0x5664a7f117b1 <unknown>
+#8 0x5664a83dc0ef <unknown>
+#9 0x5664a83df1c2 <unknown>
+#10 0x5664a83c53a3 <unknown>
+#11 0x5664a83df997 <unknown>
+#12 0x5664a83aeade <unknown>
+#13 0x5664a84004e8 <unknown>
+#14 0x5664a8400704 <unknown>
+#15 0x5664a841115c <unknown>
+#16 0x7543f2278aa4 <unknown>
+#17 0x7543f2305c6c <unknown>
+
+2025-12-11 13:44:31 - INFO - [1530] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x653b8fc2f38a <unknown>
+#1 0x653b8f6e9b0b <unknown>
+#2 0x653b8f73b5b4 <unknown>
+#3 0x653b8f73b7f1 <unknown>
+#4 0x653b8f78a3e4 <unknown>
+#5 0x653b8f787748 <unknown>
+#6 0x653b8f72daaf <unknown>
+#7 0x653b8f72e7b1 <unknown>
+#8 0x653b8fbf90ef <unknown>
+#9 0x653b8fbfc1c2 <unknown>
+#10 0x653b8fbe23a3 <unknown>
+#11 0x653b8fbfc997 <unknown>
+#12 0x653b8fbcbade <unknown>
+#13 0x653b8fc1d4e8 <unknown>
+#14 0x653b8fc1d704 <unknown>
+#15 0x653b8fc2e15c <unknown>
+#16 0x7795fb093aa4 <unknown>
+#17 0x7795fb120c6c <unknown>
+
+2025-12-11 13:44:31 - INFO - [1611] ❌ Erro ao criar driver após 3 tentativas: Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:31 - INFO - [1530] ❌ Erro ao criar driver após 3 tentativas: Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:31 - INFO - [1611] ❌ Erro fatal no CNPJ 27289076001611: Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:31 - INFO - [1530] ❌ Erro fatal no CNPJ 27289076001530: Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:31 - INFO -    ❌ CNPJ 27289076001611 | Protocolo 20251107-212028: falha
+2025-12-11 13:44:31 - INFO -    ❌ CNPJ 27289076001530 | Protocolo 20251107-212015: falha
+2025-12-11 13:44:40 - INFO - [1379] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x5cdc689d738a <unknown>
+#1 0x5cdc68491b0b <unknown>
+#2 0x5cdc684e35b4 <unknown>
+#3 0x5cdc684e37f1 <unknown>
+#4 0x5cdc685323e4 <unknown>
+#5 0x5cdc6852f748 <unknown>
+#6 0x5cdc684d5aaf <unknown>
+#7 0x5cdc684d67b1 <unknown>
+#8 0x5cdc689a10ef <unknown>
+#9 0x5cdc689a41c2 <unknown>
+#10 0x5cdc6898a3a3 <unknown>
+#11 0x5cdc689a4997 <unknown>
+#12 0x5cdc68973ade <unknown>
+#13 0x5cdc689c54e8 <unknown>
+#14 0x5cdc689c5704 <unknown>
+#15 0x5cdc689d615c <unknown>
+#16 0x71f0df86aaa4 <unknown>
+#17 0x71f0df8f7c6c <unknown>
+
+2025-12-11 13:44:40 - INFO - [1379] ❌ Erro ao criar driver após 3 tentativas: Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:40 - INFO - [1379] ❌ Erro fatal no CNPJ 27289076001379: Browser abriu mas não conseguiu carregar a página
+2025-12-11 13:44:40 - INFO -    ❌ CNPJ 27289076001379 | Protocolo 20251107-212020: falha
+2025-12-11 13:44:40 - INFO - 🎉 Processamento completo!
+2025-12-11 13:44:40 - INFO -    Total: 5 | Sucesso: 0 | Falhas: 5
+2025-12-11 13:44:40 - INFO - 
+2025-12-11 13:44:40 - INFO - 💡 Navegadores permanecem abertos para inspeção
+2025-12-11 13:44:40 - INFO -    Feche as janelas do Chrome manualmente quando terminar

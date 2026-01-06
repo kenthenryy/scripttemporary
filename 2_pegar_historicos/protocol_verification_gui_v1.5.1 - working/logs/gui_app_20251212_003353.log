@@ -1,0 +1,158 @@
+2025-12-12 00:34:33 - INFO - Modo: Browsers separados (até 8 simultâneos)
+2025-12-12 00:34:33 - INFO - Modo: Abas agrupadas por CNPJ (1 browser por CNPJ)
+2025-12-12 00:34:34 - INFO - Modo: Browsers separados (até 8 simultâneos)
+2025-12-12 00:34:34 - INFO - Modo: Abas agrupadas por CNPJ (1 browser por CNPJ)
+2025-12-12 00:34:34 - INFO - Modo: Browsers separados (até 8 simultâneos)
+2025-12-12 00:34:36 - INFO - ✅ Nome da execução: drogaria_brasil
+2025-12-12 00:34:36 - INFO - ✅ 5 protocolo(s) válido(s) encontrado(s)
+2025-12-12 00:34:36 - INFO - 🚀 Modo: Browsers separados (layout em grade)
+2025-12-12 00:34:36 - INFO - 🚀 Iniciando: 5 protocolo(s)
+2025-12-12 00:34:36 - INFO -    Download anexos: OFF
+2025-12-12 00:34:36 - INFO -    Exportar histórico: ON
+2025-12-12 00:34:36 - INFO - 
+2025-12-12 00:34:36 - INFO - 🔢 Máximo de browsers simultâneos: 8
+2025-12-12 00:34:36 - INFO -    [1] CNPJ: 00372383000129 | Protocolo: 20240911-173385 → Grid (0,0)
+2025-12-12 00:34:36 - INFO -    [2] CNPJ: 00372383000129 | Protocolo: 20240913-174747 → Grid (0,1)
+2025-12-12 00:34:36 - INFO - [0129] Iniciando navegador Chrome...
+2025-12-12 00:34:36 - INFO -    [3] CNPJ: 00372383000129 | Protocolo: 20230814-185655 → Grid (0,2)
+2025-12-12 00:34:36 - INFO - [0129] Iniciando navegador Chrome...
+2025-12-12 00:34:36 - INFO -    [4] CNPJ: 00372383000129 | Protocolo: 20240913-174769 → Grid (0,3)
+2025-12-12 00:34:36 - INFO - [0129] Iniciando navegador Chrome...
+2025-12-12 00:34:36 - INFO - [0129] Iniciando navegador Chrome...
+2025-12-12 00:34:36 - INFO -    [5] CNPJ: 00372383000129 | Protocolo: 20240911-173363 → Grid (1,0)
+2025-12-12 00:34:36 - INFO - [0129] Iniciando navegador Chrome...
+2025-12-12 00:34:37 - INFO - [0129] Browser posicionado em grid (0,0): 0,0 (1256x675)
+2025-12-12 00:34:37 - INFO - [0129] 📡 Testando carregamento inicial...
+2025-12-12 00:34:37 - INFO - [0129] Browser posicionado em grid (0,1): 1256,0 (1256x675)
+2025-12-12 00:34:37 - INFO - [0129] 📡 Testando carregamento inicial...
+2025-12-12 00:34:37 - INFO - [0129] Browser posicionado em grid (0,2): 2512,0 (1256x675)
+2025-12-12 00:34:37 - INFO - [0129] 📡 Testando carregamento inicial...
+2025-12-12 00:34:37 - INFO - [0129] Browser posicionado em grid (0,3): 3768,0 (1256x675)
+2025-12-12 00:34:37 - INFO - [0129] 📡 Testando carregamento inicial...
+2025-12-12 00:34:37 - INFO - [0129] Browser posicionado em grid (1,0): 0,675 (1256x675)
+2025-12-12 00:34:37 - INFO - [0129] 📡 Testando carregamento inicial...
+2025-12-12 00:34:49 - INFO - [0129] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x5c14d5bb938a <unknown>
+#1 0x5c14d5673b0b <unknown>
+#2 0x5c14d56c55b4 <unknown>
+#3 0x5c14d56c57f1 <unknown>
+#4 0x5c14d57143e4 <unknown>
+#5 0x5c14d5711748 <unknown>
+#6 0x5c14d56b7aaf <unknown>
+#7 0x5c14d56b87b1 <unknown>
+#8 0x5c14d5b830ef <unknown>
+#9 0x5c14d5b861c2 <unknown>
+#10 0x5c14d5b6c3a3 <unknown>
+#11 0x5c14d5b86997 <unknown>
+#12 0x5c14d5b55ade <unknown>
+#13 0x5c14d5ba74e8 <unknown>
+#14 0x5c14d5ba7704 <unknown>
+#15 0x5c14d5bb815c <unknown>
+#16 0x7124ee717aa4 <unknown>
+#17 0x7124ee7a4c6c <unknown>
+
+2025-12-12 00:34:49 - INFO - [0129] ⚠️ Falha ao abrir navegador (tentativa 1/3): Browser abriu mas não conseguiu carregar a página
+2025-12-12 00:34:49 - INFO - [0129] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x608b3ec4438a <unknown>
+#1 0x608b3e6feb0b <unknown>
+#2 0x608b3e7505b4 <unknown>
+#3 0x608b3e7507f1 <unknown>
+#4 0x608b3e79f3e4 <unknown>
+#5 0x608b3e79c748 <unknown>
+#6 0x608b3e742aaf <unknown>
+#7 0x608b3e7437b1 <unknown>
+#8 0x608b3ec0e0ef <unknown>
+#9 0x608b3ec111c2 <unknown>
+#10 0x608b3ebf73a3 <unknown>
+#11 0x608b3ec11997 <unknown>
+#12 0x608b3ebe0ade <unknown>
+#13 0x608b3ec324e8 <unknown>
+#14 0x608b3ec32704 <unknown>
+#15 0x608b3ec4315c <unknown>
+#16 0x7ae467a8eaa4 <unknown>
+#17 0x7ae467b1bc6c <unknown>
+
+2025-12-12 00:34:49 - INFO - [0129] ⚠️ Falha ao abrir navegador (tentativa 1/3): Browser abriu mas não conseguiu carregar a página
+2025-12-12 00:34:49 - INFO - [0129] 🔄 Tentativa 2/3 de abrir navegador...
+2025-12-12 00:34:49 - INFO - [0129] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x63d64944c38a <unknown>
+#1 0x63d648f06b0b <unknown>
+#2 0x63d648f585b4 <unknown>
+#3 0x63d648f587f1 <unknown>
+#4 0x63d648fa73e4 <unknown>
+#5 0x63d648fa4748 <unknown>
+#6 0x63d648f4aaaf <unknown>
+#7 0x63d648f4b7b1 <unknown>
+#8 0x63d6494160ef <unknown>
+#9 0x63d6494191c2 <unknown>
+#10 0x63d6493ff3a3 <unknown>
+#11 0x63d649419997 <unknown>
+#12 0x63d6493e8ade <unknown>
+#13 0x63d64943a4e8 <unknown>
+#14 0x63d64943a704 <unknown>
+#15 0x63d64944b15c <unknown>
+#16 0x7d8c23a1caa4 <unknown>
+#17 0x7d8c23aa9c6c <unknown>
+
+2025-12-12 00:34:49 - INFO - [0129] ⚠️ Falha ao abrir navegador (tentativa 1/3): Browser abriu mas não conseguiu carregar a página
+2025-12-12 00:34:49 - INFO - [0129] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x61e0dfe0038a <unknown>
+#1 0x61e0df8bab0b <unknown>
+#2 0x61e0df90c5b4 <unknown>
+#3 0x61e0df90c7f1 <unknown>
+#4 0x61e0df95b3e4 <unknown>
+#5 0x61e0df958748 <unknown>
+#6 0x61e0df8feaaf <unknown>
+#7 0x61e0df8ff7b1 <unknown>
+#8 0x61e0dfdca0ef <unknown>
+#9 0x61e0dfdcd1c2 <unknown>
+#10 0x61e0dfdb33a3 <unknown>
+#11 0x61e0dfdcd997 <unknown>
+#12 0x61e0dfd9cade <unknown>
+#13 0x61e0dfdee4e8 <unknown>
+#14 0x61e0dfdee704 <unknown>
+#15 0x61e0dfdff15c <unknown>
+#16 0x7fdebbb36aa4 <unknown>
+#17 0x7fdebbbc3c6c <unknown>
+
+2025-12-12 00:34:49 - INFO - [0129] ⚠️ Falha ao abrir navegador (tentativa 1/3): Browser abriu mas não conseguiu carregar a página
+2025-12-12 00:34:49 - INFO - [0129] 🔄 Tentativa 2/3 de abrir navegador...
+2025-12-12 00:34:49 - INFO - [0129] 🔄 Tentativa 2/3 de abrir navegador...
+2025-12-12 00:34:50 - INFO - [0129] 🔄 Tentativa 2/3 de abrir navegador...
+2025-12-12 00:34:50 - INFO - [0129] ❌ Página não carregou corretamente: Message: 
+Stacktrace:
+#0 0x64d40109038a <unknown>
+#1 0x64d400b4ab0b <unknown>
+#2 0x64d400b9c5b4 <unknown>
+#3 0x64d400b9c7f1 <unknown>
+#4 0x64d400beb3e4 <unknown>
+#5 0x64d400be8748 <unknown>
+#6 0x64d400b8eaaf <unknown>
+#7 0x64d400b8f7b1 <unknown>
+#8 0x64d40105a0ef <unknown>
+#9 0x64d40105d1c2 <unknown>
+#10 0x64d4010433a3 <unknown>
+#11 0x64d40105d997 <unknown>
+#12 0x64d40102cade <unknown>
+#13 0x64d40107e4e8 <unknown>
+#14 0x64d40107e704 <unknown>
+#15 0x64d40108f15c <unknown>
+#16 0x7c3d3b723aa4 <unknown>
+#17 0x7c3d3b7b0c6c <unknown>
+
+2025-12-12 00:34:50 - INFO - [0129] ⚠️ Falha ao abrir navegador (tentativa 1/3): Browser abriu mas não conseguiu carregar a página
+2025-12-12 00:34:50 - INFO - [0129] 🔄 Tentativa 2/3 de abrir navegador...
+2025-12-12 00:34:52 - INFO - [0129] Browser posicionado em grid (0,0): 0,0 (1256x675)
+2025-12-12 00:34:52 - INFO - [0129] 📡 Testando carregamento inicial...
+2025-12-12 00:34:53 - INFO - [0129] Browser posicionado em grid (0,2): 2512,0 (1256x675)
+2025-12-12 00:34:53 - INFO - [0129] 📡 Testando carregamento inicial...
+2025-12-12 00:34:53 - INFO - [0129] Browser posicionado em grid (0,1): 1256,0 (1256x675)
+2025-12-12 00:34:53 - INFO - [0129] 📡 Testando carregamento inicial...
+2025-12-12 00:34:53 - INFO - [0129] Browser posicionado em grid (0,3): 3768,0 (1256x675)
+2025-12-12 00:34:53 - INFO - [0129] 📡 Testando carregamento inicial...
+2025-12-12 00:34:53 - INFO - [0129] Browser posicionado em grid (1,0): 0,675 (1256x675)
+2025-12-12 00:34:53 - INFO - [0129] 📡 Testando carregamento inicial...

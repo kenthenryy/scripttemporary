@@ -1,0 +1,11 @@
+Protocol Verification GUI
+Version: 1.5.1
+Release Date: 2025-12-10
+Python: 3.10+
+
+Changelog:
+- 🐛 BUG FIX CRÍTICO: Corrigido erro 'object has no attribute protocol'
+- 📁 Estrutura organizada: cnpj/{cnpj}/{protocol}/csv_originais/
+- 🗂️ Subpastas automáticas: csv_originais/, logs/, outros/
+- ✅ 100% dos downloads funcionando (v1.5.0 tinha bug crítico)
+- 🎯 Estrutura compatível com processamento posterior

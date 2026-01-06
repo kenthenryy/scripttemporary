@@ -1,0 +1,2123 @@
+2025-12-10 00:49:43 - INFO - Modo: Browsers separados (até 8 simultâneos)
+2025-12-10 00:49:50 - INFO - ✅ Nome da execução: jorlan
+2025-12-10 00:49:50 - INFO - ✅ 24 protocolo(s) válido(s) encontrado(s)
+2025-12-10 00:49:50 - INFO - 🚀 Modo: Browsers separados (layout em grade)
+2025-12-10 00:49:50 - INFO - 🚀 Iniciando: 24 protocolo(s)
+2025-12-10 00:49:50 - INFO -    Download anexos: ON
+2025-12-10 00:49:50 - INFO -    Exportar histórico: ON
+2025-12-10 00:49:50 - INFO - 
+2025-12-10 00:49:50 - INFO - 🔢 Máximo de browsers simultâneos: 20
+2025-12-10 00:49:50 - INFO -    [1] CNPJ: 00549675000194 | Protocolo: 20231226-273022 → Grid (0,0)
+2025-12-10 00:49:50 - INFO -    [2] CNPJ: 00549675000194 | Protocolo: 20231226-272978 → Grid (0,1)
+2025-12-10 00:49:50 - INFO - [0194] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO -    [3] CNPJ: 01542240000180 | Protocolo: 20231227-273516 → Grid (0,2)
+2025-12-10 00:49:50 - INFO - [0194] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO - [0180] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO -    [4] CNPJ: 13685709000110 | Protocolo: 20231227-273672 → Grid (0,3)
+2025-12-10 00:49:50 - INFO -    [5] CNPJ: 00549675000194 | Protocolo: 20231226-272985 → Grid (1,0)
+2025-12-10 00:49:50 - INFO - [0110] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO -    [6] CNPJ: 28975442000172 | Protocolo: 20231227-273612 → Grid (1,1)
+2025-12-10 00:49:50 - INFO - [0194] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO -    [7] CNPJ: 38035010000135 | Protocolo: 20231226-273171 → Grid (1,2)
+2025-12-10 00:49:50 - INFO - [0172] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO - [0135] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO -    [8] CNPJ: 38035010000135 | Protocolo: 20231226-273181 → Grid (1,3)
+2025-12-10 00:49:50 - INFO - [0135] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO -    [9] CNPJ: 01542240000180 | Protocolo: 20231227-273478 → Grid (0,0)
+2025-12-10 00:49:50 - INFO -    [10] CNPJ: 01542240000180 | Protocolo: 20231227-273505 → Grid (0,1)
+2025-12-10 00:49:50 - INFO - [0180] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO -    [11] CNPJ: 00549675000194 | Protocolo: 20231227-273401 → Grid (0,2)
+2025-12-10 00:49:50 - INFO - [0180] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO -    [12] CNPJ: 38035010000135 | Protocolo: 20231226-272927 → Grid (0,3)
+2025-12-10 00:49:50 - INFO - [0194] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO - [0135] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO -    [13] CNPJ: 00549675000194 | Protocolo: 20231227-273407 → Grid (1,0)
+2025-12-10 00:49:50 - INFO -    [14] CNPJ: 01542240000180 | Protocolo: 20231227-273473 → Grid (1,1)
+2025-12-10 00:49:50 - INFO - [0194] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO -    [15] CNPJ: 28975442000172 | Protocolo: 20231227-273788 → Grid (1,2)
+2025-12-10 00:49:50 - INFO - [0180] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO -    [16] CNPJ: 38035010000135 | Protocolo: 20231226-272917 → Grid (1,3)
+2025-12-10 00:49:50 - INFO - [0172] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO - [0135] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO -    [17] CNPJ: 38035010000135 | Protocolo: 20231226-273167 → Grid (0,0)
+2025-12-10 00:49:50 - INFO - [0135] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO -    [18] CNPJ: 00549675000194 | Protocolo: 20231227-273383 → Grid (0,1)
+2025-12-10 00:49:50 - INFO -    [19] CNPJ: 13685709000110 | Protocolo: 20231227-273680 → Grid (0,2)
+2025-12-10 00:49:50 - INFO - [0194] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO -    [20] CNPJ: 38035010000135 | Protocolo: 20231226-272932 → Grid (0,3)
+2025-12-10 00:49:50 - INFO - [0110] Iniciando navegador Chrome...
+2025-12-10 00:49:50 - INFO - [0135] Iniciando navegador Chrome...
+2025-12-10 00:49:52 - INFO - [0135] Browser posicionado em grid (1,3): 3768,675 (1256x675)
+2025-12-10 00:49:52 - INFO - [0180] Browser posicionado em grid (0,2): 2512,0 (1256x675)
+2025-12-10 00:49:52 - INFO - [0135] 📡 Testando carregamento inicial...
+2025-12-10 00:49:52 - INFO - [0180] 📡 Testando carregamento inicial...
+2025-12-10 00:49:52 - INFO - [0110] Browser posicionado em grid (0,2): 2512,0 (1256x675)
+2025-12-10 00:49:52 - INFO - [0110] 📡 Testando carregamento inicial...
+2025-12-10 00:49:52 - INFO - [0135] Browser posicionado em grid (0,0): 0,0 (1256x675)
+2025-12-10 00:49:52 - INFO - [0135] 📡 Testando carregamento inicial...
+2025-12-10 00:49:52 - INFO - [0135] Browser posicionado em grid (1,2): 2512,675 (1256x675)
+2025-12-10 00:49:52 - INFO - [0135] 📡 Testando carregamento inicial...
+2025-12-10 00:49:52 - INFO - [0135] Browser posicionado em grid (1,3): 3768,675 (1256x675)
+2025-12-10 00:49:52 - INFO - [0135] 📡 Testando carregamento inicial...
+2025-12-10 00:49:52 - INFO - [0110] Browser posicionado em grid (0,3): 3768,0 (1256x675)
+2025-12-10 00:49:52 - INFO - [0110] 📡 Testando carregamento inicial...
+2025-12-10 00:49:52 - INFO - [0194] Browser posicionado em grid (1,0): 0,675 (1256x675)
+2025-12-10 00:49:52 - INFO - [0194] 📡 Testando carregamento inicial...
+2025-12-10 00:49:53 - INFO - [0180] Browser posicionado em grid (0,1): 1256,0 (1256x675)
+2025-12-10 00:49:53 - INFO - [0180] 📡 Testando carregamento inicial...
+2025-12-10 00:49:53 - INFO - [0135] Browser posicionado em grid (0,3): 3768,0 (1256x675)
+2025-12-10 00:49:53 - INFO - [0135] 📡 Testando carregamento inicial...
+2025-12-10 00:49:53 - INFO - [0180] Browser posicionado em grid (0,0): 0,0 (1256x675)
+2025-12-10 00:49:53 - INFO - [0180] 📡 Testando carregamento inicial...
+2025-12-10 00:49:53 - INFO - [0180] Browser posicionado em grid (1,1): 1256,675 (1256x675)
+2025-12-10 00:49:53 - INFO - [0180] 📡 Testando carregamento inicial...
+2025-12-10 00:49:53 - INFO - [0194] Browser posicionado em grid (0,2): 2512,0 (1256x675)
+2025-12-10 00:49:53 - INFO - [0194] 📡 Testando carregamento inicial...
+2025-12-10 00:49:53 - INFO - [0194] Browser posicionado em grid (0,1): 1256,0 (1256x675)
+2025-12-10 00:49:53 - INFO - [0194] 📡 Testando carregamento inicial...
+2025-12-10 00:49:53 - INFO - [0172] Browser posicionado em grid (1,2): 2512,675 (1256x675)
+2025-12-10 00:49:53 - INFO - [0172] 📡 Testando carregamento inicial...
+2025-12-10 00:49:54 - INFO - [0194] Browser posicionado em grid (1,0): 0,675 (1256x675)
+2025-12-10 00:49:54 - INFO - [0194] 📡 Testando carregamento inicial...
+2025-12-10 00:49:54 - INFO - [0135] Browser posicionado em grid (0,3): 3768,0 (1256x675)
+2025-12-10 00:49:54 - INFO - [0135] 📡 Testando carregamento inicial...
+2025-12-10 00:49:54 - INFO - [0172] Browser posicionado em grid (1,1): 1256,675 (1256x675)
+2025-12-10 00:49:54 - INFO - [0194] Browser posicionado em grid (0,1): 1256,0 (1256x675)
+2025-12-10 00:49:54 - INFO - [0172] 📡 Testando carregamento inicial...
+2025-12-10 00:49:54 - INFO - [0194] 📡 Testando carregamento inicial...
+2025-12-10 00:49:54 - INFO - [0194] Browser posicionado em grid (0,0): 0,0 (1256x675)
+2025-12-10 00:49:54 - INFO - [0194] 📡 Testando carregamento inicial...
+2025-12-10 00:49:54 - INFO - [0180] ✅ Página carregada com sucesso
+2025-12-10 00:49:54 - INFO - [0180] ✅ Navegador configurado e testado!
+2025-12-10 00:49:54 - INFO - [0180] 🌐 Browser criado para CNPJ 01542240000180
+2025-12-10 00:49:54 - INFO - [0180] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:54 - INFO - [0180] 
+2025-12-10 00:49:54 - INFO - [0180] [Aba 1/1] Protocolo: 20231227-273516
+2025-12-10 00:49:54 - INFO - [0180] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:54 - INFO - [0135] ✅ Página carregada com sucesso
+2025-12-10 00:49:54 - INFO - [0135] ✅ Navegador configurado e testado!
+2025-12-10 00:49:54 - INFO - [0135] 🌐 Browser criado para CNPJ 38035010000135
+2025-12-10 00:49:54 - INFO - [0135] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:54 - INFO - [0135] 
+2025-12-10 00:49:54 - INFO - [0135] [Aba 1/1] Protocolo: 20231226-273181
+2025-12-10 00:49:54 - INFO - [0135] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:54 - INFO - [0135] ✅ Página carregada com sucesso
+2025-12-10 00:49:54 - INFO - [0135] ✅ Navegador configurado e testado!
+2025-12-10 00:49:54 - INFO - [0135] 🌐 Browser criado para CNPJ 38035010000135
+2025-12-10 00:49:54 - INFO - [0135] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:54 - INFO - [0135] ✅ Página carregada com sucesso
+2025-12-10 00:49:54 - INFO - [0135] 
+2025-12-10 00:49:54 - INFO - [0135] [Aba 1/1] Protocolo: 20231226-273171
+2025-12-10 00:49:54 - INFO - [0135] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:54 - INFO - [0135] ✅ Navegador configurado e testado!
+2025-12-10 00:49:54 - INFO - [0135] 🌐 Browser criado para CNPJ 38035010000135
+2025-12-10 00:49:54 - INFO - [0135] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:54 - INFO - [0135] 
+2025-12-10 00:49:54 - INFO - [0135] [Aba 1/1] Protocolo: 20231226-273167
+2025-12-10 00:49:54 - INFO - [0135] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:55 - INFO - [0110] ✅ Página carregada com sucesso
+2025-12-10 00:49:55 - INFO - [0110] ✅ Navegador configurado e testado!
+2025-12-10 00:49:55 - INFO - [0110] 🌐 Browser criado para CNPJ 13685709000110
+2025-12-10 00:49:55 - INFO - [0110] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:55 - INFO - [0110] 
+2025-12-10 00:49:55 - INFO - [0110] [Aba 1/1] Protocolo: 20231227-273672
+2025-12-10 00:49:55 - INFO - [0110] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:55 - INFO - [0135] ✅ Página carregada com sucesso
+2025-12-10 00:49:55 - INFO - [0135] ✅ Navegador configurado e testado!
+2025-12-10 00:49:55 - INFO - [0135] 🌐 Browser criado para CNPJ 38035010000135
+2025-12-10 00:49:55 - INFO - [0135] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:55 - INFO - [0135] 
+2025-12-10 00:49:55 - INFO - [0135] [Aba 1/1] Protocolo: 20231226-272917
+2025-12-10 00:49:55 - INFO - [0135] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:55 - INFO - [0194] ✅ Página carregada com sucesso
+2025-12-10 00:49:55 - INFO - [0194] ✅ Navegador configurado e testado!
+2025-12-10 00:49:55 - INFO - [0194] 🌐 Browser criado para CNPJ 00549675000194
+2025-12-10 00:49:55 - INFO - [0194] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:55 - INFO - [0194] 
+2025-12-10 00:49:55 - INFO - [0194] [Aba 1/1] Protocolo: 20231226-272985
+2025-12-10 00:49:55 - INFO - [0194] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:55 - INFO - [0110] ✅ Página carregada com sucesso
+2025-12-10 00:49:55 - INFO - [0110] ✅ Navegador configurado e testado!
+2025-12-10 00:49:55 - INFO - [0110] 🌐 Browser criado para CNPJ 13685709000110
+2025-12-10 00:49:55 - INFO - [0110] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:55 - INFO - [0110] 
+2025-12-10 00:49:55 - INFO - [0110] [Aba 1/1] Protocolo: 20231227-273680
+2025-12-10 00:49:55 - INFO - [0110] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:55 - INFO - [0180] ✅ Página carregada com sucesso
+2025-12-10 00:49:55 - INFO - [0180] ✅ Navegador configurado e testado!
+2025-12-10 00:49:55 - INFO - [0180] 🌐 Browser criado para CNPJ 01542240000180
+2025-12-10 00:49:55 - INFO - [0180] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:55 - INFO - [0180] 
+2025-12-10 00:49:55 - INFO - [0180] [Aba 1/1] Protocolo: 20231227-273505
+2025-12-10 00:49:55 - INFO - [0180] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:55 - INFO - [0180] ✅ Página carregada com sucesso
+2025-12-10 00:49:55 - INFO - [0135] ✅ Página carregada com sucesso
+2025-12-10 00:49:55 - INFO - [0180] ✅ Navegador configurado e testado!
+2025-12-10 00:49:55 - INFO - [0180] 🌐 Browser criado para CNPJ 01542240000180
+2025-12-10 00:49:55 - INFO - [0180] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:55 - INFO - [0180] 
+2025-12-10 00:49:55 - INFO - [0180] [Aba 1/1] Protocolo: 20231227-273478
+2025-12-10 00:49:55 - INFO - [0180] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:55 - INFO - [0135] ✅ Navegador configurado e testado!
+2025-12-10 00:49:55 - INFO - [0135] 🌐 Browser criado para CNPJ 38035010000135
+2025-12-10 00:49:55 - INFO - [0135] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:55 - INFO - [0135] 
+2025-12-10 00:49:55 - INFO - [0135] [Aba 1/1] Protocolo: 20231226-272927
+2025-12-10 00:49:55 - INFO - [0135] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:56 - INFO - [0180] ✅ Página carregada com sucesso
+2025-12-10 00:49:56 - INFO - [0180] ✅ Navegador configurado e testado!
+2025-12-10 00:49:56 - INFO - [0194] ✅ Página carregada com sucesso
+2025-12-10 00:49:56 - INFO - [0180] 🌐 Browser criado para CNPJ 01542240000180
+2025-12-10 00:49:56 - INFO - [0180] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:56 - INFO - [0180] 
+2025-12-10 00:49:56 - INFO - [0180] [Aba 1/1] Protocolo: 20231227-273473
+2025-12-10 00:49:56 - INFO - [0180] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:56 - INFO - [0194] ✅ Navegador configurado e testado!
+2025-12-10 00:49:56 - INFO - [0194] 🌐 Browser criado para CNPJ 00549675000194
+2025-12-10 00:49:56 - INFO - [0194] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:56 - INFO - [0194] 
+2025-12-10 00:49:56 - INFO - [0194] [Aba 1/1] Protocolo: 20231227-273401
+2025-12-10 00:49:56 - INFO - [0194] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:56 - INFO - [0194] ✅ Página carregada com sucesso
+2025-12-10 00:49:56 - INFO - [0194] ✅ Navegador configurado e testado!
+2025-12-10 00:49:56 - INFO - [0194] 🌐 Browser criado para CNPJ 00549675000194
+2025-12-10 00:49:56 - INFO - [0194] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:56 - INFO - [0194] 
+2025-12-10 00:49:56 - INFO - [0194] [Aba 1/1] Protocolo: 20231226-272978
+2025-12-10 00:49:56 - INFO - [0194] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:56 - INFO - [0172] ✅ Página carregada com sucesso
+2025-12-10 00:49:56 - INFO - [0172] ✅ Navegador configurado e testado!
+2025-12-10 00:49:56 - INFO - [0172] 🌐 Browser criado para CNPJ 28975442000172
+2025-12-10 00:49:56 - INFO - [0172] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:56 - INFO - [0172] 
+2025-12-10 00:49:56 - INFO - [0172] [Aba 1/1] Protocolo: 20231227-273788
+2025-12-10 00:49:56 - INFO - [0172] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:56 - INFO - [0180] Preenchendo formulário para protocolo 20231227-273516...
+2025-12-10 00:49:56 - INFO - [0180] 📝 Tentativa 1/5
+2025-12-10 00:49:56 - INFO - [0180] Aguardando página carregar...
+2025-12-10 00:49:56 - INFO - [0135] Preenchendo formulário para protocolo 20231226-273181...
+2025-12-10 00:49:56 - INFO - [0135] 📝 Tentativa 1/5
+2025-12-10 00:49:56 - INFO - [0135] Aguardando página carregar...
+2025-12-10 00:49:56 - INFO - [0135] ✅ Página carregada com sucesso
+2025-12-10 00:49:56 - INFO - [0135] ✅ Navegador configurado e testado!
+2025-12-10 00:49:56 - INFO - [0135] 🌐 Browser criado para CNPJ 38035010000135
+2025-12-10 00:49:56 - INFO - [0135] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:56 - INFO - [0135] 
+2025-12-10 00:49:56 - INFO - [0135] [Aba 1/1] Protocolo: 20231226-272932
+2025-12-10 00:49:56 - INFO - [0135] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:56 - INFO - [0172] ✅ Página carregada com sucesso
+2025-12-10 00:49:56 - INFO - [0194] ✅ Página carregada com sucesso
+2025-12-10 00:49:56 - INFO - [0194] ✅ Navegador configurado e testado!
+2025-12-10 00:49:56 - INFO - [0194] 🌐 Browser criado para CNPJ 00549675000194
+2025-12-10 00:49:56 - INFO - [0172] ✅ Navegador configurado e testado!
+2025-12-10 00:49:56 - INFO - [0194] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:56 - INFO - [0172] 🌐 Browser criado para CNPJ 28975442000172
+2025-12-10 00:49:56 - INFO - [0194] 
+2025-12-10 00:49:56 - INFO - [0172] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:56 - INFO - [0194] [Aba 1/1] Protocolo: 20231227-273383
+2025-12-10 00:49:56 - INFO - [0172] 
+2025-12-10 00:49:56 - INFO - [0172] [Aba 1/1] Protocolo: 20231227-273612
+2025-12-10 00:49:56 - INFO - [0194] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:56 - INFO - [0172] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:56 - INFO - [0194] ✅ Página carregada com sucesso
+2025-12-10 00:49:56 - INFO - [0194] ✅ Navegador configurado e testado!
+2025-12-10 00:49:56 - INFO - [0194] 🌐 Browser criado para CNPJ 00549675000194
+2025-12-10 00:49:56 - INFO - [0194] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:56 - INFO - [0194] 
+2025-12-10 00:49:56 - INFO - [0194] [Aba 1/1] Protocolo: 20231226-273022
+2025-12-10 00:49:56 - INFO - [0194] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:56 - INFO - [0135] Preenchendo formulário para protocolo 20231226-273171...
+2025-12-10 00:49:56 - INFO - [0135] 📝 Tentativa 1/5
+2025-12-10 00:49:56 - INFO - [0135] Aguardando página carregar...
+2025-12-10 00:49:56 - INFO - [0135] Preenchendo formulário para protocolo 20231226-273167...
+2025-12-10 00:49:56 - INFO - [0135] 📝 Tentativa 1/5
+2025-12-10 00:49:56 - INFO - [0135] Aguardando página carregar...
+2025-12-10 00:49:56 - INFO - [0194] ✅ Página carregada com sucesso
+2025-12-10 00:49:56 - INFO - [0194] ✅ Navegador configurado e testado!
+2025-12-10 00:49:56 - INFO - [0194] 🌐 Browser criado para CNPJ 00549675000194
+2025-12-10 00:49:56 - INFO - [0194] 📋 1 protocolo(s) para processar
+2025-12-10 00:49:56 - INFO - [0194] 
+2025-12-10 00:49:56 - INFO - [0194] [Aba 1/1] Protocolo: 20231227-273407
+2025-12-10 00:49:56 - INFO - [0194] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:49:57 - INFO - [0110] Preenchendo formulário para protocolo 20231227-273672...
+2025-12-10 00:49:57 - INFO - [0110] 📝 Tentativa 1/5
+2025-12-10 00:49:57 - INFO - [0110] Aguardando página carregar...
+2025-12-10 00:49:57 - INFO - [0135] Preenchendo formulário para protocolo 20231226-272917...
+2025-12-10 00:49:57 - INFO - [0135] 📝 Tentativa 1/5
+2025-12-10 00:49:57 - INFO - [0135] Aguardando página carregar...
+2025-12-10 00:49:57 - INFO - [0194] Preenchendo formulário para protocolo 20231226-272985...
+2025-12-10 00:49:57 - INFO - [0194] 📝 Tentativa 1/5
+2025-12-10 00:49:57 - INFO - [0194] Aguardando página carregar...
+2025-12-10 00:49:57 - INFO - [0110] Preenchendo formulário para protocolo 20231227-273680...
+2025-12-10 00:49:57 - INFO - [0110] 📝 Tentativa 1/5
+2025-12-10 00:49:57 - INFO - [0110] Aguardando página carregar...
+2025-12-10 00:49:57 - INFO - [0180] Preenchendo formulário para protocolo 20231227-273505...
+2025-12-10 00:49:57 - INFO - [0180] 📝 Tentativa 1/5
+2025-12-10 00:49:57 - INFO - [0180] Aguardando página carregar...
+2025-12-10 00:49:57 - INFO - [0180] Preenchendo formulário para protocolo 20231227-273478...
+2025-12-10 00:49:57 - INFO - [0180] 📝 Tentativa 1/5
+2025-12-10 00:49:57 - INFO - [0180] Aguardando página carregar...
+2025-12-10 00:49:57 - INFO - [0135] Preenchendo formulário para protocolo 20231226-272927...
+2025-12-10 00:49:57 - INFO - [0135] 📝 Tentativa 1/5
+2025-12-10 00:49:57 - INFO - [0135] Aguardando página carregar...
+2025-12-10 00:49:58 - INFO - [0180] Preenchendo formulário para protocolo 20231227-273473...
+2025-12-10 00:49:58 - INFO - [0180] 📝 Tentativa 1/5
+2025-12-10 00:49:58 - INFO - [0180] Aguardando página carregar...
+2025-12-10 00:49:58 - INFO - [0194] Preenchendo formulário para protocolo 20231227-273401...
+2025-12-10 00:49:58 - INFO - [0194] 📝 Tentativa 1/5
+2025-12-10 00:49:58 - INFO - [0194] Aguardando página carregar...
+2025-12-10 00:49:58 - INFO - [0194] Preenchendo formulário para protocolo 20231226-272978...
+2025-12-10 00:49:58 - INFO - [0194] 📝 Tentativa 1/5
+2025-12-10 00:49:58 - INFO - [0194] Aguardando página carregar...
+2025-12-10 00:49:58 - INFO - [0172] Preenchendo formulário para protocolo 20231227-273788...
+2025-12-10 00:49:58 - INFO - [0172] 📝 Tentativa 1/5
+2025-12-10 00:49:58 - INFO - [0172] Aguardando página carregar...
+2025-12-10 00:49:58 - INFO - [0180] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:49:58 - INFO - [0180]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:49:58 - INFO - [0180] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:49:58 - INFO - [0180] Preenchendo campo de protocolo...
+2025-12-10 00:49:58 - INFO - [0135] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:49:58 - INFO - [0135]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:49:58 - INFO - [0135] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:49:58 - INFO - [0135] Preenchendo campo de protocolo...
+2025-12-10 00:49:58 - INFO - [0135] Preenchendo formulário para protocolo 20231226-272932...
+2025-12-10 00:49:58 - INFO - [0135] 📝 Tentativa 1/5
+2025-12-10 00:49:58 - INFO - [0135] Aguardando página carregar...
+2025-12-10 00:49:58 - INFO - [0172] Preenchendo formulário para protocolo 20231227-273612...
+2025-12-10 00:49:58 - INFO - [0172] 📝 Tentativa 1/5
+2025-12-10 00:49:58 - INFO - [0172] Aguardando página carregar...
+2025-12-10 00:49:58 - INFO - [0194] Preenchendo formulário para protocolo 20231227-273383...
+2025-12-10 00:49:58 - INFO - [0194] 📝 Tentativa 1/5
+2025-12-10 00:49:58 - INFO - [0194] Aguardando página carregar...
+2025-12-10 00:49:58 - INFO - [0194] Preenchendo formulário para protocolo 20231226-273022...
+2025-12-10 00:49:58 - INFO - [0194] 📝 Tentativa 1/5
+2025-12-10 00:49:58 - INFO - [0194] Aguardando página carregar...
+2025-12-10 00:49:58 - INFO - [0135] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:49:58 - INFO - [0135]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:49:58 - INFO - [0135] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:49:58 - INFO - [0135] Preenchendo campo de protocolo...
+2025-12-10 00:49:58 - INFO - [0135] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:49:58 - INFO - [0135]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:49:58 - INFO - [0135] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:49:58 - INFO - [0135] Preenchendo campo de protocolo...
+2025-12-10 00:49:59 - INFO - [0194] Preenchendo formulário para protocolo 20231227-273407...
+2025-12-10 00:49:59 - INFO - [0194] 📝 Tentativa 1/5
+2025-12-10 00:49:59 - INFO - [0194] Aguardando página carregar...
+2025-12-10 00:49:59 - INFO - [0110] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:49:59 - INFO - [0110]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:49:59 - INFO - [0110] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:49:59 - INFO - [0110] Preenchendo campo de protocolo...
+2025-12-10 00:49:59 - INFO - [0135] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:49:59 - INFO - [0135]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:49:59 - INFO - [0135] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:49:59 - INFO - [0135] Preenchendo campo de protocolo...
+2025-12-10 00:49:59 - INFO - [0194] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:49:59 - INFO - [0194]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:49:59 - INFO - [0194] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:49:59 - INFO - [0194] Preenchendo campo de protocolo...
+2025-12-10 00:49:59 - INFO - [0110] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:49:59 - INFO - [0110]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:49:59 - INFO - [0180] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:49:59 - INFO - [0180]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:49:59 - INFO - [0180] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:49:59 - INFO - [0180] Preenchendo campo de protocolo...
+2025-12-10 00:49:59 - INFO - [0135] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:49:59 - INFO - [0180] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:49:59 - INFO - [0135]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:49:59 - INFO - [0180]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:49:59 - INFO - [0135] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:49:59 - INFO - [0180] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:49:59 - INFO - [0135] Preenchendo campo de protocolo...
+2025-12-10 00:49:59 - INFO - [0180] Preenchendo campo de protocolo...
+2025-12-10 00:49:59 - INFO - [0180] ✅ Protocolo preenchido
+2025-12-10 00:50:00 - INFO - [0135] ✅ Protocolo preenchido
+2025-12-10 00:50:00 - INFO - [0180] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:50:00 - INFO - [0180]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:50:00 - INFO - [0180] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:50:00 - INFO - [0180] Preenchendo campo de protocolo...
+2025-12-10 00:50:00 - INFO - [0194] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:50:00 - INFO - [0194]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:50:00 - INFO - [0194] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:50:00 - INFO - [0194] Preenchendo campo de protocolo...
+2025-12-10 00:50:00 - INFO - [0194] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:50:00 - INFO - [0194]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:50:00 - INFO - [0194] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:50:00 - INFO - [0194] Preenchendo campo de protocolo...
+2025-12-10 00:50:00 - INFO - [0135] ✅ Protocolo preenchido
+2025-12-10 00:50:00 - INFO - [0172] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:50:00 - INFO - [0172]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:50:00 - INFO - [0172] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:50:00 - INFO - [0172] Preenchendo campo de protocolo...
+2025-12-10 00:50:00 - INFO - [0135] ✅ Protocolo preenchido
+2025-12-10 00:50:00 - INFO - [0135] ✅ Protocolo preenchido
+2025-12-10 00:50:00 - INFO - [0110] ✅ Protocolo preenchido
+2025-12-10 00:50:00 - INFO - [0194] ✅ Protocolo preenchido
+2025-12-10 00:50:00 - INFO - [0180] Selecionando CNPJ...
+2025-12-10 00:50:00 - INFO - [0135] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:50:00 - INFO - [0135]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:50:00 - INFO - [0135] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:50:00 - INFO - [0135] Preenchendo campo de protocolo...
+2025-12-10 00:50:00 - INFO - [0135] Selecionando CNPJ...
+2025-12-10 00:50:00 - INFO - [0194] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:50:00 - INFO - [0172] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:50:00 - INFO - [0172]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:50:00 - INFO - [0194]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:50:00 - INFO - [0172] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:50:00 - INFO - [0194] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:50:00 - INFO - [0172] Preenchendo campo de protocolo...
+2025-12-10 00:50:00 - INFO - [0194] Preenchendo campo de protocolo...
+2025-12-10 00:50:00 - INFO - [0194] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:50:00 - INFO - [0194]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:50:00 - INFO - [0194] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:50:00 - INFO - [0194] Preenchendo campo de protocolo...
+2025-12-10 00:50:00 - INFO - [0135] Selecionando CNPJ...
+2025-12-10 00:50:00 - INFO - [0180] ✅ Protocolo preenchido
+2025-12-10 00:50:00 - INFO - [0135] Selecionando CNPJ...
+2025-12-10 00:50:01 - INFO - [0135] ✅ Protocolo preenchido
+2025-12-10 00:50:01 - INFO - [0194] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:50:01 - INFO - [0194]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:50:01 - INFO - [0194] Selecionando CNPJ...
+2025-12-10 00:50:01 - INFO - [0180] ✅ Protocolo preenchido
+2025-12-10 00:50:01 - INFO - [0180] ✅ CNPJ selecionado
+2025-12-10 00:50:01 - INFO - [0110] Selecionando CNPJ...
+2025-12-10 00:50:01 - INFO - [0135] ✅ CNPJ selecionado
+2025-12-10 00:50:01 - INFO - [0135] Selecionando CNPJ...
+2025-12-10 00:50:01 - INFO - [0194] ✅ Protocolo preenchido
+2025-12-10 00:50:01 - INFO - [0135] ✅ CNPJ selecionado
+2025-12-10 00:50:01 - INFO - [0135] ✅ CNPJ selecionado
+2025-12-10 00:50:01 - INFO - [0194] ✅ Protocolo preenchido
+2025-12-10 00:50:01 - INFO - [0194] ✅ CNPJ selecionado
+2025-12-10 00:50:01 - INFO - [0180] Selecionando CNPJ...
+2025-12-10 00:50:01 - INFO - [0180] ✅ Protocolo preenchido
+2025-12-10 00:50:01 - INFO - [0172] ✅ Protocolo preenchido
+2025-12-10 00:50:01 - INFO - [0110] ✅ CNPJ selecionado
+2025-12-10 00:50:01 - INFO - [0180] 📝 Usando CNPJ original: 01542240000180
+2025-12-10 00:50:01 - INFO - [0180] Selecionando CNPJ...
+2025-12-10 00:50:01 - INFO - [0135] ✅ CNPJ selecionado
+2025-12-10 00:50:01 - INFO - [0135] ✅ Protocolo preenchido
+2025-12-10 00:50:01 - INFO - [0135] Selecionando CNPJ...
+2025-12-10 00:50:02 - INFO - [0172] ✅ Protocolo preenchido
+2025-12-10 00:50:02 - INFO - [0194] ✅ Protocolo preenchido
+2025-12-10 00:50:02 - INFO - [0194] Selecionando CNPJ...
+2025-12-10 00:50:02 - INFO - [0180] ✅ CNPJ selecionado
+2025-12-10 00:50:02 - INFO - [0135] 📝 Usando CNPJ original: 38035010000135
+2025-12-10 00:50:02 - INFO - [0135] 📝 Usando CNPJ original: 38035010000135
+2025-12-10 00:50:02 - INFO - [0194] ✅ Protocolo preenchido
+2025-12-10 00:50:02 - INFO - [0135] 📝 Usando CNPJ original: 38035010000135
+2025-12-10 00:50:02 - INFO - [0194] Selecionando CNPJ...
+2025-12-10 00:50:02 - INFO - [0180] Selecionando CNPJ...
+2025-12-10 00:50:02 - INFO - [0172] Selecionando CNPJ...
+2025-12-10 00:50:02 - INFO - [0180] ✅ CNPJ selecionado
+2025-12-10 00:50:02 - INFO - [0194] 📝 Usando CNPJ original: 00549675000194
+2025-12-10 00:50:02 - INFO - [0194] ✅ CNPJ selecionado
+2025-12-10 00:50:02 - INFO - [0135] ✅ CNPJ selecionado
+2025-12-10 00:50:02 - INFO - [0110] 📝 Usando CNPJ original: 13685709000110
+2025-12-10 00:50:02 - INFO - [0180] 📝 Usando CNPJ original: 01542240000180
+2025-12-10 00:50:02 - INFO - [0180] ✅ CNPJ selecionado
+2025-12-10 00:50:02 - INFO - [0135] Selecionando CNPJ...
+2025-12-10 00:50:02 - INFO - [0172] Selecionando CNPJ...
+2025-12-10 00:50:02 - INFO - [0194] Selecionando CNPJ...
+2025-12-10 00:50:02 - INFO - [0194] Selecionando CNPJ...
+2025-12-10 00:50:02 - INFO - [0135] 📝 Usando CNPJ original: 38035010000135
+2025-12-10 00:50:02 - INFO - [0194] ✅ CNPJ selecionado
+2025-12-10 00:50:02 - INFO - [0180] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:02 - INFO - [0180] 📝 Usando CNPJ original: 01542240000180
+2025-12-10 00:50:03 - INFO - [0172] ✅ CNPJ selecionado
+2025-12-10 00:50:03 - INFO - [0135] ✅ CNPJ selecionado
+2025-12-10 00:50:03 - INFO - [0194] 📝 Usando CNPJ original: 00549675000194
+2025-12-10 00:50:03 - INFO - [0135] 📝 Usando CNPJ original: 38035010000135
+2025-12-10 00:50:03 - INFO - [0194] ✅ CNPJ selecionado
+2025-12-10 00:50:03 - INFO - [0194] ✅ CNPJ selecionado
+2025-12-10 00:50:03 - INFO - [0172] ✅ CNPJ selecionado
+2025-12-10 00:50:03 - INFO - [0135] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:03 - INFO - [0135] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:03 - INFO - [0180] 📝 Usando CNPJ original: 01542240000180
+2025-12-10 00:50:03 - INFO - [0135] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:03 - INFO - [0194] 📝 Usando CNPJ original: 00549675000194
+2025-12-10 00:50:03 - INFO - [0194] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:03 - INFO - [0172] 📝 Usando CNPJ original: 28975442000172
+2025-12-10 00:50:03 - INFO - [0135] 📝 Usando CNPJ original: 38035010000135
+2025-12-10 00:50:03 - INFO - [0180] Clicando em Consultar...
+2025-12-10 00:50:03 - INFO - [0194] 📝 Usando CNPJ original: 00549675000194
+2025-12-10 00:50:03 - INFO - [0110] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:04 - INFO - [0180] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:04 - INFO - [0194] 📝 Usando CNPJ original: 00549675000194
+2025-12-10 00:50:04 - INFO - [0135] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:04 - INFO - [0135] Clicando em Consultar...
+2025-12-10 00:50:04 - INFO - [0172] 📝 Usando CNPJ original: 28975442000172
+2025-12-10 00:50:04 - INFO - [0135] Clicando em Consultar...
+2025-12-10 00:50:04 - INFO - [0180] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:04 - INFO - [0180] Aguardando resultados...
+2025-12-10 00:50:04 - INFO - [0180] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:04 - INFO - [0194] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:04 - INFO - [0194] Clicando em Consultar...
+2025-12-10 00:50:04 - INFO - [0135] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:04 - INFO - [0135] Clicando em Consultar...
+2025-12-10 00:50:04 - INFO - [0110] Clicando em Consultar...
+2025-12-10 00:50:04 - INFO - [0180] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:04 - INFO - [0135] Aguardando resultados...
+2025-12-10 00:50:04 - INFO - [0135] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:04 - INFO - [0194] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:04 - INFO - [0135] Clicando em Consultar...
+2025-12-10 00:50:04 - INFO - [0135] Aguardando resultados...
+2025-12-10 00:50:04 - INFO - [0135] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:04 - INFO - [0194] Aguardando resultados...
+2025-12-10 00:50:04 - INFO - [0194] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:04 - INFO - [0180] Clicando em Consultar...
+2025-12-10 00:50:04 - INFO - [0172] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:04 - INFO - [0135] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:04 - INFO - [0135] Aguardando resultados...
+2025-12-10 00:50:04 - INFO - [0135] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:04 - INFO - [0180] Clicando em Consultar...
+2025-12-10 00:50:05 - INFO - [0110] Aguardando resultados...
+2025-12-10 00:50:05 - INFO - [0110] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:05 - INFO - [0135] Clicando em Consultar...
+2025-12-10 00:50:05 - INFO - [0194] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:05 - INFO - [0194] Clicando em Consultar...
+2025-12-10 00:50:05 - INFO - [0194] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:05 - INFO - [0180] Aguardando resultados...
+2025-12-10 00:50:05 - INFO - [0180] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:05 - INFO - [0194] Clicando em Consultar...
+2025-12-10 00:50:05 - INFO - [0180] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:05 - INFO - [0180] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:05 - INFO - [0180] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:05 - INFO - [0180] Aguardando resultados...
+2025-12-10 00:50:05 - INFO - [0180] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:05 - INFO - [0172] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:05 - INFO - [0135] Aguardando resultados...
+2025-12-10 00:50:05 - INFO - [0135] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:05 - INFO - [0135] Aguardando resultados...
+2025-12-10 00:50:05 - INFO - [0135] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:05 - INFO - [0180] Clicando em Consultar...
+2025-12-10 00:50:05 - INFO - [0135] Clicando em Consultar...
+2025-12-10 00:50:05 - INFO - [0135] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:05 - INFO - [0135] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:05 - INFO - [0135] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:05 - INFO - [0172] Clicando em Consultar...
+2025-12-10 00:50:05 - INFO - [0135] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:05 - INFO - [0135] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:05 - INFO - [0135] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:05 - INFO - [0194] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:05 - INFO - [0194] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:05 - INFO - [0194] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:05 - INFO - [0194] Aguardando resultados...
+2025-12-10 00:50:05 - INFO - [0194] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:05 - INFO - [0194] Clicando em Consultar...
+2025-12-10 00:50:05 - INFO - [0194] Aguardando resultados...
+2025-12-10 00:50:05 - INFO - [0194] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:05 - INFO - [0180] ✅ Modal aberto
+2025-12-10 00:50:05 - INFO - [0135] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:05 - INFO - [0135] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:05 - INFO - [0135] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:06 - INFO - [0110] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:06 - INFO - [0194] Clicando em Consultar...
+2025-12-10 00:50:06 - INFO - [0110] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:06 - INFO - [0110] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:06 - INFO - [0135] Aguardando resultados...
+2025-12-10 00:50:06 - INFO - [0135] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:06 - INFO - [0180] Aguardando resultados...
+2025-12-10 00:50:06 - INFO - [0180] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:06 - INFO - [0135] ✅ Modal aberto
+2025-12-10 00:50:06 - INFO - [0135] ✅ Modal aberto
+2025-12-10 00:50:06 - INFO - [0194] Aguardando resultados...
+2025-12-10 00:50:06 - INFO - [0194] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:06 - INFO - [0172] Clicando em Consultar...
+2025-12-10 00:50:06 - INFO - [0180] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:06 - INFO - [0180] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:06 - INFO - [0180] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:06 - INFO - [0180] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:06 - INFO - [0180] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:06 - INFO - [0180] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:06 - INFO - [0194] ✅ Modal aberto
+2025-12-10 00:50:06 - INFO - [0135] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:06 - INFO - [0172] Aguardando resultados...
+2025-12-10 00:50:06 - INFO - [0135] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:06 - INFO - [0172] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:06 - INFO - [0135] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:06 - INFO - [0194] Aguardando resultados...
+2025-12-10 00:50:06 - INFO - [0194] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:06 - INFO - [0135] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:06 - INFO - [0135] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:06 - INFO - [0135] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:06 - INFO - [0110] ✅ Modal aberto
+2025-12-10 00:50:06 - INFO - [0135] ✅ Modal aberto
+2025-12-10 00:50:06 - INFO - [0172] Aguardando resultados...
+2025-12-10 00:50:06 - INFO - [0172] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:06 - INFO - [0180] ✅ Modal aberto
+2025-12-10 00:50:06 - INFO - [0194] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:06 - INFO - [0194] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:06 - INFO - [0194] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:06 - INFO - [0180] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:06 - INFO - [0135] ✅ Modal aberto
+2025-12-10 00:50:06 - INFO - [0194] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:06 - INFO - [0194] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:06 - INFO - [0194] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:07 - INFO - [0180] ✅ Modal aberto
+2025-12-10 00:50:07 - INFO - [0135] ✅ Modal aberto
+2025-12-10 00:50:07 - INFO - [0135] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:07 - INFO - [0135] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:07 - INFO - [0135] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:07 - INFO - [0180] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:07 - INFO - [0180] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:07 - INFO - [0180] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:07 - INFO - [0135] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:07 - INFO - [0135] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:07 - INFO - [0194] ✅ Modal aberto
+2025-12-10 00:50:07 - INFO - [0194] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:07 - INFO - [0194] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:07 - INFO - [0194] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:07 - INFO - [0180] ✅ Rolagem concluída
+2025-12-10 00:50:07 - INFO - [0180] 📊 Extraindo histórico...
+2025-12-10 00:50:07 - INFO - [0194] ✅ Modal aberto
+2025-12-10 00:50:07 - INFO - [0194] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:07 - INFO - [0172] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:07 - INFO - [0172] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:07 - INFO - [0172] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:07 - INFO - [0194] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:07 - INFO - [0194] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:07 - INFO - [0194] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:07 - INFO - [0110] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:07 - INFO - [0180] ✅ 4 registros extraídos
+2025-12-10 00:50:07 - INFO - [0180] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_01542240000180_20231227-273516.csv
+2025-12-10 00:50:07 - INFO - [0180] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:07 - INFO - [0180] 🔍 Buscando anexos...
+2025-12-10 00:50:07 - INFO - [0180] 📄 Página 1...
+2025-12-10 00:50:07 - INFO - [0180]    Encontrados 30 anexo(s)
+2025-12-10 00:50:07 - INFO - [0180]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:07 - INFO - [0135] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:07 - INFO - [0194] ✅ CAPTCHA resolvido! (levou 6.6s, 14 verificações)
+2025-12-10 00:50:07 - INFO - [0194] Preenchendo campo de protocolo...
+2025-12-10 00:50:07 - INFO - [0180] ✅ Modal aberto
+2025-12-10 00:50:07 - INFO - [0135] ✅ Rolagem concluída
+2025-12-10 00:50:07 - INFO - [0135] 📊 Extraindo histórico...
+2025-12-10 00:50:07 - INFO - [0135] ✅ Modal aberto
+2025-12-10 00:50:07 - INFO - [0172] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:07 - INFO - [0172] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:07 - INFO - [0172] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:07 - INFO - [0135] ✅ Rolagem concluída
+2025-12-10 00:50:07 - INFO - [0135] 📊 Extraindo histórico...
+2025-12-10 00:50:07 - INFO - [0180] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:07 - INFO - [0194] ✅ Modal aberto
+2025-12-10 00:50:07 - INFO - [0135] ✅ 4 registros extraídos
+2025-12-10 00:50:07 - INFO - [0135] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_38035010000135_20231226-273171.csv
+2025-12-10 00:50:07 - INFO - [0135] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:07 - INFO - [0135] 🔍 Buscando anexos...
+2025-12-10 00:50:07 - INFO - [0135] 📄 Página 1...
+2025-12-10 00:50:07 - INFO - [0135]    Encontrados 36 anexo(s)
+2025-12-10 00:50:07 - INFO - [0135]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:07 - INFO - [0135] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:07 - INFO - [0135] ✅ 4 registros extraídos
+2025-12-10 00:50:07 - INFO - [0194] ✅ Rolagem concluída
+2025-12-10 00:50:07 - INFO - [0135] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_38035010000135_20231226-273167.csv
+2025-12-10 00:50:07 - INFO - [0194] 📊 Extraindo histórico...
+2025-12-10 00:50:07 - INFO - [0135] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:07 - INFO - [0135] 🔍 Buscando anexos...
+2025-12-10 00:50:07 - INFO - [0135] 📄 Página 1...
+2025-12-10 00:50:07 - INFO - [0135]    Encontrados 36 anexo(s)
+2025-12-10 00:50:07 - INFO - [0135]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:08 - INFO - [0180] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:08 - INFO - [0172] ✅ Modal aberto
+2025-12-10 00:50:08 - INFO - [0110] ✅ Rolagem concluída
+2025-12-10 00:50:08 - INFO - [0110] 📊 Extraindo histórico...
+2025-12-10 00:50:08 - INFO - [0194] ✅ 4 registros extraídos
+2025-12-10 00:50:08 - INFO - [0135] ✅ Rolagem concluída
+2025-12-10 00:50:08 - INFO - [0135] 📊 Extraindo histórico...
+2025-12-10 00:50:08 - INFO - [0194] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_00549675000194_20231226-272985.csv
+2025-12-10 00:50:08 - INFO - [0135] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:08 - INFO - [0194] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:08 - INFO - [0194] 🔍 Buscando anexos...
+2025-12-10 00:50:08 - INFO - [0194] 📄 Página 1...
+2025-12-10 00:50:08 - INFO - [0194]    Encontrados 36 anexo(s)
+2025-12-10 00:50:08 - INFO - [0194]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:08 - INFO - [0194] ✅ Modal aberto
+2025-12-10 00:50:08 - INFO - [0172] ✅ Modal aberto
+2025-12-10 00:50:08 - INFO - [0110] ✅ 4 registros extraídos
+2025-12-10 00:50:08 - INFO - [0110] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_13685709000110_20231227-273672.csv
+2025-12-10 00:50:08 - INFO - [0110] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:08 - INFO - [0110] 🔍 Buscando anexos...
+2025-12-10 00:50:08 - INFO - [0110] 📄 Página 1...
+2025-12-10 00:50:08 - INFO - [0110]    Encontrados 36 anexo(s)
+2025-12-10 00:50:08 - INFO - [0110]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:08 - INFO - [0135] ✅ 4 registros extraídos
+2025-12-10 00:50:08 - INFO - [0135] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_38035010000135_20231226-273181.csv
+2025-12-10 00:50:08 - INFO - [0135] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:08 - INFO - [0135] 🔍 Buscando anexos...
+2025-12-10 00:50:08 - INFO - [0135] 📄 Página 1...
+2025-12-10 00:50:08 - INFO - [0135]    Encontrados 36 anexo(s)
+2025-12-10 00:50:08 - INFO - [0135]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:08 - INFO - [0194] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:08 - INFO - [0180] ✅ Rolagem concluída
+2025-12-10 00:50:08 - INFO - [0180] 📊 Extraindo histórico...
+2025-12-10 00:50:08 - INFO - [0135] ✅ Rolagem concluída
+2025-12-10 00:50:08 - INFO - [0135] 📊 Extraindo histórico...
+2025-12-10 00:50:08 - INFO - [0194] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:08 - INFO - [0180] ✅ 4 registros extraídos
+2025-12-10 00:50:08 - INFO - [0180] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_01542240000180_20231227-273478.csv
+2025-12-10 00:50:08 - INFO - [0180] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:08 - INFO - [0180] 🔍 Buscando anexos...
+2025-12-10 00:50:08 - INFO - [0180] 📄 Página 1...
+2025-12-10 00:50:08 - INFO - [0180]    Nenhum anexo encontrado nesta página
+2025-12-10 00:50:08 - INFO - [0180] ✅ Download concluído: 0 sucesso, 0 falhas, 1 página(s)
+2025-12-10 00:50:08 - INFO - [0180] ✅ Protocolo 20231227-273478 concluído com sucesso!
+2025-12-10 00:50:08 - INFO - [0180] 
+2025-12-10 00:50:08 - INFO - [0180] 🎉 CNPJ 01542240000180 concluído!
+2025-12-10 00:50:08 - INFO - [0180]    Sucesso: 1/1
+2025-12-10 00:50:08 - INFO - [0180]    Falhas: 0/1
+2025-12-10 00:50:08 - INFO - [0180]    1 aba(s) abertas no browser
+2025-12-10 00:50:08 - INFO - [0180] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:08 - INFO -    ✅ CNPJ 01542240000180 | Protocolo 20231227-273478: sucesso
+2025-12-10 00:50:08 - INFO - [0135] ✅ 4 registros extraídos
+2025-12-10 00:50:08 - INFO - [0180] ✅ Rolagem concluída
+2025-12-10 00:50:08 - INFO - [0180] 📊 Extraindo histórico...
+2025-12-10 00:50:08 - INFO - [0135] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_38035010000135_20231226-272917.csv
+2025-12-10 00:50:08 - INFO - [0135] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:08 - INFO - [0135] 🔍 Buscando anexos...
+2025-12-10 00:50:08 - INFO - [0135] 📄 Página 1...
+2025-12-10 00:50:08 - INFO - [0135]    Encontrados 36 anexo(s)
+2025-12-10 00:50:08 - INFO - [0135]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:08 - INFO - [0180]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:08 - INFO - [0180] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:08 - INFO - [0135] ✅ Rolagem concluída
+2025-12-10 00:50:08 - INFO - [0135] 📊 Extraindo histórico...
+2025-12-10 00:50:08 - INFO - [0180] ✅ 4 registros extraídos
+2025-12-10 00:50:08 - INFO - [0180] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_01542240000180_20231227-273505.csv
+2025-12-10 00:50:08 - INFO - [0180] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:08 - INFO - [0180] 🔍 Buscando anexos...
+2025-12-10 00:50:08 - INFO - [0180] 📄 Página 1...
+2025-12-10 00:50:08 - INFO - [0180]    Encontrados 36 anexo(s)
+2025-12-10 00:50:08 - INFO - [0180]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:08 - INFO - [0135] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:08 - INFO - [0194] ✅ Protocolo preenchido
+2025-12-10 00:50:08 - INFO - [0135] ✅ 4 registros extraídos
+2025-12-10 00:50:08 - INFO - [0135] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_38035010000135_20231226-272927.csv
+2025-12-10 00:50:08 - INFO - [0135] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:08 - INFO - [0135] 🔍 Buscando anexos...
+2025-12-10 00:50:08 - INFO - [0135] 📄 Página 1...
+2025-12-10 00:50:08 - INFO - [0135]    Encontrados 36 anexo(s)
+2025-12-10 00:50:08 - INFO - [0135]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:08 - INFO - [0194] ✅ Rolagem concluída
+2025-12-10 00:50:08 - INFO - [0194] 📊 Extraindo histórico...
+2025-12-10 00:50:08 - INFO - [0194] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:08 - INFO - [0110]    Ainda aguardando... (10s decorridos)
+2025-12-10 00:50:08 - INFO - [0135]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:08 - INFO - [0194] ✅ Rolagem concluída
+2025-12-10 00:50:08 - INFO - [0194] 📊 Extraindo histórico...
+2025-12-10 00:50:08 - INFO - [0194] ✅ 4 registros extraídos
+2025-12-10 00:50:08 - INFO - [0194] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_00549675000194_20231227-273401.csv
+2025-12-10 00:50:08 - INFO - [0194] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:08 - INFO - [0194] 🔍 Buscando anexos...
+2025-12-10 00:50:08 - INFO - [0194] 📄 Página 1...
+2025-12-10 00:50:08 - INFO - [0194]    Encontrados 36 anexo(s)
+2025-12-10 00:50:08 - INFO - [0194]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:08 - INFO - [0135]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0172] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:09 - INFO - [0194] ✅ 4 registros extraídos
+2025-12-10 00:50:09 - INFO - [0194] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_00549675000194_20231226-272978.csv
+2025-12-10 00:50:09 - INFO - [0194] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:09 - INFO - [0194] 🔍 Buscando anexos...
+2025-12-10 00:50:09 - INFO - [0194] 📄 Página 1...
+2025-12-10 00:50:09 - INFO - [0194]    Encontrados 36 anexo(s)
+2025-12-10 00:50:09 - INFO - [0194]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0180] ✅ Rolagem concluída
+2025-12-10 00:50:09 - INFO - [0180] 📊 Extraindo histórico...
+2025-12-10 00:50:09 - INFO - [0194]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0194] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:09 - INFO - [0172] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:09 - INFO - [0135] ✅ Rolagem concluída
+2025-12-10 00:50:09 - INFO - [0135] 📊 Extraindo histórico...
+2025-12-10 00:50:09 - INFO - [0110]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0180] ✅ 4 registros extraídos
+2025-12-10 00:50:09 - INFO - [0180] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_01542240000180_20231227-273473.csv
+2025-12-10 00:50:09 - INFO - [0180] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:09 - INFO - [0180] 🔍 Buscando anexos...
+2025-12-10 00:50:09 - INFO - [0180] 📄 Página 1...
+2025-12-10 00:50:09 - INFO - [0180]    Encontrados 36 anexo(s)
+2025-12-10 00:50:09 - INFO - [0180]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0135]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0194] ✅ Rolagem concluída
+2025-12-10 00:50:09 - INFO - [0194] 📊 Extraindo histórico...
+2025-12-10 00:50:09 - INFO - [0135] ✅ 4 registros extraídos
+2025-12-10 00:50:09 - INFO - [0135] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_38035010000135_20231226-272932.csv
+2025-12-10 00:50:09 - INFO - [0135] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:09 - INFO - [0135] 🔍 Buscando anexos...
+2025-12-10 00:50:09 - INFO - [0135] 📄 Página 1...
+2025-12-10 00:50:09 - INFO - [0135]    Encontrados 36 anexo(s)
+2025-12-10 00:50:09 - INFO - [0135]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0194] ✅ 4 registros extraídos
+2025-12-10 00:50:09 - INFO - [0194] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_00549675000194_20231227-273383.csv
+2025-12-10 00:50:09 - INFO - [0194] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:09 - INFO - [0194] 🔍 Buscando anexos...
+2025-12-10 00:50:09 - INFO - [0194] 📄 Página 1...
+2025-12-10 00:50:09 - INFO - [0194]    Encontrados 33 anexo(s)
+2025-12-10 00:50:09 - INFO - [0194]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0172] ✅ Rolagem concluída
+2025-12-10 00:50:09 - INFO - [0172] 📊 Extraindo histórico...
+2025-12-10 00:50:09 - INFO - [0135]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0180]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0194] ✅ Rolagem concluída
+2025-12-10 00:50:09 - INFO - [0194] 📊 Extraindo histórico...
+2025-12-10 00:50:09 - INFO - [0172] ✅ 4 registros extraídos
+2025-12-10 00:50:09 - INFO - [0172] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_28975442000172_20231227-273788.csv
+2025-12-10 00:50:09 - INFO - [0172] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:09 - INFO - [0172] 🔍 Buscando anexos...
+2025-12-10 00:50:09 - INFO - [0172] 📄 Página 1...
+2025-12-10 00:50:09 - INFO - [0172]    Encontrados 24 anexo(s)
+2025-12-10 00:50:09 - INFO - [0172]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0194] Selecionando CNPJ...
+2025-12-10 00:50:09 - INFO - [0172] ✅ Rolagem concluída
+2025-12-10 00:50:09 - INFO - [0172] 📊 Extraindo histórico...
+2025-12-10 00:50:09 - INFO - [0180]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0135]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0180] 📥 Iniciando download: 201805_01542240000423_0101.csv
+2025-12-10 00:50:09 - INFO - [0194] ✅ 4 registros extraídos
+2025-12-10 00:50:09 - INFO - [0194] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_00549675000194_20231226-273022.csv
+2025-12-10 00:50:09 - INFO - [0194] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:09 - INFO - [0194] 🔍 Buscando anexos...
+2025-12-10 00:50:09 - INFO - [0194] 📄 Página 1...
+2025-12-10 00:50:09 - INFO - [0194]    Encontrados 36 anexo(s)
+2025-12-10 00:50:09 - INFO - [0194]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0172] ✅ 4 registros extraídos
+2025-12-10 00:50:09 - INFO - [0172] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_28975442000172_20231227-273612.csv
+2025-12-10 00:50:09 - INFO - [0172] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:09 - INFO - [0172] 🔍 Buscando anexos...
+2025-12-10 00:50:09 - INFO - [0172] 📄 Página 1...
+2025-12-10 00:50:09 - INFO - [0172]    Encontrados 36 anexo(s)
+2025-12-10 00:50:09 - INFO - [0172]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0135]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0194]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:09 - INFO - [0135]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:10 - INFO - [0194]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:10 - INFO - [0135] 📥 Iniciando download: 201901_38035010000216_0101.csv
+2025-12-10 00:50:10 - INFO - [0194]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:10 - INFO - [0194] ✅ CNPJ selecionado
+2025-12-10 00:50:10 - INFO - [0135] 📥 Iniciando download: 201801_38035010000216_0101.csv
+2025-12-10 00:50:10 - INFO - [0110]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:10 - INFO - [0180]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:10 - INFO - [0135]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:10 - INFO - [0194] 📥 Iniciando download: 201901_00549675000194_0101.csv
+2025-12-10 00:50:10 - INFO - [0135]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:10 - INFO - [0110] 📥 Iniciando download: 201801_13685709000110_0101.csv
+2025-12-10 00:50:10 - INFO - [0135] 📥 Iniciando download: 202001_38035010000216_0101.csv
+2025-12-10 00:50:10 - INFO - [0194]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:10 - INFO - [0135]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:10 - INFO - [0172]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:10 - INFO - [0180]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:10 - INFO - [0194] 📝 Usando CNPJ original: 00549675000194
+2025-12-10 00:50:10 - INFO - [0135] 📥 Iniciando download: 201801_38035010000135_0101.csv
+2025-12-10 00:50:10 - INFO - [0135]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:10 - INFO - [0194]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:10 - INFO - [0172]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:10 - INFO - [0172] 📥 Iniciando download: 201807_28975442000253_0101.csv
+2025-12-10 00:50:10 - INFO - [0180] 📥 Iniciando download: 201901_01542240000423_0101.csv
+2025-12-10 00:50:10 - INFO - [0194]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:11 - INFO - [0135] 📥 Iniciando download: 201801_38035010000135_0101.csv
+2025-12-10 00:50:11 - INFO - [0194]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:11 - INFO - [0194] 📥 Iniciando download: 201905_00549675000518_0101.csv
+2025-12-10 00:50:11 - INFO - [0180]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:11 - INFO - [0194] 📥 Iniciando download: 201803_00549675000194_0101.csv
+2025-12-10 00:50:11 - INFO - [0135]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:11 - INFO - [0180] 📥 Iniciando download: 201801_01542240000342_0101.csv
+2025-12-10 00:50:11 - INFO - [0194]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:11 - INFO - [0135] 📥 Iniciando download: 201901_38035010000135_0101.csv
+2025-12-10 00:50:11 - INFO - [0194] 📥 Iniciando download: 201804_00549675000518_0101.csv
+2025-12-10 00:50:11 - INFO - [0180]    ✅ Download completo: 201805_01542240000423_0101.csv (549 bytes, 1.5s)
+2025-12-10 00:50:11 - INFO - [0180]    ✅ Movido: 201805_01542240000423_0101.csv
+2025-12-10 00:50:11 - INFO - [0194]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:11 - INFO - [0172]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:12 - INFO - [0194] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:12 - INFO - [0180] 📥 Iniciando download: 201806_01542240000423_0101.csv
+2025-12-10 00:50:12 - INFO - [0194] 📥 Iniciando download: 201807_00549675000194_0101.csv
+2025-12-10 00:50:12 - INFO - [0172] 📥 Iniciando download: 201901_28975442000172_0101.csv
+2025-12-10 00:50:12 - INFO - [0135]    ✅ Download completo: 201901_38035010000216_0101.csv (14989 bytes, 1.5s)
+2025-12-10 00:50:12 - INFO - [0135]    ✅ Movido: 201901_38035010000216_0101.csv
+2025-12-10 00:50:12 - INFO - [0135]    ✅ Download completo: 201801_38035010000216_0101.csv (9032 bytes, 1.5s)
+2025-12-10 00:50:12 - INFO - [0135]    ✅ Movido: 201801_38035010000216_0101.csv
+2025-12-10 00:50:12 - INFO - [0135] 📥 Iniciando download: 201902_38035010000216_0101.csv
+2025-12-10 00:50:12 - INFO - [0194]    ✅ Download completo: 201901_00549675000194_0101.csv (9677 bytes, 1.5s)
+2025-12-10 00:50:12 - INFO - [0194]    ✅ Movido: 201901_00549675000194_0101.csv
+2025-12-10 00:50:12 - INFO - [0135] 📥 Iniciando download: 201802_38035010000216_0101.csv
+2025-12-10 00:50:12 - INFO - [0110]    ✅ Download completo: 201801_13685709000110_0101.csv (3891 bytes, 1.5s)
+2025-12-10 00:50:12 - INFO - [0110]    ✅ Movido: 201801_13685709000110_0101.csv
+2025-12-10 00:50:12 - INFO - [0135]    ✅ Download completo: 202001_38035010000216_0101.csv (22432 bytes, 1.5s)
+2025-12-10 00:50:12 - INFO - [0135]    ✅ Movido: 202001_38035010000216_0101.csv
+2025-12-10 00:50:12 - INFO - [0194] 📥 Iniciando download: 201902_00549675000194_0101.csv
+2025-12-10 00:50:12 - INFO - [0110] 📥 Iniciando download: 201802_13685709000110_0101.csv
+2025-12-10 00:50:12 - INFO - [0135] 📥 Iniciando download: 202002_38035010000216_0101.csv
+2025-12-10 00:50:12 - INFO - [0194] Clicando em Consultar...
+2025-12-10 00:50:12 - INFO - [0135]    ✅ Download completo: 201801_38035010000135_0101.csv (76532 bytes, 1.5s)
+2025-12-10 00:50:12 - INFO - [0135]    ✅ Movido: 201801_38035010000135_0101.csv
+2025-12-10 00:50:13 - INFO - [0172]    ✅ Download completo: 201807_28975442000253_0101.csv (3174 bytes, 1.5s)
+2025-12-10 00:50:13 - INFO - [0172]    ✅ Movido: 201807_28975442000253_0101.csv
+2025-12-10 00:50:13 - INFO - [0180]    ✅ Download completo: 201901_01542240000423_0101.csv (12698 bytes, 1.5s)
+2025-12-10 00:50:13 - INFO - [0180]    ✅ Movido: 201901_01542240000423_0101.csv
+2025-12-10 00:50:13 - INFO - [0135] 📥 Iniciando download: 201802_38035010000135_0101.csv
+2025-12-10 00:50:13 - INFO - [0172] 📥 Iniciando download: 201808_28975442000253_0101.csv
+2025-12-10 00:50:13 - INFO - [0194]    ✅ Download completo: 201905_00549675000518_0101.csv (3918 bytes, 1.5s)
+2025-12-10 00:50:13 - INFO - [0194]    ✅ Movido: 201905_00549675000518_0101.csv
+2025-12-10 00:50:13 - INFO - [0180] 📥 Iniciando download: 201902_01542240000423_0101.csv
+2025-12-10 00:50:13 - INFO - [0194]    ✅ Download completo: 201803_00549675000194_0101.csv (34561 bytes, 1.5s)
+2025-12-10 00:50:13 - INFO - [0194]    ✅ Movido: 201803_00549675000194_0101.csv
+2025-12-10 00:50:13 - INFO - [0194] Aguardando resultados...
+2025-12-10 00:50:13 - INFO - [0194] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:13 - INFO - [0194] 📥 Iniciando download: 201903_00549675000518_0101.csv
+2025-12-10 00:50:13 - INFO - [0180]    ✅ Download completo: 201801_01542240000342_0101.csv (13580 bytes, 1.5s)
+2025-12-10 00:50:13 - INFO - [0180]    ✅ Movido: 201801_01542240000342_0101.csv
+2025-12-10 00:50:13 - INFO - [0194] 📥 Iniciando download: 201804_00549675000194_0101.csv
+2025-12-10 00:50:13 - INFO - [0135]    ✅ Download completo: 201901_38035010000135_0101.csv (29424 bytes, 1.5s)
+2025-12-10 00:50:13 - INFO - [0135]    ✅ Movido: 201901_38035010000135_0101.csv
+2025-12-10 00:50:13 - INFO - [0194]    ✅ Download completo: 201804_00549675000518_0101.csv (3209 bytes, 1.5s)
+2025-12-10 00:50:13 - INFO - [0194]    ✅ Movido: 201804_00549675000518_0101.csv
+2025-12-10 00:50:13 - INFO - [0180] 📥 Iniciando download: 201802_01542240000342_0101.csv
+2025-12-10 00:50:13 - INFO - [0135] 📥 Iniciando download: 201902_38035010000135_0101.csv
+2025-12-10 00:50:14 - INFO - [0194] 📥 Iniciando download: 201805_00549675000518_0101.csv
+2025-12-10 00:50:14 - INFO - [0180]    ✅ Download completo: 201806_01542240000423_0101.csv (2600 bytes, 1.5s)
+2025-12-10 00:50:14 - INFO - [0180]    ✅ Movido: 201806_01542240000423_0101.csv
+2025-12-10 00:50:14 - INFO - [0194]    ✅ Download completo: 201807_00549675000194_0101.csv (94883 bytes, 1.5s)
+2025-12-10 00:50:14 - INFO - [0194]    ✅ Movido: 201807_00549675000194_0101.csv
+2025-12-10 00:50:14 - INFO - [0172]    ✅ Download completo: 201901_28975442000172_0101.csv (17293 bytes, 1.5s)
+2025-12-10 00:50:14 - INFO - [0172]    ✅ Movido: 201901_28975442000172_0101.csv
+2025-12-10 00:50:14 - INFO - [0180] 📥 Iniciando download: 201807_01542240000423_0101.csv
+2025-12-10 00:50:14 - INFO - [0194] 📥 Iniciando download: 201808_00549675000194_0101.csv
+2025-12-10 00:50:14 - INFO - [0172] 📥 Iniciando download: 201902_28975442000172_0101.csv
+2025-12-10 00:50:14 - INFO - [0194] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:14 - INFO - [0194] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:14 - INFO - [0194] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:14 - INFO - [0135]    ✅ Download completo: 201902_38035010000216_0101.csv (20772 bytes, 1.5s)
+2025-12-10 00:50:14 - INFO - [0135]    ✅ Movido: 201902_38035010000216_0101.csv
+2025-12-10 00:50:14 - INFO - [0135]    ✅ Download completo: 201802_38035010000216_0101.csv (12465 bytes, 1.5s)
+2025-12-10 00:50:14 - INFO - [0135]    ✅ Movido: 201802_38035010000216_0101.csv
+2025-12-10 00:50:14 - INFO - [0135] 📥 Iniciando download: 201903_38035010000216_0101.csv
+2025-12-10 00:50:14 - INFO - [0135] 📥 Iniciando download: 201803_38035010000216_0101.csv
+2025-12-10 00:50:14 - INFO - [0194]    ✅ Download completo: 201902_00549675000194_0101.csv (19902 bytes, 1.5s)
+2025-12-10 00:50:14 - INFO - [0194]    ✅ Movido: 201902_00549675000194_0101.csv
+2025-12-10 00:50:14 - INFO - [0110]    ✅ Download completo: 201802_13685709000110_0101.csv (3898 bytes, 1.5s)
+2025-12-10 00:50:14 - INFO - [0110]    ✅ Movido: 201802_13685709000110_0101.csv
+2025-12-10 00:50:14 - INFO - [0135]    ✅ Download completo: 202002_38035010000216_0101.csv (22095 bytes, 1.5s)
+2025-12-10 00:50:14 - INFO - [0135]    ✅ Movido: 202002_38035010000216_0101.csv
+2025-12-10 00:50:14 - INFO - [0194] 📥 Iniciando download: 201903_00549675000194_0101.csv
+2025-12-10 00:50:14 - INFO - [0194] ✅ Modal aberto
+2025-12-10 00:50:15 - INFO - [0110] 📥 Iniciando download: 201803_13685709000110_0101.csv
+2025-12-10 00:50:15 - INFO - [0135] 📥 Iniciando download: 202003_38035010000216_0101.csv
+2025-12-10 00:50:15 - INFO - [0135]    ✅ Download completo: 201802_38035010000135_0101.csv (27150 bytes, 1.5s)
+2025-12-10 00:50:15 - INFO - [0135]    ✅ Movido: 201802_38035010000135_0101.csv
+2025-12-10 00:50:15 - INFO - [0172]    ✅ Download completo: 201808_28975442000253_0101.csv (4207 bytes, 1.5s)
+2025-12-10 00:50:15 - INFO - [0172]    ✅ Movido: 201808_28975442000253_0101.csv
+2025-12-10 00:50:15 - INFO - [0180]    ✅ Download completo: 201902_01542240000423_0101.csv (7061 bytes, 1.5s)
+2025-12-10 00:50:15 - INFO - [0180]    ✅ Movido: 201902_01542240000423_0101.csv
+2025-12-10 00:50:15 - INFO - [0135] 📥 Iniciando download: 201803_38035010000135_0101.csv
+2025-12-10 00:50:15 - INFO - [0180] 📥 Iniciando download: 201903_01542240000423_0101.csv
+2025-12-10 00:50:15 - INFO - [0194]    ✅ Download completo: 201903_00549675000518_0101.csv (6934 bytes, 1.5s)
+2025-12-10 00:50:15 - INFO - [0194]    ✅ Movido: 201903_00549675000518_0101.csv
+2025-12-10 00:50:15 - INFO - [0194]    ✅ Download completo: 201804_00549675000194_0101.csv (28102 bytes, 1.5s)
+2025-12-10 00:50:15 - INFO - [0194]    ✅ Movido: 201804_00549675000194_0101.csv
+2025-12-10 00:50:15 - INFO - [0194] 📥 Iniciando download: 201906_00549675000518_0101.csv
+2025-12-10 00:50:15 - INFO - [0180]    ✅ Download completo: 201802_01542240000342_0101.csv (20430 bytes, 1.5s)
+2025-12-10 00:50:15 - INFO - [0180]    ✅ Movido: 201802_01542240000342_0101.csv
+2025-12-10 00:50:15 - INFO - [0194] 📥 Iniciando download: 201805_00549675000194_0101.csv
+2025-12-10 00:50:15 - INFO - [0194] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:16 - INFO - [0135]    ✅ Download completo: 201902_38035010000135_0101.csv (32406 bytes, 1.5s)
+2025-12-10 00:50:16 - INFO - [0135]    ✅ Movido: 201902_38035010000135_0101.csv
+2025-12-10 00:50:16 - INFO - [0180] 📥 Iniciando download: 201803_01542240000342_0101.csv
+2025-12-10 00:50:16 - INFO - [0194]    ✅ Download completo: 201805_00549675000518_0101.csv (4413 bytes, 1.5s)
+2025-12-10 00:50:16 - INFO - [0194]    ✅ Movido: 201805_00549675000518_0101.csv
+2025-12-10 00:50:16 - INFO - [0135] 📥 Iniciando download: 201903_38035010000135_0101.csv
+2025-12-10 00:50:16 - INFO - [0172]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:16 - INFO - [0194] 📥 Iniciando download: 201801_00549675000518_0101.csv
+2025-12-10 00:50:16 - INFO - [0180]    ✅ Download completo: 201807_01542240000423_0101.csv (1130 bytes, 1.5s)
+2025-12-10 00:50:16 - INFO - [0180]    ✅ Movido: 201807_01542240000423_0101.csv
+2025-12-10 00:50:16 - INFO - [0172]    ✅ Download completo: 201902_28975442000172_0101.csv (20383 bytes, 1.5s)
+2025-12-10 00:50:16 - INFO - [0172]    ✅ Movido: 201902_28975442000172_0101.csv
+2025-12-10 00:50:16 - INFO - [0194]    ✅ Download completo: 201808_00549675000194_0101.csv (116518 bytes, 1.5s)
+2025-12-10 00:50:16 - INFO - [0194]    ✅ Movido: 201808_00549675000194_0101.csv
+2025-12-10 00:50:16 - INFO - [0194] ✅ Rolagem concluída
+2025-12-10 00:50:16 - INFO - [0194] 📊 Extraindo histórico...
+2025-12-10 00:50:16 - INFO - [0172] 📥 Iniciando download: 201809_28975442000253_0101.csv
+2025-12-10 00:50:16 - INFO - [0180] 📥 Iniciando download: 201808_01542240000423_0101.csv
+2025-12-10 00:50:16 - INFO - [0172] 📥 Iniciando download: 201903_28975442000172_0101.csv
+2025-12-10 00:50:16 - INFO - [0194] ✅ 4 registros extraídos
+2025-12-10 00:50:16 - INFO - [0194] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_00549675000194_20231227-273407.csv
+2025-12-10 00:50:16 - INFO - [0194] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:16 - INFO - [0194] 🔍 Buscando anexos...
+2025-12-10 00:50:16 - INFO - [0194] 📄 Página 1...
+2025-12-10 00:50:16 - INFO - [0194] 📥 Iniciando download: 201809_00549675000194_0101.csv
+2025-12-10 00:50:16 - INFO - [0194]    Encontrados 36 anexo(s)
+2025-12-10 00:50:16 - INFO - [0194]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:16 - INFO - [0135]    ✅ Download completo: 201903_38035010000216_0101.csv (19830 bytes, 1.5s)
+2025-12-10 00:50:16 - INFO - [0135]    ✅ Movido: 201903_38035010000216_0101.csv
+2025-12-10 00:50:16 - INFO - [0135]    ✅ Download completo: 201803_38035010000216_0101.csv (15454 bytes, 1.5s)
+2025-12-10 00:50:16 - INFO - [0135]    ✅ Movido: 201803_38035010000216_0101.csv
+2025-12-10 00:50:17 - INFO - [0194]    ✅ Download completo: 201903_00549675000194_0101.csv (16767 bytes, 1.5s)
+2025-12-10 00:50:17 - INFO - [0194]    ✅ Movido: 201903_00549675000194_0101.csv
+2025-12-10 00:50:17 - INFO - [0110]    ✅ Download completo: 201803_13685709000110_0101.csv (4845 bytes, 1.5s)
+2025-12-10 00:50:17 - INFO - [0110]    ✅ Movido: 201803_13685709000110_0101.csv
+2025-12-10 00:50:17 - INFO - [0135]    ✅ Download completo: 202003_38035010000216_0101.csv (12726 bytes, 1.5s)
+2025-12-10 00:50:17 - INFO - [0135]    ✅ Movido: 202003_38035010000216_0101.csv
+2025-12-10 00:50:17 - INFO - [0135]    ✅ Download completo: 201803_38035010000135_0101.csv (35903 bytes, 1.5s)
+2025-12-10 00:50:17 - INFO - [0135]    ✅ Movido: 201803_38035010000135_0101.csv
+2025-12-10 00:50:17 - INFO - [0110] ✅ CAPTCHA resolvido! (levou 18.2s, 37 verificações)
+2025-12-10 00:50:17 - INFO - [0110] Preenchendo campo de protocolo...
+2025-12-10 00:50:17 - INFO - [0180]    ✅ Download completo: 201903_01542240000423_0101.csv (4974 bytes, 1.5s)
+2025-12-10 00:50:17 - INFO - [0180]    ✅ Movido: 201903_01542240000423_0101.csv
+2025-12-10 00:50:17 - INFO - [0194]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:17 - INFO - [0135]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:17 - INFO - [0135]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:17 - INFO - [0194]    ✅ Download completo: 201906_00549675000518_0101.csv (2039 bytes, 1.5s)
+2025-12-10 00:50:17 - INFO - [0194]    ✅ Movido: 201906_00549675000518_0101.csv
+2025-12-10 00:50:17 - INFO - [0194]    ✅ Download completo: 201805_00549675000194_0101.csv (19941 bytes, 1.5s)
+2025-12-10 00:50:17 - INFO - [0194]    ✅ Movido: 201805_00549675000194_0101.csv
+2025-12-10 00:50:17 - INFO - [0135] 📥 Iniciando download: 201904_38035010000216_0101.csv
+2025-12-10 00:50:17 - INFO - [0135] 📥 Iniciando download: 201804_38035010000216_0101.csv
+2025-12-10 00:50:18 - INFO - [0194]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:18 - INFO - [0110]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:18 - INFO - [0135]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:18 - INFO - [0180]    ✅ Download completo: 201803_01542240000342_0101.csv (25928 bytes, 1.5s)
+2025-12-10 00:50:18 - INFO - [0180]    ✅ Movido: 201803_01542240000342_0101.csv
+2025-12-10 00:50:18 - INFO - [0194] 📥 Iniciando download: 201904_00549675000194_0101.csv
+2025-12-10 00:50:18 - INFO - [0110] 📥 Iniciando download: 201804_13685709000110_0101.csv
+2025-12-10 00:50:18 - INFO - [0135] 📥 Iniciando download: 202004_38035010000216_0101.csv
+2025-12-10 00:50:18 - INFO - [0135]    ✅ Download completo: 201903_38035010000135_0101.csv (49340 bytes, 1.5s)
+2025-12-10 00:50:18 - INFO - [0135]    ✅ Movido: 201903_38035010000135_0101.csv
+2025-12-10 00:50:18 - INFO - [0194]    ✅ Download completo: 201801_00549675000518_0101.csv (6573 bytes, 1.5s)
+2025-12-10 00:50:18 - INFO - [0194]    ✅ Movido: 201801_00549675000518_0101.csv
+2025-12-10 00:50:18 - INFO - [0135]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:18 - INFO - [0194] 📥 Iniciando download: 201802_00549675000518_0101.csv
+2025-12-10 00:50:18 - INFO - [0172]    ✅ Download completo: 201809_28975442000253_0101.csv (8861 bytes, 1.5s)
+2025-12-10 00:50:18 - INFO - [0172]    ✅ Movido: 201809_28975442000253_0101.csv
+2025-12-10 00:50:18 - INFO - [0180]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:18 - INFO - [0180]    ✅ Download completo: 201808_01542240000423_0101.csv (938 bytes, 1.5s)
+2025-12-10 00:50:18 - INFO - [0180]    ✅ Movido: 201808_01542240000423_0101.csv
+2025-12-10 00:50:18 - INFO - [0135] 📥 Iniciando download: 201804_38035010000135_0101.csv
+2025-12-10 00:50:18 - INFO - [0172]    ✅ Download completo: 201903_28975442000172_0101.csv (13166 bytes, 1.5s)
+2025-12-10 00:50:18 - INFO - [0172]    ✅ Movido: 201903_28975442000172_0101.csv
+2025-12-10 00:50:18 - INFO - [0194]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:18 - INFO - [0194]    ✅ Download completo: 201809_00549675000194_0101.csv (150628 bytes, 1.5s)
+2025-12-10 00:50:18 - INFO - [0194]    ✅ Movido: 201809_00549675000194_0101.csv
+2025-12-10 00:50:18 - INFO - [0110] ✅ Protocolo preenchido
+2025-12-10 00:50:18 - INFO - [0172] 📥 Iniciando download: 201810_28975442000253_0101.csv
+2025-12-10 00:50:18 - INFO - [0180] 📥 Iniciando download: 201904_01542240000423_0101.csv
+2025-12-10 00:50:18 - INFO - [0194]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:18 - INFO - [0180] 📥 Iniciando download: 201809_01542240000423_0101.csv
+2025-12-10 00:50:18 - INFO - [0194] 📥 Iniciando download: 201801_00549675000518_0101.csv
+2025-12-10 00:50:18 - INFO - [0194]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:19 - INFO - [0194] 📥 Iniciando download: 201907_00549675000518_0101.csv
+2025-12-10 00:50:19 - INFO - [0180]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:19 - INFO - [0194] 📥 Iniciando download: 201806_00549675000194_0101.csv
+2025-12-10 00:50:19 - INFO - [0135]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:19 - INFO - [0110] Selecionando CNPJ...
+2025-12-10 00:50:19 - INFO - [0180] 📥 Iniciando download: 201804_01542240000342_0101.csv
+2025-12-10 00:50:19 - INFO - [0135] 📥 Iniciando download: 201904_38035010000135_0101.csv
+2025-12-10 00:50:19 - INFO - [0172]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:19 - INFO - [0194]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:19 - INFO - [0110] ✅ CNPJ selecionado
+2025-12-10 00:50:19 - INFO - [0172] 📥 Iniciando download: 201904_28975442000172_0101.csv
+2025-12-10 00:50:19 - INFO - [0194] 📥 Iniciando download: 201810_00549675000194_0101.csv
+2025-12-10 00:50:20 - INFO - [0135]    ✅ Download completo: 201904_38035010000216_0101.csv (19794 bytes, 1.5s)
+2025-12-10 00:50:20 - INFO - [0135]    ✅ Movido: 201904_38035010000216_0101.csv
+2025-12-10 00:50:20 - INFO - [0135]    ✅ Download completo: 201804_38035010000216_0101.csv (12916 bytes, 1.5s)
+2025-12-10 00:50:20 - INFO - [0135]    ✅ Movido: 201804_38035010000216_0101.csv
+2025-12-10 00:50:20 - INFO - [0135] 📥 Iniciando download: 201905_38035010000216_0101.csv
+2025-12-10 00:50:20 - INFO - [0135] 📥 Iniciando download: 201805_38035010000216_0101.csv
+2025-12-10 00:50:20 - INFO - [0194]    ✅ Download completo: 201904_00549675000194_0101.csv (13031 bytes, 1.5s)
+2025-12-10 00:50:20 - INFO - [0194]    ✅ Movido: 201904_00549675000194_0101.csv
+2025-12-10 00:50:20 - INFO - [0110]    ✅ Download completo: 201804_13685709000110_0101.csv (5308 bytes, 1.5s)
+2025-12-10 00:50:20 - INFO - [0110]    ✅ Movido: 201804_13685709000110_0101.csv
+2025-12-10 00:50:20 - INFO - [0135]    ✅ Download completo: 202004_38035010000216_0101.csv (3579 bytes, 1.5s)
+2025-12-10 00:50:20 - INFO - [0135]    ✅ Movido: 202004_38035010000216_0101.csv
+2025-12-10 00:50:20 - INFO - [0110] 📝 Usando CNPJ original: 13685709000110
+2025-12-10 00:50:20 - INFO - [0194] 📥 Iniciando download: 201905_00549675000194_0101.csv
+2025-12-10 00:50:20 - INFO - [0110] 📥 Iniciando download: 201805_13685709000110_0101.csv
+2025-12-10 00:50:20 - INFO - [0135] 📥 Iniciando download: 202005_38035010000216_0101.csv
+2025-12-10 00:50:20 - INFO - [0194]    ✅ Download completo: 201802_00549675000518_0101.csv (1645 bytes, 1.5s)
+2025-12-10 00:50:20 - INFO - [0194]    ✅ Movido: 201802_00549675000518_0101.csv
+2025-12-10 00:50:20 - INFO - [0135]    ✅ Download completo: 201804_38035010000135_0101.csv (35451 bytes, 1.5s)
+2025-12-10 00:50:20 - INFO - [0135]    ✅ Movido: 201804_38035010000135_0101.csv
+2025-12-10 00:50:20 - INFO - [0172]    ✅ Download completo: 201810_28975442000253_0101.csv (5561 bytes, 1.5s)
+2025-12-10 00:50:20 - INFO - [0172]    ✅ Movido: 201810_28975442000253_0101.csv
+2025-12-10 00:50:20 - INFO - [0180]    ✅ Download completo: 201904_01542240000423_0101.csv (5318 bytes, 1.5s)
+2025-12-10 00:50:20 - INFO - [0180]    ✅ Movido: 201904_01542240000423_0101.csv
+2025-12-10 00:50:20 - INFO - [0180]    ✅ Download completo: 201809_01542240000423_0101.csv (704 bytes, 1.5s)
+2025-12-10 00:50:20 - INFO - [0180]    ✅ Movido: 201809_01542240000423_0101.csv
+2025-12-10 00:50:21 - INFO - [0135] 📥 Iniciando download: 201805_38035010000135_0101.csv
+2025-12-10 00:50:21 - INFO - [0194]    ✅ Download completo: 201801_00549675000518_0101.csv (8764 bytes, 1.5s)
+2025-12-10 00:50:21 - INFO - [0194]    ✅ Movido: 201801_00549675000518_0101.csv
+2025-12-10 00:50:21 - INFO - [0172] 📥 Iniciando download: 201811_28975442000253_0101.csv
+2025-12-10 00:50:21 - INFO - [0180] 📥 Iniciando download: 201905_01542240000423_0101.csv
+2025-12-10 00:50:21 - INFO - [0194]    ✅ Download completo: 201907_00549675000518_0101.csv (5843 bytes, 1.5s)
+2025-12-10 00:50:21 - INFO - [0194]    ✅ Movido: 201907_00549675000518_0101.csv
+2025-12-10 00:50:21 - INFO - [0194] 📥 Iniciando download: 201802_00549675000518_0101.csv
+2025-12-10 00:50:21 - INFO - [0194]    ✅ Download completo: 201806_00549675000194_0101.csv (16249 bytes, 1.5s)
+2025-12-10 00:50:21 - INFO - [0194]    ✅ Movido: 201806_00549675000194_0101.csv
+2025-12-10 00:50:21 - INFO - [0194] 📥 Iniciando download: 201908_00549675000518_0101.csv
+2025-12-10 00:50:21 - INFO - [0180]    ✅ Download completo: 201804_01542240000342_0101.csv (21504 bytes, 1.5s)
+2025-12-10 00:50:21 - INFO - [0180]    ✅ Movido: 201804_01542240000342_0101.csv
+2025-12-10 00:50:21 - INFO - [0194] 📥 Iniciando download: 201807_00549675000194_0101.csv
+2025-12-10 00:50:21 - INFO - [0135]    ✅ Download completo: 201904_38035010000135_0101.csv (28636 bytes, 1.5s)
+2025-12-10 00:50:21 - INFO - [0135]    ✅ Movido: 201904_38035010000135_0101.csv
+2025-12-10 00:50:21 - INFO - [0194]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:21 - INFO - [0180] 📥 Iniciando download: 201805_01542240000342_0101.csv
+2025-12-10 00:50:21 - INFO - [0110] ✅ CNPJ preenchido (original)
+2025-12-10 00:50:21 - INFO - [0135] 📥 Iniciando download: 201905_38035010000135_0101.csv
+2025-12-10 00:50:21 - INFO - [0194] 📥 Iniciando download: 201806_00549675000518_0101.csv
+2025-12-10 00:50:21 - INFO - [0180]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:21 - INFO - [0172]    ✅ Download completo: 201904_28975442000172_0101.csv (22649 bytes, 1.5s)
+2025-12-10 00:50:21 - INFO - [0172]    ✅ Movido: 201904_28975442000172_0101.csv
+2025-12-10 00:50:22 - INFO - [0194]    ✅ Download completo: 201810_00549675000194_0101.csv (70747 bytes, 1.5s)
+2025-12-10 00:50:22 - INFO - [0194]    ✅ Movido: 201810_00549675000194_0101.csv
+2025-12-10 00:50:22 - INFO - [0180] 📥 Iniciando download: 201810_01542240000423_0101.csv
+2025-12-10 00:50:22 - INFO - [0172] 📥 Iniciando download: 201905_28975442000172_0101.csv
+2025-12-10 00:50:22 - INFO - [0194] 📥 Iniciando download: 201811_00549675000194_0101.csv
+2025-12-10 00:50:22 - INFO - [0135]    ✅ Download completo: 201805_38035010000216_0101.csv (14110 bytes, 1.5s)
+2025-12-10 00:50:22 - INFO - [0135]    ✅ Download completo: 201905_38035010000216_0101.csv (20742 bytes, 1.5s)
+2025-12-10 00:50:22 - INFO - [0135]    ✅ Movido: 201805_38035010000216_0101.csv
+2025-12-10 00:50:22 - INFO - [0135]    ✅ Movido: 201905_38035010000216_0101.csv
+2025-12-10 00:50:22 - INFO - [0110] Clicando em Consultar...
+2025-12-10 00:50:22 - INFO - [0135] 📥 Iniciando download: 201906_38035010000216_0101.csv
+2025-12-10 00:50:22 - INFO - [0135] 📥 Iniciando download: 201806_38035010000216_0101.csv
+2025-12-10 00:50:22 - INFO - [0110]    ✅ Download completo: 201805_13685709000110_0101.csv (5358 bytes, 1.5s)
+2025-12-10 00:50:22 - INFO - [0110]    ✅ Movido: 201805_13685709000110_0101.csv
+2025-12-10 00:50:22 - INFO - [0194]    ✅ Download completo: 201905_00549675000194_0101.csv (28376 bytes, 1.5s)
+2025-12-10 00:50:22 - INFO - [0194]    ✅ Movido: 201905_00549675000194_0101.csv
+2025-12-10 00:50:22 - INFO - [0135]    ✅ Download completo: 202005_38035010000216_0101.csv (7450 bytes, 1.5s)
+2025-12-10 00:50:22 - INFO - [0135]    ✅ Movido: 202005_38035010000216_0101.csv
+2025-12-10 00:50:22 - INFO - [0110] 📥 Iniciando download: 201806_13685709000110_0101.csv
+2025-12-10 00:50:22 - INFO - [0135] 📥 Iniciando download: 202006_38035010000216_0101.csv
+2025-12-10 00:50:22 - INFO - [0194] 📥 Iniciando download: 201906_00549675000194_0101.csv
+2025-12-10 00:50:22 - INFO - [0110] Aguardando resultados...
+2025-12-10 00:50:22 - INFO - [0110] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:50:23 - INFO - [0135]    ✅ Download completo: 201805_38035010000135_0101.csv (23672 bytes, 1.5s)
+2025-12-10 00:50:23 - INFO - [0135]    ✅ Movido: 201805_38035010000135_0101.csv
+2025-12-10 00:50:23 - INFO - [0172]    ✅ Download completo: 201811_28975442000253_0101.csv (7301 bytes, 1.5s)
+2025-12-10 00:50:23 - INFO - [0172]    ✅ Movido: 201811_28975442000253_0101.csv
+2025-12-10 00:50:23 - INFO - [0180]    ✅ Download completo: 201905_01542240000423_0101.csv (8933 bytes, 1.5s)
+2025-12-10 00:50:23 - INFO - [0180]    ✅ Movido: 201905_01542240000423_0101.csv
+2025-12-10 00:50:23 - INFO - [0135] 📥 Iniciando download: 201806_38035010000135_0101.csv
+2025-12-10 00:50:23 - INFO - [0194]    ✅ Download completo: 201802_00549675000518_0101.csv (6510 bytes, 1.5s)
+2025-12-10 00:50:23 - INFO - [0194]    ✅ Movido: 201802_00549675000518_0101.csv
+2025-12-10 00:50:23 - INFO - [0172] 📥 Iniciando download: 201812_28975442000253_0101.csv
+2025-12-10 00:50:23 - INFO - [0180] 📥 Iniciando download: 201906_01542240000423_0101.csv
+2025-12-10 00:50:23 - INFO - [0194]    ✅ Download completo: 201908_00549675000518_0101.csv (3925 bytes, 1.5s)
+2025-12-10 00:50:23 - INFO - [0194]    ✅ Movido: 201908_00549675000518_0101.csv
+2025-12-10 00:50:23 - INFO - [0194] 📥 Iniciando download: 201803_00549675000518_0101.csv
+2025-12-10 00:50:23 - INFO - [0194]    ✅ Download completo: 201807_00549675000194_0101.csv (40548 bytes, 1.5s)
+2025-12-10 00:50:23 - INFO - [0194]    ✅ Movido: 201807_00549675000194_0101.csv
+2025-12-10 00:50:23 - INFO - [0194] 📥 Iniciando download: 201909_00549675000518_0101.csv
+2025-12-10 00:50:23 - INFO - [0180]    ✅ Download completo: 201805_01542240000342_0101.csv (16509 bytes, 1.5s)
+2025-12-10 00:50:23 - INFO - [0180]    ✅ Movido: 201805_01542240000342_0101.csv
+2025-12-10 00:50:23 - INFO - [0194] 📥 Iniciando download: 201808_00549675000194_0101.csv
+2025-12-10 00:50:23 - INFO - [0135]    ✅ Download completo: 201905_38035010000135_0101.csv (25285 bytes, 1.5s)
+2025-12-10 00:50:23 - INFO - [0135]    ✅ Movido: 201905_38035010000135_0101.csv
+2025-12-10 00:50:23 - INFO - [0194]    ✅ Download completo: 201806_00549675000518_0101.csv (1520 bytes, 1.5s)
+2025-12-10 00:50:23 - INFO - [0194]    ✅ Movido: 201806_00549675000518_0101.csv
+2025-12-10 00:50:23 - INFO - [0110] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:50:23 - INFO - [0110] ✅ Formulário enviado com sucesso!
+2025-12-10 00:50:23 - INFO - [0110] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:50:23 - INFO - [0180] 📥 Iniciando download: 201806_01542240000342_0101.csv
+2025-12-10 00:50:24 - INFO - [0135] 📥 Iniciando download: 201906_38035010000135_0101.csv
+2025-12-10 00:50:24 - INFO - [0194] 📥 Iniciando download: 201807_00549675000518_0101.csv
+2025-12-10 00:50:24 - INFO - [0180]    ✅ Download completo: 201810_01542240000423_0101.csv (322 bytes, 1.5s)
+2025-12-10 00:50:24 - INFO - [0180]    ✅ Movido: 201810_01542240000423_0101.csv
+2025-12-10 00:50:24 - INFO - [0172]    ✅ Download completo: 201905_28975442000172_0101.csv (22073 bytes, 1.5s)
+2025-12-10 00:50:24 - INFO - [0172]    ✅ Movido: 201905_28975442000172_0101.csv
+2025-12-10 00:50:24 - INFO - [0194]    ✅ Download completo: 201811_00549675000194_0101.csv (13288 bytes, 1.5s)
+2025-12-10 00:50:24 - INFO - [0194]    ✅ Movido: 201811_00549675000194_0101.csv
+2025-12-10 00:50:24 - INFO - [0110] ✅ Modal aberto
+2025-12-10 00:50:24 - INFO - [0180] 📥 Iniciando download: 201801_01542240000423_0101.csv
+2025-12-10 00:50:24 - INFO - [0172] 📥 Iniciando download: 201906_28975442000172_0101.csv
+2025-12-10 00:50:24 - INFO - [0194] 📥 Iniciando download: 201812_00549675000194_0101.csv
+2025-12-10 00:50:24 - INFO - [0135]    ✅ Download completo: 201906_38035010000216_0101.csv (19242 bytes, 1.5s)
+2025-12-10 00:50:24 - INFO - [0135]    ✅ Movido: 201906_38035010000216_0101.csv
+2025-12-10 00:50:24 - INFO - [0135]    ✅ Download completo: 201806_38035010000216_0101.csv (20869 bytes, 1.5s)
+2025-12-10 00:50:24 - INFO - [0135]    ✅ Movido: 201806_38035010000216_0101.csv
+2025-12-10 00:50:24 - INFO - [0135] 📥 Iniciando download: 201907_38035010000216_0101.csv
+2025-12-10 00:50:24 - INFO - [0135] 📥 Iniciando download: 201807_38035010000216_0101.csv
+2025-12-10 00:50:24 - INFO - [0135]    ✅ Download completo: 202006_38035010000216_0101.csv (10217 bytes, 1.5s)
+2025-12-10 00:50:24 - INFO - [0135]    ✅ Movido: 202006_38035010000216_0101.csv
+2025-12-10 00:50:24 - INFO - [0110]    ✅ Download completo: 201806_13685709000110_0101.csv (5561 bytes, 1.5s)
+2025-12-10 00:50:24 - INFO - [0110]    ✅ Movido: 201806_13685709000110_0101.csv
+2025-12-10 00:50:24 - INFO - [0194]    ✅ Download completo: 201906_00549675000194_0101.csv (43963 bytes, 1.5s)
+2025-12-10 00:50:24 - INFO - [0194]    ✅ Movido: 201906_00549675000194_0101.csv
+2025-12-10 00:50:25 - INFO - [0135] 📥 Iniciando download: 202007_38035010000216_0101.csv
+2025-12-10 00:50:25 - INFO - [0110] 📥 Iniciando download: 201807_13685709000110_0101.csv
+2025-12-10 00:50:25 - INFO - [0194] 📥 Iniciando download: 201907_00549675000194_0101.csv
+2025-12-10 00:50:25 - INFO - [0172]    ✅ Download completo: 201812_28975442000253_0101.csv (8258 bytes, 1.5s)
+2025-12-10 00:50:25 - INFO - [0172]    ✅ Movido: 201812_28975442000253_0101.csv
+2025-12-10 00:50:25 - INFO - [0135]    ✅ Download completo: 201806_38035010000135_0101.csv (24632 bytes, 1.5s)
+2025-12-10 00:50:25 - INFO - [0135]    ✅ Movido: 201806_38035010000135_0101.csv
+2025-12-10 00:50:25 - INFO - [0180]    ✅ Download completo: 201906_01542240000423_0101.csv (4905 bytes, 1.5s)
+2025-12-10 00:50:25 - INFO - [0180]    ✅ Movido: 201906_01542240000423_0101.csv
+2025-12-10 00:50:25 - INFO - [0110] 📜 Rolando até o final do histórico...
+2025-12-10 00:50:25 - INFO - [0172] 📥 Iniciando download: 201805_28975442000253_0101.csv
+2025-12-10 00:50:25 - INFO - [0135] 📥 Iniciando download: 201807_38035010000135_0101.csv
+2025-12-10 00:50:25 - INFO - [0180] 📥 Iniciando download: 201907_01542240000423_0101.csv
+2025-12-10 00:50:25 - INFO - [0194]    ✅ Download completo: 201803_00549675000518_0101.csv (5732 bytes, 1.5s)
+2025-12-10 00:50:25 - INFO - [0194]    ✅ Movido: 201803_00549675000518_0101.csv
+2025-12-10 00:50:25 - INFO - [0194]    ✅ Download completo: 201909_00549675000518_0101.csv (4779 bytes, 1.5s)
+2025-12-10 00:50:25 - INFO - [0194]    ✅ Movido: 201909_00549675000518_0101.csv
+2025-12-10 00:50:25 - INFO - [0194]    ✅ Download completo: 201808_00549675000194_0101.csv (34174 bytes, 1.5s)
+2025-12-10 00:50:25 - INFO - [0194]    ✅ Movido: 201808_00549675000194_0101.csv
+2025-12-10 00:50:25 - INFO - [0194] 📥 Iniciando download: 201904_00549675000518_0101.csv
+2025-12-10 00:50:25 - INFO - [0110] ✅ Rolagem concluída
+2025-12-10 00:50:25 - INFO - [0110] 📊 Extraindo histórico...
+2025-12-10 00:50:26 - INFO - [0180]    ✅ Download completo: 201806_01542240000342_0101.csv (11179 bytes, 1.5s)
+2025-12-10 00:50:26 - INFO - [0180]    ✅ Movido: 201806_01542240000342_0101.csv
+2025-12-10 00:50:26 - INFO - [0110] ✅ 4 registros extraídos
+2025-12-10 00:50:26 - INFO - [0110] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_13685709000110_20231227-273680.csv
+2025-12-10 00:50:26 - INFO - [0110] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:50:26 - INFO - [0110] 🔍 Buscando anexos...
+2025-12-10 00:50:26 - INFO - [0110] 📄 Página 1...
+2025-12-10 00:50:26 - INFO - [0110]    Encontrados 36 anexo(s)
+2025-12-10 00:50:26 - INFO - [0110]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:50:26 - INFO - [0194] 📥 Iniciando download: 201809_00549675000194_0101.csv
+2025-12-10 00:50:26 - INFO - [0194]    ✅ Download completo: 201807_00549675000518_0101.csv (1765 bytes, 1.5s)
+2025-12-10 00:50:26 - INFO - [0194]    ✅ Movido: 201807_00549675000518_0101.csv
+2025-12-10 00:50:26 - INFO - [0135]    ✅ Download completo: 201906_38035010000135_0101.csv (25043 bytes, 1.5s)
+2025-12-10 00:50:26 - INFO - [0135]    ✅ Movido: 201906_38035010000135_0101.csv
+2025-12-10 00:50:26 - INFO - [0180] 📥 Iniciando download: 201807_01542240000342_0101.csv
+2025-12-10 00:50:26 - INFO - [0194] 📥 Iniciando download: 201808_00549675000518_0101.csv
+2025-12-10 00:50:26 - INFO - [0135] 📥 Iniciando download: 201907_38035010000135_0101.csv
+2025-12-10 00:50:26 - INFO - [0180]    ✅ Download completo: 201801_01542240000423_0101.csv (3326 bytes, 1.5s)
+2025-12-10 00:50:26 - INFO - [0180]    ✅ Movido: 201801_01542240000423_0101.csv
+2025-12-10 00:50:26 - INFO - [0172]    ✅ Download completo: 201906_28975442000172_0101.csv (34416 bytes, 1.5s)
+2025-12-10 00:50:26 - INFO - [0172]    ✅ Movido: 201906_28975442000172_0101.csv
+2025-12-10 00:50:26 - INFO - [0194]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:26 - INFO - [0194]    ✅ Download completo: 201812_00549675000194_0101.csv (11139 bytes, 1.5s)
+2025-12-10 00:50:26 - INFO - [0194]    ✅ Movido: 201812_00549675000194_0101.csv
+2025-12-10 00:50:26 - INFO - [0180] 📥 Iniciando download: 201802_01542240000423_0101.csv
+2025-12-10 00:50:26 - INFO - [0172] 📥 Iniciando download: 201907_28975442000172_0101.csv
+2025-12-10 00:50:26 - INFO - [0194] 📥 Iniciando download: 201804_00549675000518_0101.csv
+2025-12-10 00:50:26 - INFO - [0194] 📥 Iniciando download: 201801_00549675000194_0101.csv
+2025-12-10 00:50:26 - INFO - [0135]    ✅ Download completo: 201907_38035010000216_0101.csv (10497 bytes, 1.5s)
+2025-12-10 00:50:26 - INFO - [0135]    ✅ Movido: 201907_38035010000216_0101.csv
+2025-12-10 00:50:26 - INFO - [0135]    ✅ Download completo: 201807_38035010000216_0101.csv (12834 bytes, 1.5s)
+2025-12-10 00:50:26 - INFO - [0135]    ✅ Movido: 201807_38035010000216_0101.csv
+2025-12-10 00:50:27 - INFO - [0110]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:50:27 - INFO - [0135] 📥 Iniciando download: 201908_38035010000216_0101.csv
+2025-12-10 00:50:27 - INFO - [0135] 📥 Iniciando download: 201808_38035010000216_0101.csv
+2025-12-10 00:50:27 - INFO - [0135]    ✅ Download completo: 202007_38035010000216_0101.csv (10931 bytes, 1.5s)
+2025-12-10 00:50:27 - INFO - [0135]    ✅ Movido: 202007_38035010000216_0101.csv
+2025-12-10 00:50:27 - INFO - [0110]    ✅ Download completo: 201807_13685709000110_0101.csv (5097 bytes, 1.5s)
+2025-12-10 00:50:27 - INFO - [0110]    ✅ Movido: 201807_13685709000110_0101.csv
+2025-12-10 00:50:27 - INFO - [0194]    ✅ Download completo: 201907_00549675000194_0101.csv (13988 bytes, 1.5s)
+2025-12-10 00:50:27 - INFO - [0194]    ✅ Movido: 201907_00549675000194_0101.csv
+2025-12-10 00:50:27 - INFO - [0135] 📥 Iniciando download: 202008_38035010000216_0101.csv
+2025-12-10 00:50:27 - INFO - [0110] 📥 Iniciando download: 201808_13685709000110_0101.csv
+2025-12-10 00:50:27 - INFO - [0194] 📥 Iniciando download: 201908_00549675000194_0101.csv
+2025-12-10 00:50:27 - INFO - [0172]    ✅ Download completo: 201805_28975442000253_0101.csv (3764 bytes, 1.5s)
+2025-12-10 00:50:27 - INFO - [0180]    ✅ Download completo: 201907_01542240000423_0101.csv (7259 bytes, 1.5s)
+2025-12-10 00:50:27 - INFO - [0172]    ✅ Movido: 201805_28975442000253_0101.csv
+2025-12-10 00:50:27 - INFO - [0180]    ✅ Movido: 201907_01542240000423_0101.csv
+2025-12-10 00:50:27 - INFO - [0135]    ✅ Download completo: 201807_38035010000135_0101.csv (22497 bytes, 1.5s)
+2025-12-10 00:50:27 - INFO - [0135]    ✅ Movido: 201807_38035010000135_0101.csv
+2025-12-10 00:50:27 - INFO - [0180] 📥 Iniciando download: 201908_01542240000423_0101.csv
+2025-12-10 00:50:27 - INFO - [0135] 📥 Iniciando download: 201808_38035010000135_0101.csv
+2025-12-10 00:50:27 - INFO - [0194]    ✅ Download completo: 201904_00549675000518_0101.csv (2797 bytes, 1.5s)
+2025-12-10 00:50:27 - INFO - [0194]    ✅ Movido: 201904_00549675000518_0101.csv
+2025-12-10 00:50:28 - INFO - [0110]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:50:28 - INFO - [0194]    ✅ Download completo: 201809_00549675000194_0101.csv (26718 bytes, 1.5s)
+2025-12-10 00:50:28 - INFO - [0194]    ✅ Movido: 201809_00549675000194_0101.csv
+2025-12-10 00:50:28 - INFO - [0194] 📥 Iniciando download: 201901_00549675000518_0101.csv
+2025-12-10 00:50:28 - INFO - [0110] 📥 Iniciando download: 201903_13685709000110_0101.csv
+2025-12-10 00:50:28 - INFO - [0180]    ✅ Download completo: 201807_01542240000342_0101.csv (26367 bytes, 1.5s)
+2025-12-10 00:50:28 - INFO - [0180]    ✅ Movido: 201807_01542240000342_0101.csv
+2025-12-10 00:50:28 - INFO - [0194] 📥 Iniciando download: 201810_00549675000194_0101.csv
+2025-12-10 00:50:28 - INFO - [0194]    ✅ Download completo: 201808_00549675000518_0101.csv (5421 bytes, 1.5s)
+2025-12-10 00:50:28 - INFO - [0194]    ✅ Movido: 201808_00549675000518_0101.csv
+2025-12-10 00:50:28 - INFO - [0135]    ✅ Download completo: 201907_38035010000135_0101.csv (19899 bytes, 1.5s)
+2025-12-10 00:50:28 - INFO - [0135]    ✅ Movido: 201907_38035010000135_0101.csv
+2025-12-10 00:50:28 - INFO - [0180] 📥 Iniciando download: 201808_01542240000342_0101.csv
+2025-12-10 00:50:28 - INFO - [0172]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:28 - INFO - [0194] 📥 Iniciando download: 201809_00549675000518_0101.csv
+2025-12-10 00:50:28 - INFO - [0135] 📥 Iniciando download: 201908_38035010000135_0101.csv
+2025-12-10 00:50:28 - INFO - [0180]    ✅ Download completo: 201802_01542240000423_0101.csv (2179 bytes, 1.5s)
+2025-12-10 00:50:28 - INFO - [0180]    ✅ Movido: 201802_01542240000423_0101.csv
+2025-12-10 00:50:28 - INFO - [0172] 📥 Iniciando download: 201806_28975442000253_0101.csv
+2025-12-10 00:50:28 - INFO - [0172]    ✅ Download completo: 201907_28975442000172_0101.csv (8870 bytes, 1.5s)
+2025-12-10 00:50:28 - INFO - [0172]    ✅ Movido: 201907_28975442000172_0101.csv
+2025-12-10 00:50:28 - INFO - [0194]    ✅ Download completo: 201804_00549675000518_0101.csv (8260 bytes, 1.5s)
+2025-12-10 00:50:28 - INFO - [0194]    ✅ Movido: 201804_00549675000518_0101.csv
+2025-12-10 00:50:28 - INFO - [0194]    ✅ Download completo: 201801_00549675000194_0101.csv (145046 bytes, 1.5s)
+2025-12-10 00:50:28 - INFO - [0194]    ✅ Movido: 201801_00549675000194_0101.csv
+2025-12-10 00:50:28 - INFO - [0180] 📥 Iniciando download: 201803_01542240000423_0101.csv
+2025-12-10 00:50:29 - INFO - [0172] 📥 Iniciando download: 201908_28975442000172_0101.csv
+2025-12-10 00:50:29 - INFO - [0194] 📥 Iniciando download: 201805_00549675000518_0101.csv
+2025-12-10 00:50:29 - INFO - [0194] 📥 Iniciando download: 201802_00549675000194_0101.csv
+2025-12-10 00:50:29 - INFO - [0135]    ✅ Download completo: 201908_38035010000216_0101.csv (20828 bytes, 1.5s)
+2025-12-10 00:50:29 - INFO - [0135]    ✅ Movido: 201908_38035010000216_0101.csv
+2025-12-10 00:50:29 - INFO - [0135]    ✅ Download completo: 201808_38035010000216_0101.csv (18331 bytes, 1.5s)
+2025-12-10 00:50:29 - INFO - [0135]    ✅ Movido: 201808_38035010000216_0101.csv
+2025-12-10 00:50:29 - INFO - [0135]    ✅ Download completo: 202008_38035010000216_0101.csv (17995 bytes, 1.5s)
+2025-12-10 00:50:29 - INFO - [0110]    ✅ Download completo: 201808_13685709000110_0101.csv (5682 bytes, 1.5s)
+2025-12-10 00:50:29 - INFO - [0110]    ✅ Movido: 201808_13685709000110_0101.csv
+2025-12-10 00:50:29 - INFO - [0135]    ✅ Movido: 202008_38035010000216_0101.csv
+2025-12-10 00:50:29 - INFO - [0194]    ✅ Download completo: 201908_00549675000194_0101.csv (25477 bytes, 1.5s)
+2025-12-10 00:50:29 - INFO - [0194]    ✅ Movido: 201908_00549675000194_0101.csv
+2025-12-10 00:50:29 - INFO - [0180]    ✅ Download completo: 201908_01542240000423_0101.csv (8980 bytes, 1.5s)
+2025-12-10 00:50:29 - INFO - [0180]    ✅ Movido: 201908_01542240000423_0101.csv
+2025-12-10 00:50:29 - INFO - [0135]    ✅ Download completo: 201808_38035010000135_0101.csv (25291 bytes, 1.5s)
+2025-12-10 00:50:29 - INFO - [0135]    ✅ Movido: 201808_38035010000135_0101.csv
+2025-12-10 00:50:30 - INFO - [0135]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:30 - INFO - [0135]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:30 - INFO - [0194]    ✅ Download completo: 201901_00549675000518_0101.csv (7475 bytes, 1.5s)
+2025-12-10 00:50:30 - INFO - [0194]    ✅ Movido: 201901_00549675000518_0101.csv
+2025-12-10 00:50:30 - INFO - [0135] 📥 Iniciando download: 201909_38035010000216_0101.csv
+2025-12-10 00:50:30 - INFO - [0110]    ✅ Download completo: 201903_13685709000110_0101.csv (3088 bytes, 1.5s)
+2025-12-10 00:50:30 - INFO - [0110]    ✅ Movido: 201903_13685709000110_0101.csv
+2025-12-10 00:50:30 - INFO - [0135] 📥 Iniciando download: 201809_38035010000216_0101.csv
+2025-12-10 00:50:30 - INFO - [0135]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:30 - INFO - [0110]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:30 - INFO - [0194]    ✅ Download completo: 201810_00549675000194_0101.csv (27522 bytes, 1.5s)
+2025-12-10 00:50:30 - INFO - [0194]    ✅ Movido: 201810_00549675000194_0101.csv
+2025-12-10 00:50:30 - INFO - [0194]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:30 - INFO - [0110] 📥 Iniciando download: 201904_13685709000110_0101.csv
+2025-12-10 00:50:30 - INFO - [0180]    ✅ Download completo: 201808_01542240000342_0101.csv (23431 bytes, 1.5s)
+2025-12-10 00:50:30 - INFO - [0180]    ✅ Movido: 201808_01542240000342_0101.csv
+2025-12-10 00:50:30 - INFO - [0110] 📥 Iniciando download: 201809_13685709000110_0101.csv
+2025-12-10 00:50:30 - INFO - [0135] 📥 Iniciando download: 202009_38035010000216_0101.csv
+2025-12-10 00:50:30 - INFO - [0194] 📥 Iniciando download: 201909_00549675000194_0101.csv
+2025-12-10 00:50:30 - INFO - [0194]    ✅ Download completo: 201809_00549675000518_0101.csv (5870 bytes, 1.5s)
+2025-12-10 00:50:30 - INFO - [0194]    ✅ Movido: 201809_00549675000518_0101.csv
+2025-12-10 00:50:30 - INFO - [0135]    ✅ Download completo: 201908_38035010000135_0101.csv (28008 bytes, 1.5s)
+2025-12-10 00:50:30 - INFO - [0135]    ✅ Movido: 201908_38035010000135_0101.csv
+2025-12-10 00:50:30 - INFO - [0180]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:30 - INFO - [0172]    ✅ Download completo: 201806_28975442000253_0101.csv (5516 bytes, 1.5s)
+2025-12-10 00:50:30 - INFO - [0194] 📥 Iniciando download: 201810_00549675000518_0101.csv
+2025-12-10 00:50:30 - INFO - [0172]    ✅ Movido: 201806_28975442000253_0101.csv
+2025-12-10 00:50:30 - INFO - [0135]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:30 - INFO - [0180]    ✅ Download completo: 201803_01542240000423_0101.csv (796 bytes, 1.5s)
+2025-12-10 00:50:30 - INFO - [0180]    ✅ Movido: 201803_01542240000423_0101.csv
+2025-12-10 00:50:31 - INFO - [0180] 📥 Iniciando download: 201909_01542240000423_0101.csv
+2025-12-10 00:50:31 - INFO - [0194]    ✅ Download completo: 201805_00549675000518_0101.csv (7050 bytes, 1.5s)
+2025-12-10 00:50:31 - INFO - [0194]    ✅ Movido: 201805_00549675000518_0101.csv
+2025-12-10 00:50:31 - INFO - [0172]    ✅ Download completo: 201908_28975442000172_0101.csv (31801 bytes, 1.5s)
+2025-12-10 00:50:31 - INFO - [0172]    ✅ Movido: 201908_28975442000172_0101.csv
+2025-12-10 00:50:31 - INFO - [0194]    ✅ Download completo: 201802_00549675000194_0101.csv (107016 bytes, 1.5s)
+2025-12-10 00:50:31 - INFO - [0194]    ✅ Movido: 201802_00549675000194_0101.csv
+2025-12-10 00:50:31 - INFO - [0135] 📥 Iniciando download: 201809_38035010000135_0101.csv
+2025-12-10 00:50:31 - INFO - [0180] 📥 Iniciando download: 201804_01542240000423_0101.csv
+2025-12-10 00:50:31 - INFO - [0194]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:31 - INFO - [0194] 📥 Iniciando download: 201806_00549675000518_0101.csv
+2025-12-10 00:50:31 - INFO - [0194]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:31 - INFO - [0194] 📥 Iniciando download: 201902_00549675000518_0101.csv
+2025-12-10 00:50:31 - INFO - [0180]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:31 - INFO - [0194] 📥 Iniciando download: 201811_00549675000194_0101.csv
+2025-12-10 00:50:31 - INFO - [0135]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:31 - INFO - [0180] 📥 Iniciando download: 201809_01542240000342_0101.csv
+2025-12-10 00:50:31 - INFO - [0172]    Processando lote 5 (4 arquivo(s))...
+2025-12-10 00:50:31 - INFO - [0135] 📥 Iniciando download: 201909_38035010000135_0101.csv
+2025-12-10 00:50:31 - INFO - [0172] ✅ Download concluído: 8 sucesso, 16 falhas, 1 página(s)
+2025-12-10 00:50:31 - INFO - [0172] ✅ Protocolo 20231227-273788 concluído com sucesso!
+2025-12-10 00:50:31 - INFO - [0172] 
+2025-12-10 00:50:31 - INFO - [0172] 🎉 CNPJ 28975442000172 concluído!
+2025-12-10 00:50:31 - INFO - [0172]    Sucesso: 1/1
+2025-12-10 00:50:31 - INFO - [0172]    Falhas: 0/1
+2025-12-10 00:50:31 - INFO - [0172]    1 aba(s) abertas no browser
+2025-12-10 00:50:31 - INFO - [0172] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:31 - INFO -    ✅ CNPJ 28975442000172 | Protocolo 20231227-273788: sucesso
+2025-12-10 00:50:32 - INFO - [0172]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:32 - INFO - [0194]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:32 - INFO - [0172] 📥 Iniciando download: 201909_28975442000172_0101.csv
+2025-12-10 00:50:32 - INFO - [0194] 📥 Iniciando download: 201803_00549675000194_0101.csv
+2025-12-10 00:50:32 - INFO - [0110]    ✅ Download completo: 201904_13685709000110_0101.csv (4507 bytes, 1.5s)
+2025-12-10 00:50:32 - INFO - [0110]    ✅ Movido: 201904_13685709000110_0101.csv
+2025-12-10 00:50:32 - INFO - [0110]    ✅ Download completo: 201809_13685709000110_0101.csv (3414 bytes, 1.5s)
+2025-12-10 00:50:32 - INFO - [0135]    ✅ Download completo: 202009_38035010000216_0101.csv (20263 bytes, 1.5s)
+2025-12-10 00:50:32 - INFO - [0110]    ✅ Movido: 201809_13685709000110_0101.csv
+2025-12-10 00:50:32 - INFO - [0135]    ✅ Movido: 202009_38035010000216_0101.csv
+2025-12-10 00:50:32 - INFO - [0194]    ✅ Download completo: 201909_00549675000194_0101.csv (34390 bytes, 1.5s)
+2025-12-10 00:50:32 - INFO - [0194]    ✅ Movido: 201909_00549675000194_0101.csv
+2025-12-10 00:50:32 - INFO - [0135]    ✅ Download completo: 201909_38035010000216_0101.csv (23556 bytes, 1.5s)
+2025-12-10 00:50:32 - INFO - [0135]    ✅ Movido: 201909_38035010000216_0101.csv
+2025-12-10 00:50:32 - INFO - [0135]    ✅ Download completo: 201809_38035010000216_0101.csv (19544 bytes, 1.5s)
+2025-12-10 00:50:32 - INFO - [0135]    ✅ Movido: 201809_38035010000216_0101.csv
+2025-12-10 00:50:32 - INFO - [0110] 📥 Iniciando download: 201905_13685709000110_0101.csv
+2025-12-10 00:50:32 - INFO - [0135] 📥 Iniciando download: 202010_38035010000216_0101.csv
+2025-12-10 00:50:32 - INFO - [0110] 📥 Iniciando download: 201810_13685709000110_0101.csv
+2025-12-10 00:50:32 - INFO - [0194] 📥 Iniciando download: 201910_00549675000194_0101.csv
+2025-12-10 00:50:32 - INFO - [0135] 📥 Iniciando download: 201910_38035010000216_0101.csv
+2025-12-10 00:50:32 - INFO - [0194]    ✅ Download completo: 201810_00549675000518_0101.csv (1057 bytes, 1.5s)
+2025-12-10 00:50:32 - INFO - [0194]    ✅ Movido: 201810_00549675000518_0101.csv
+2025-12-10 00:50:32 - INFO - [0135] 📥 Iniciando download: 201810_38035010000216_0101.csv
+2025-12-10 00:50:33 - INFO - [0180]    ✅ Download completo: 201909_01542240000423_0101.csv (8147 bytes, 1.5s)
+2025-12-10 00:50:33 - INFO - [0180]    ✅ Movido: 201909_01542240000423_0101.csv
+2025-12-10 00:50:33 - INFO - [0180]    ✅ Download completo: 201804_01542240000423_0101.csv (314 bytes, 1.5s)
+2025-12-10 00:50:33 - INFO - [0180]    ✅ Movido: 201804_01542240000423_0101.csv
+2025-12-10 00:50:33 - INFO - [0135]    ✅ Download completo: 201809_38035010000135_0101.csv (12837 bytes, 1.5s)
+2025-12-10 00:50:33 - INFO - [0135]    ✅ Movido: 201809_38035010000135_0101.csv
+2025-12-10 00:50:33 - INFO - [0180] 📥 Iniciando download: 201910_01542240000423_0101.csv
+2025-12-10 00:50:33 - INFO - [0194]    ✅ Download completo: 201806_00549675000518_0101.csv (3309 bytes, 1.5s)
+2025-12-10 00:50:33 - INFO - [0194]    ✅ Movido: 201806_00549675000518_0101.csv
+2025-12-10 00:50:33 - INFO - [0135] 📥 Iniciando download: 201810_38035010000135_0101.csv
+2025-12-10 00:50:33 - INFO - [0194]    ✅ Download completo: 201902_00549675000518_0101.csv (4932 bytes, 1.5s)
+2025-12-10 00:50:33 - INFO - [0194]    ✅ Movido: 201902_00549675000518_0101.csv
+2025-12-10 00:50:33 - INFO - [0194] 📥 Iniciando download: 201807_00549675000518_0101.csv
+2025-12-10 00:50:33 - INFO - [0194]    ✅ Download completo: 201811_00549675000194_0101.csv (30889 bytes, 1.5s)
+2025-12-10 00:50:33 - INFO - [0194]    ✅ Movido: 201811_00549675000194_0101.csv
+2025-12-10 00:50:33 - INFO - [0194] 📥 Iniciando download: 201910_00549675000518_0101.csv
+2025-12-10 00:50:33 - INFO - [0180]    ✅ Download completo: 201809_01542240000342_0101.csv (33219 bytes, 1.5s)
+2025-12-10 00:50:33 - INFO - [0180]    ✅ Movido: 201809_01542240000342_0101.csv
+2025-12-10 00:50:33 - INFO - [0194] 📥 Iniciando download: 201812_00549675000194_0101.csv
+2025-12-10 00:50:33 - INFO - [0194]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:34 - INFO - [0135]    ✅ Download completo: 201909_38035010000135_0101.csv (35798 bytes, 1.5s)
+2025-12-10 00:50:34 - INFO - [0135]    ✅ Movido: 201909_38035010000135_0101.csv
+2025-12-10 00:50:34 - INFO - [0180] 📥 Iniciando download: 201810_01542240000342_0101.csv
+2025-12-10 00:50:34 - INFO - [0194] 📥 Iniciando download: 201811_00549675000518_0101.csv
+2025-12-10 00:50:34 - INFO - [0180]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:34 - INFO - [0135] 📥 Iniciando download: 201910_38035010000135_0101.csv
+2025-12-10 00:50:34 - INFO - [0172]    ✅ Download completo: 201909_28975442000172_0101.csv (31804 bytes, 1.5s)
+2025-12-10 00:50:34 - INFO - [0172]    ✅ Movido: 201909_28975442000172_0101.csv
+2025-12-10 00:50:34 - INFO - [0194]    ✅ Download completo: 201803_00549675000194_0101.csv (130346 bytes, 1.5s)
+2025-12-10 00:50:34 - INFO - [0194]    ✅ Movido: 201803_00549675000194_0101.csv
+2025-12-10 00:50:34 - INFO - [0172] 📥 Iniciando download: 201910_28975442000172_0101.csv
+2025-12-10 00:50:34 - INFO - [0194] 📥 Iniciando download: 201804_00549675000194_0101.csv
+2025-12-10 00:50:34 - INFO - [0110]    ✅ Download completo: 201905_13685709000110_0101.csv (6361 bytes, 1.5s)
+2025-12-10 00:50:34 - INFO - [0110]    ✅ Movido: 201905_13685709000110_0101.csv
+2025-12-10 00:50:34 - INFO - [0110]    ✅ Download completo: 201810_13685709000110_0101.csv (4880 bytes, 1.5s)
+2025-12-10 00:50:34 - INFO - [0110]    ✅ Movido: 201810_13685709000110_0101.csv
+2025-12-10 00:50:34 - INFO - [0194]    ✅ Download completo: 201910_00549675000194_0101.csv (29650 bytes, 1.5s)
+2025-12-10 00:50:34 - INFO - [0194]    ✅ Movido: 201910_00549675000194_0101.csv
+2025-12-10 00:50:35 - INFO - [0110] 📥 Iniciando download: 201811_13685709000110_0101.csv
+2025-12-10 00:50:35 - INFO - [0194] 📥 Iniciando download: 201911_00549675000194_0101.csv
+2025-12-10 00:50:35 - INFO - [0180]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:35 - INFO - [0180] ✅ Download concluído: 10 sucesso, 20 falhas, 1 página(s)
+2025-12-10 00:50:35 - INFO - [0180] ✅ Protocolo 20231227-273516 concluído com sucesso!
+2025-12-10 00:50:35 - INFO - [0180] 
+2025-12-10 00:50:35 - INFO - [0180] 🎉 CNPJ 01542240000180 concluído!
+2025-12-10 00:50:35 - INFO - [0180]    Sucesso: 1/1
+2025-12-10 00:50:35 - INFO - [0180]    Falhas: 0/1
+2025-12-10 00:50:35 - INFO - [0180]    1 aba(s) abertas no browser
+2025-12-10 00:50:35 - INFO - [0180] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:35 - INFO -    ✅ CNPJ 01542240000180 | Protocolo 20231227-273516: sucesso
+2025-12-10 00:50:35 - INFO - [0135]    ✅ Download completo: 201810_38035010000216_0101.csv (16471 bytes, 1.5s)
+2025-12-10 00:50:35 - INFO - [0135]    ✅ Movido: 201810_38035010000216_0101.csv
+2025-12-10 00:50:35 - INFO - [0135]    ✅ Download completo: 201810_38035010000135_0101.csv (31011 bytes, 1.5s)
+2025-12-10 00:50:35 - INFO - [0135]    ✅ Movido: 201810_38035010000135_0101.csv
+2025-12-10 00:50:35 - INFO - [0135] 📥 Iniciando download: 201811_38035010000216_0101.csv
+2025-12-10 00:50:35 - INFO - [0194]    ✅ Download completo: 201807_00549675000518_0101.csv (9203 bytes, 1.5s)
+2025-12-10 00:50:35 - INFO - [0194]    ✅ Movido: 201807_00549675000518_0101.csv
+2025-12-10 00:50:35 - INFO - [0135] 📥 Iniciando download: 201811_38035010000135_0101.csv
+2025-12-10 00:50:35 - INFO - [0194]    ✅ Download completo: 201910_00549675000518_0101.csv (1823 bytes, 1.5s)
+2025-12-10 00:50:35 - INFO - [0194]    ✅ Movido: 201910_00549675000518_0101.csv
+2025-12-10 00:50:35 - INFO - [0180]    ✅ Download completo: 201910_01542240000423_0101.csv (6278 bytes, 1.5s)
+2025-12-10 00:50:35 - INFO - [0180]    ✅ Movido: 201910_01542240000423_0101.csv
+2025-12-10 00:50:35 - INFO - [0194] 📥 Iniciando download: 201808_00549675000518_0101.csv
+2025-12-10 00:50:35 - INFO - [0110]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:50:35 - INFO - [0135]    ✅ Download completo: 201910_38035010000216_0101.csv (17436 bytes, 1.5s)
+2025-12-10 00:50:35 - INFO - [0135]    ✅ Movido: 201910_38035010000216_0101.csv
+2025-12-10 00:50:35 - INFO - [0135]    ✅ Download completo: 202010_38035010000216_0101.csv (17261 bytes, 1.5s)
+2025-12-10 00:50:35 - INFO - [0135]    ✅ Movido: 202010_38035010000216_0101.csv
+2025-12-10 00:50:35 - INFO - [0194] 📥 Iniciando download: 201911_00549675000518_0101.csv
+2025-12-10 00:50:35 - INFO - [0194]    ✅ Download completo: 201812_00549675000194_0101.csv (28543 bytes, 1.5s)
+2025-12-10 00:50:35 - INFO - [0194]    ✅ Movido: 201812_00549675000194_0101.csv
+2025-12-10 00:50:36 - INFO - [0180] 📥 Iniciando download: 201911_01542240000423_0101.csv
+2025-12-10 00:50:36 - INFO - [0110] 📥 Iniciando download: 201906_13685709000110_0101.csv
+2025-12-10 00:50:36 - INFO - [0135] 📥 Iniciando download: 201911_38035010000216_0101.csv
+2025-12-10 00:50:36 - INFO - [0135] 📥 Iniciando download: 202011_38035010000216_0101.csv
+2025-12-10 00:50:36 - INFO - [0180]    ✅ Download completo: 201810_01542240000342_0101.csv (25979 bytes, 1.5s)
+2025-12-10 00:50:36 - INFO - [0180]    ✅ Movido: 201810_01542240000342_0101.csv
+2025-12-10 00:50:36 - INFO - [0194] 📥 Iniciando download: 201801_00549675000194_0101.csv
+2025-12-10 00:50:36 - INFO - [0194]    ✅ Download completo: 201811_00549675000518_0101.csv (1769 bytes, 1.5s)
+2025-12-10 00:50:36 - INFO - [0194]    ✅ Movido: 201811_00549675000518_0101.csv
+2025-12-10 00:50:36 - INFO - [0180] 📥 Iniciando download: 201811_01542240000342_0101.csv
+2025-12-10 00:50:36 - INFO - [0194] 📥 Iniciando download: 201812_00549675000518_0101.csv
+2025-12-10 00:50:36 - INFO - [0135]    ✅ Download completo: 201910_38035010000135_0101.csv (29023 bytes, 1.5s)
+2025-12-10 00:50:36 - INFO - [0135]    ✅ Movido: 201910_38035010000135_0101.csv
+2025-12-10 00:50:36 - INFO - [0172]    ✅ Download completo: 201910_28975442000172_0101.csv (28691 bytes, 1.5s)
+2025-12-10 00:50:36 - INFO - [0172]    ✅ Movido: 201910_28975442000172_0101.csv
+2025-12-10 00:50:36 - INFO - [0194]    ✅ Download completo: 201804_00549675000194_0101.csv (80415 bytes, 1.5s)
+2025-12-10 00:50:36 - INFO - [0194]    ✅ Movido: 201804_00549675000194_0101.csv
+2025-12-10 00:50:36 - INFO - [0135] 📥 Iniciando download: 201911_38035010000135_0101.csv
+2025-12-10 00:50:36 - INFO - [0172] 📥 Iniciando download: 201911_28975442000172_0101.csv
+2025-12-10 00:50:36 - INFO - [0194] 📥 Iniciando download: 201805_00549675000194_0101.csv
+2025-12-10 00:50:37 - INFO - [0110]    ✅ Download completo: 201811_13685709000110_0101.csv (5084 bytes, 1.5s)
+2025-12-10 00:50:37 - INFO - [0110]    ✅ Movido: 201811_13685709000110_0101.csv
+2025-12-10 00:50:37 - INFO - [0194]    ✅ Download completo: 201911_00549675000194_0101.csv (35956 bytes, 1.5s)
+2025-12-10 00:50:37 - INFO - [0194]    ✅ Movido: 201911_00549675000194_0101.csv
+2025-12-10 00:50:37 - INFO - [0110] 📥 Iniciando download: 201812_13685709000110_0101.csv
+2025-12-10 00:50:37 - INFO - [0194] 📥 Iniciando download: 201912_00549675000194_0101.csv
+2025-12-10 00:50:37 - INFO - [0135]    ✅ Download completo: 201811_38035010000216_0101.csv (10280 bytes, 1.5s)
+2025-12-10 00:50:37 - INFO - [0135]    ✅ Movido: 201811_38035010000216_0101.csv
+2025-12-10 00:50:37 - INFO - [0135]    ✅ Download completo: 201811_38035010000135_0101.csv (15979 bytes, 1.5s)
+2025-12-10 00:50:37 - INFO - [0135]    ✅ Movido: 201811_38035010000135_0101.csv
+2025-12-10 00:50:37 - INFO - [0135] 📥 Iniciando download: 201812_38035010000216_0101.csv
+2025-12-10 00:50:37 - INFO - [0194]    ✅ Download completo: 201808_00549675000518_0101.csv (7382 bytes, 1.5s)
+2025-12-10 00:50:37 - INFO - [0194]    ✅ Movido: 201808_00549675000518_0101.csv
+2025-12-10 00:50:38 - INFO - [0135] 📥 Iniciando download: 201812_38035010000135_0101.csv
+2025-12-10 00:50:38 - INFO - [0194]    ✅ Download completo: 201911_00549675000518_0101.csv (3637 bytes, 1.5s)
+2025-12-10 00:50:38 - INFO - [0194]    ✅ Movido: 201911_00549675000518_0101.csv
+2025-12-10 00:50:38 - INFO - [0180]    ✅ Download completo: 201911_01542240000423_0101.csv (4936 bytes, 1.5s)
+2025-12-10 00:50:38 - INFO - [0180]    ✅ Movido: 201911_01542240000423_0101.csv
+2025-12-10 00:50:38 - INFO - [0110]    ✅ Download completo: 201906_13685709000110_0101.csv (4497 bytes, 1.5s)
+2025-12-10 00:50:38 - INFO - [0110]    ✅ Movido: 201906_13685709000110_0101.csv
+2025-12-10 00:50:38 - INFO - [0135]    ✅ Download completo: 201911_38035010000216_0101.csv (16064 bytes, 1.5s)
+2025-12-10 00:50:38 - INFO - [0135]    ✅ Movido: 201911_38035010000216_0101.csv
+2025-12-10 00:50:38 - INFO - [0135]    ✅ Download completo: 202011_38035010000216_0101.csv (16752 bytes, 1.5s)
+2025-12-10 00:50:38 - INFO - [0135]    ✅ Movido: 202011_38035010000216_0101.csv
+2025-12-10 00:50:38 - INFO - [0194] 📥 Iniciando download: 201912_00549675000518_0101.csv
+2025-12-10 00:50:38 - INFO - [0194]    ✅ Download completo: 201801_00549675000194_0101.csv (14724 bytes, 1.5s)
+2025-12-10 00:50:38 - INFO - [0194]    ✅ Movido: 201801_00549675000194_0101.csv
+2025-12-10 00:50:38 - INFO - [0180] 📥 Iniciando download: 201912_01542240000423_0101.csv
+2025-12-10 00:50:38 - INFO - [0110] 📥 Iniciando download: 201907_13685709000110_0101.csv
+2025-12-10 00:50:38 - INFO - [0135] 📥 Iniciando download: 201912_38035010000216_0101.csv
+2025-12-10 00:50:38 - INFO - [0135] 📥 Iniciando download: 202012_38035010000216_0101.csv
+2025-12-10 00:50:38 - INFO - [0180]    ✅ Download completo: 201811_01542240000342_0101.csv (25910 bytes, 1.5s)
+2025-12-10 00:50:38 - INFO - [0180]    ✅ Movido: 201811_01542240000342_0101.csv
+2025-12-10 00:50:38 - INFO - [0194] 📥 Iniciando download: 201802_00549675000194_0101.csv
+2025-12-10 00:50:38 - INFO - [0194]    ✅ Download completo: 201812_00549675000518_0101.csv (5792 bytes, 1.5s)
+2025-12-10 00:50:38 - INFO - [0194]    ✅ Movido: 201812_00549675000518_0101.csv
+2025-12-10 00:50:38 - INFO - [0180] 📥 Iniciando download: 201812_01542240000342_0101.csv
+2025-12-10 00:50:38 - INFO - [0135]    ✅ Download completo: 201911_38035010000135_0101.csv (28651 bytes, 1.5s)
+2025-12-10 00:50:38 - INFO - [0135]    ✅ Movido: 201911_38035010000135_0101.csv
+2025-12-10 00:50:38 - INFO - [0194]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:38 - INFO - [0172]    ✅ Download completo: 201911_28975442000172_0101.csv (14726 bytes, 1.5s)
+2025-12-10 00:50:38 - INFO - [0172]    ✅ Movido: 201911_28975442000172_0101.csv
+2025-12-10 00:50:39 - INFO - [0194]    ✅ Download completo: 201805_00549675000194_0101.csv (103143 bytes, 1.5s)
+2025-12-10 00:50:39 - INFO - [0194]    ✅ Movido: 201805_00549675000194_0101.csv
+2025-12-10 00:50:39 - INFO - [0135] 📥 Iniciando download: 201912_38035010000135_0101.csv
+2025-12-10 00:50:39 - INFO - [0194] 📥 Iniciando download: 201809_00549675000518_0101.csv
+2025-12-10 00:50:39 - INFO - [0172] 📥 Iniciando download: 201912_28975442000172_0101.csv
+2025-12-10 00:50:39 - INFO - [0194] 📥 Iniciando download: 201806_00549675000194_0101.csv
+2025-12-10 00:50:39 - INFO - [0194]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:39 - INFO - [0110]    ✅ Download completo: 201812_13685709000110_0101.csv (6491 bytes, 1.5s)
+2025-12-10 00:50:39 - INFO - [0110]    ✅ Movido: 201812_13685709000110_0101.csv
+2025-12-10 00:50:39 - INFO - [0194]    ✅ Download completo: 201912_00549675000194_0101.csv (39736 bytes, 1.5s)
+2025-12-10 00:50:39 - INFO - [0194]    ✅ Movido: 201912_00549675000194_0101.csv
+2025-12-10 00:50:39 - INFO - [0135]    ✅ Download completo: 201812_38035010000216_0101.csv (17988 bytes, 1.5s)
+2025-12-10 00:50:39 - INFO - [0135]    ✅ Movido: 201812_38035010000216_0101.csv
+2025-12-10 00:50:40 - INFO - [0135]    ✅ Download completo: 201812_38035010000135_0101.csv (35827 bytes, 1.5s)
+2025-12-10 00:50:40 - INFO - [0135]    ✅ Movido: 201812_38035010000135_0101.csv
+2025-12-10 00:50:40 - INFO - [0194]    ✅ Download completo: 201912_00549675000518_0101.csv (5512 bytes, 1.5s)
+2025-12-10 00:50:40 - INFO - [0194]    ✅ Movido: 201912_00549675000518_0101.csv
+2025-12-10 00:50:40 - INFO - [0180]    ✅ Download completo: 201912_01542240000423_0101.csv (5259 bytes, 1.5s)
+2025-12-10 00:50:40 - INFO - [0180]    ✅ Movido: 201912_01542240000423_0101.csv
+2025-12-10 00:50:40 - INFO - [0110]    ✅ Download completo: 201907_13685709000110_0101.csv (5998 bytes, 1.5s)
+2025-12-10 00:50:40 - INFO - [0110]    ✅ Movido: 201907_13685709000110_0101.csv
+2025-12-10 00:50:40 - INFO - [0135]    ✅ Download completo: 201912_38035010000216_0101.csv (22810 bytes, 1.5s)
+2025-12-10 00:50:40 - INFO - [0135]    ✅ Movido: 201912_38035010000216_0101.csv
+2025-12-10 00:50:40 - INFO - [0135]    ✅ Download completo: 202012_38035010000216_0101.csv (15677 bytes, 1.5s)
+2025-12-10 00:50:40 - INFO - [0135]    ✅ Movido: 202012_38035010000216_0101.csv
+2025-12-10 00:50:40 - INFO - [0194]    ✅ Download completo: 201802_00549675000194_0101.csv (23384 bytes, 1.5s)
+2025-12-10 00:50:40 - INFO - [0194]    ✅ Movido: 201802_00549675000194_0101.csv
+2025-12-10 00:50:40 - INFO - [0194]    Processando lote 7 (3 arquivo(s))...
+2025-12-10 00:50:40 - INFO - [0110]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:40 - INFO - [0194]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:40 - INFO - [0194] ✅ Download concluído: 11 sucesso, 22 falhas, 1 página(s)
+2025-12-10 00:50:40 - INFO - [0194] ✅ Protocolo 20231227-273383 concluído com sucesso!
+2025-12-10 00:50:40 - INFO - [0194] 
+2025-12-10 00:50:40 - INFO - [0194] 🎉 CNPJ 00549675000194 concluído!
+2025-12-10 00:50:40 - INFO - [0194]    Sucesso: 1/1
+2025-12-10 00:50:40 - INFO - [0194]    Falhas: 0/1
+2025-12-10 00:50:40 - INFO - [0194]    1 aba(s) abertas no browser
+2025-12-10 00:50:40 - INFO - [0194] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:40 - INFO -    ✅ CNPJ 00549675000194 | Protocolo 20231227-273383: sucesso
+2025-12-10 00:50:40 - INFO - [0110] 📥 Iniciando download: 201908_13685709000110_0101.csv
+2025-12-10 00:50:40 - INFO - [0180]    ✅ Download completo: 201812_01542240000342_0101.csv (29393 bytes, 1.5s)
+2025-12-10 00:50:40 - INFO - [0180]    ✅ Movido: 201812_01542240000342_0101.csv
+2025-12-10 00:50:40 - INFO - [0135]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:41 - INFO - [0135]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:41 - INFO - [0135]    ✅ Download completo: 201912_38035010000135_0101.csv (21015 bytes, 1.5s)
+2025-12-10 00:50:41 - INFO - [0135]    ✅ Movido: 201912_38035010000135_0101.csv
+2025-12-10 00:50:41 - INFO - [0194]    ✅ Download completo: 201809_00549675000518_0101.csv (5484 bytes, 1.5s)
+2025-12-10 00:50:41 - INFO - [0194]    ✅ Movido: 201809_00549675000518_0101.csv
+2025-12-10 00:50:41 - INFO - [0172]    ✅ Download completo: 201912_28975442000172_0101.csv (36387 bytes, 1.5s)
+2025-12-10 00:50:41 - INFO - [0172]    ✅ Movido: 201912_28975442000172_0101.csv
+2025-12-10 00:50:41 - INFO - [0194]    ✅ Download completo: 201806_00549675000194_0101.csv (131099 bytes, 1.5s)
+2025-12-10 00:50:41 - INFO - [0194]    ✅ Movido: 201806_00549675000194_0101.csv
+2025-12-10 00:50:41 - INFO - [0194]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:41 - INFO - [0180]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:41 - INFO - [0194] 📥 Iniciando download: 201810_00549675000518_0101.csv
+2025-12-10 00:50:41 - INFO - [0135]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:41 - INFO - [0135]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:41 - INFO - [0194]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:41 - INFO - [0110]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:50:41 - INFO - [0194]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:50:41 - INFO - [0180]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:41 - INFO - [0135]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:50:42 - INFO - [0135]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:50:42 - INFO - [0135]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:42 - INFO - [0172]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:42 - INFO - [0194]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:42 - INFO - [0194]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:50:42 - INFO - [0180]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:50:42 - INFO - [0135]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:50:42 - INFO - [0135]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:50:42 - INFO - [0194]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:50:42 - INFO - [0194]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:50:42 - INFO - [0110]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:50:42 - INFO - [0194] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:50:42 - INFO - [0194] ✅ Protocolo 20231226-272985 concluído com sucesso!
+2025-12-10 00:50:42 - INFO - [0194] 
+2025-12-10 00:50:42 - INFO - [0194] 🎉 CNPJ 00549675000194 concluído!
+2025-12-10 00:50:42 - INFO - [0194]    Sucesso: 1/1
+2025-12-10 00:50:42 - INFO - [0194]    Falhas: 0/1
+2025-12-10 00:50:42 - INFO - [0194]    1 aba(s) abertas no browser
+2025-12-10 00:50:42 - INFO - [0194] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:42 - INFO -    ✅ CNPJ 00549675000194 | Protocolo 20231226-272985: sucesso
+2025-12-10 00:50:42 - INFO - [0110] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:50:42 - INFO - [0110] ✅ Protocolo 20231227-273672 concluído com sucesso!
+2025-12-10 00:50:42 - INFO - [0110] 
+2025-12-10 00:50:42 - INFO - [0110] 🎉 CNPJ 13685709000110 concluído!
+2025-12-10 00:50:42 - INFO - [0110]    Sucesso: 1/1
+2025-12-10 00:50:42 - INFO - [0110]    Falhas: 0/1
+2025-12-10 00:50:42 - INFO - [0110]    1 aba(s) abertas no browser
+2025-12-10 00:50:42 - INFO - [0110] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:42 - INFO -    ✅ CNPJ 13685709000110 | Protocolo 20231227-273672: sucesso
+2025-12-10 00:50:42 - INFO - [0110]    ✅ Download completo: 201908_13685709000110_0101.csv (6153 bytes, 1.5s)
+2025-12-10 00:50:42 - INFO - [0110]    ✅ Movido: 201908_13685709000110_0101.csv
+2025-12-10 00:50:42 - INFO - [0180]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:50:42 - INFO - [0135]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:50:42 - INFO - [0110] 📥 Iniciando download: 201909_13685709000110_0101.csv
+2025-12-10 00:50:42 - INFO - [0135] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:50:42 - INFO - [0135] ✅ Protocolo 20231226-273167 concluído com sucesso!
+2025-12-10 00:50:42 - INFO - [0135] 
+2025-12-10 00:50:42 - INFO - [0135] 🎉 CNPJ 38035010000135 concluído!
+2025-12-10 00:50:42 - INFO - [0135]    Sucesso: 1/1
+2025-12-10 00:50:42 - INFO - [0135]    Falhas: 0/1
+2025-12-10 00:50:42 - INFO - [0135]    1 aba(s) abertas no browser
+2025-12-10 00:50:42 - INFO - [0135] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:42 - INFO -    ✅ CNPJ 38035010000135 | Protocolo 20231226-273167: sucesso
+2025-12-10 00:50:43 - INFO - [0135]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:50:43 - INFO - [0135] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:50:43 - INFO - [0135] ✅ Protocolo 20231226-272917 concluído com sucesso!
+2025-12-10 00:50:43 - INFO - [0135] 
+2025-12-10 00:50:43 - INFO - [0135] 🎉 CNPJ 38035010000135 concluído!
+2025-12-10 00:50:43 - INFO - [0135]    Sucesso: 1/1
+2025-12-10 00:50:43 - INFO - [0135]    Falhas: 0/1
+2025-12-10 00:50:43 - INFO - [0135]    1 aba(s) abertas no browser
+2025-12-10 00:50:43 - INFO - [0135] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:43 - INFO -    ✅ CNPJ 38035010000135 | Protocolo 20231226-272917: sucesso
+2025-12-10 00:50:43 - INFO - [0135]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:50:43 - INFO - [0172]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:50:43 - INFO - [0194]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:50:43 - INFO - [0194]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:50:43 - INFO - [0180]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:50:43 - INFO - [0194] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:50:43 - INFO - [0180] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:50:43 - INFO - [0194] ✅ Protocolo 20231227-273401 concluído com sucesso!
+2025-12-10 00:50:43 - INFO - [0180] ✅ Protocolo 20231227-273505 concluído com sucesso!
+2025-12-10 00:50:43 - INFO - [0194] 
+2025-12-10 00:50:43 - INFO - [0180] 
+2025-12-10 00:50:43 - INFO - [0180] 🎉 CNPJ 01542240000180 concluído!
+2025-12-10 00:50:43 - INFO - [0194] 🎉 CNPJ 00549675000194 concluído!
+2025-12-10 00:50:43 - INFO - [0180]    Sucesso: 1/1
+2025-12-10 00:50:43 - INFO - [0194]    Sucesso: 1/1
+2025-12-10 00:50:43 - INFO - [0180]    Falhas: 0/1
+2025-12-10 00:50:43 - INFO - [0194]    Falhas: 0/1
+2025-12-10 00:50:43 - INFO - [0180]    1 aba(s) abertas no browser
+2025-12-10 00:50:43 - INFO - [0194]    1 aba(s) abertas no browser
+2025-12-10 00:50:43 - INFO - [0180] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:43 - INFO - [0194] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:43 - INFO -    ✅ CNPJ 01542240000180 | Protocolo 20231227-273505: sucesso
+2025-12-10 00:50:43 - INFO -    ✅ CNPJ 00549675000194 | Protocolo 20231227-273401: sucesso
+2025-12-10 00:50:43 - INFO - [0194]    ✅ Download completo: 201810_00549675000518_0101.csv (7321 bytes, 1.5s)
+2025-12-10 00:50:43 - INFO - [0194]    ✅ Movido: 201810_00549675000518_0101.csv
+2025-12-10 00:50:43 - INFO - [0135]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:50:43 - INFO - [0135]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:50:43 - INFO - [0135] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:50:43 - INFO - [0135] ✅ Protocolo 20231226-273171 concluído com sucesso!
+2025-12-10 00:50:43 - INFO - [0135] 
+2025-12-10 00:50:43 - INFO - [0135] 🎉 CNPJ 38035010000135 concluído!
+2025-12-10 00:50:43 - INFO - [0135]    Sucesso: 1/1
+2025-12-10 00:50:43 - INFO - [0135]    Falhas: 0/1
+2025-12-10 00:50:43 - INFO - [0135]    1 aba(s) abertas no browser
+2025-12-10 00:50:43 - INFO - [0135] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:43 - INFO -    ✅ CNPJ 38035010000135 | Protocolo 20231226-273171: sucesso
+2025-12-10 00:50:43 - INFO - [0135] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:50:43 - INFO - [0135] ✅ Protocolo 20231226-273181 concluído com sucesso!
+2025-12-10 00:50:43 - INFO - [0135] 
+2025-12-10 00:50:43 - INFO - [0135] 🎉 CNPJ 38035010000135 concluído!
+2025-12-10 00:50:43 - INFO - [0135]    Sucesso: 1/1
+2025-12-10 00:50:43 - INFO - [0135]    Falhas: 0/1
+2025-12-10 00:50:43 - INFO - [0135]    1 aba(s) abertas no browser
+2025-12-10 00:50:43 - INFO - [0135] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:43 - INFO -    ✅ CNPJ 38035010000135 | Protocolo 20231226-273181: sucesso
+2025-12-10 00:50:43 - INFO - [0194]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:50:43 - INFO - [0194] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:50:43 - INFO - [0194] ✅ Protocolo 20231226-272978 concluído com sucesso!
+2025-12-10 00:50:43 - INFO - [0194] 
+2025-12-10 00:50:43 - INFO - [0194] 🎉 CNPJ 00549675000194 concluído!
+2025-12-10 00:50:43 - INFO - [0194]    Sucesso: 1/1
+2025-12-10 00:50:43 - INFO - [0194]    Falhas: 0/1
+2025-12-10 00:50:43 - INFO - [0194]    1 aba(s) abertas no browser
+2025-12-10 00:50:43 - INFO - [0194] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:43 - INFO -    ✅ CNPJ 00549675000194 | Protocolo 20231226-272978: sucesso
+2025-12-10 00:50:43 - INFO - [0194] 📥 Iniciando download: 201811_00549675000518_0101.csv
+2025-12-10 00:50:43 - INFO - [0180]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:50:43 - INFO - [0180] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:50:43 - INFO - [0180] ✅ Protocolo 20231227-273473 concluído com sucesso!
+2025-12-10 00:50:43 - INFO - [0180] 
+2025-12-10 00:50:43 - INFO - [0180] 🎉 CNPJ 01542240000180 concluído!
+2025-12-10 00:50:43 - INFO - [0180]    Sucesso: 1/1
+2025-12-10 00:50:43 - INFO - [0180]    Falhas: 0/1
+2025-12-10 00:50:43 - INFO - [0180]    1 aba(s) abertas no browser
+2025-12-10 00:50:43 - INFO - [0180] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:43 - INFO -    ✅ CNPJ 01542240000180 | Protocolo 20231227-273473: sucesso
+2025-12-10 00:50:44 - INFO - [0135]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:50:44 - INFO - [0135] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:50:44 - INFO - [0135] ✅ Protocolo 20231226-272932 concluído com sucesso!
+2025-12-10 00:50:44 - INFO - [0135] 
+2025-12-10 00:50:44 - INFO - [0135] 🎉 CNPJ 38035010000135 concluído!
+2025-12-10 00:50:44 - INFO - [0135]    Sucesso: 1/1
+2025-12-10 00:50:44 - INFO - [0135]    Falhas: 0/1
+2025-12-10 00:50:44 - INFO - [0135]    1 aba(s) abertas no browser
+2025-12-10 00:50:44 - INFO - [0135] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:44 - INFO -    ✅ CNPJ 38035010000135 | Protocolo 20231226-272932: sucesso
+2025-12-10 00:50:44 - INFO - [0172]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:50:44 - INFO - [0172] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:50:44 - INFO - [0194]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:50:44 - INFO - [0172] ✅ Protocolo 20231227-273612 concluído com sucesso!
+2025-12-10 00:50:44 - INFO - [0172] 
+2025-12-10 00:50:44 - INFO - [0172] 🎉 CNPJ 28975442000172 concluído!
+2025-12-10 00:50:44 - INFO - [0172]    Sucesso: 1/1
+2025-12-10 00:50:44 - INFO - [0172]    Falhas: 0/1
+2025-12-10 00:50:44 - INFO - [0172]    1 aba(s) abertas no browser
+2025-12-10 00:50:44 - INFO - [0172] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:44 - INFO -    ✅ CNPJ 28975442000172 | Protocolo 20231227-273612: sucesso
+2025-12-10 00:50:44 - INFO - [0194] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:50:44 - INFO - [0194] ✅ Protocolo 20231226-273022 concluído com sucesso!
+2025-12-10 00:50:44 - INFO - [0194] 
+2025-12-10 00:50:44 - INFO - [0194] 🎉 CNPJ 00549675000194 concluído!
+2025-12-10 00:50:44 - INFO - [0194]    Sucesso: 1/1
+2025-12-10 00:50:44 - INFO - [0194]    Falhas: 0/1
+2025-12-10 00:50:44 - INFO - [0194]    1 aba(s) abertas no browser
+2025-12-10 00:50:44 - INFO - [0194] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:44 - INFO -    ✅ CNPJ 00549675000194 | Protocolo 20231226-273022: sucesso
+2025-12-10 00:50:44 - INFO - [0110]    ✅ Download completo: 201909_13685709000110_0101.csv (4288 bytes, 1.5s)
+2025-12-10 00:50:44 - INFO - [0110]    ✅ Movido: 201909_13685709000110_0101.csv
+2025-12-10 00:50:45 - INFO - [0110] 📥 Iniciando download: 201910_13685709000110_0101.csv
+2025-12-10 00:50:45 - INFO - [0194]    ✅ Download completo: 201811_00549675000518_0101.csv (6456 bytes, 1.5s)
+2025-12-10 00:50:45 - INFO - [0194]    ✅ Movido: 201811_00549675000518_0101.csv
+2025-12-10 00:50:45 - INFO - [0194] 📥 Iniciando download: 201812_00549675000518_0101.csv
+2025-12-10 00:50:47 - INFO - [0110]    ✅ Download completo: 201910_13685709000110_0101.csv (6746 bytes, 1.5s)
+2025-12-10 00:50:47 - INFO - [0110]    ✅ Movido: 201910_13685709000110_0101.csv
+2025-12-10 00:50:47 - INFO - [0194]    ✅ Download completo: 201812_00549675000518_0101.csv (9102 bytes, 1.5s)
+2025-12-10 00:50:47 - INFO - [0194]    ✅ Movido: 201812_00549675000518_0101.csv
+2025-12-10 00:50:48 - INFO - [0110]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:50:48 - INFO - [0110] 📥 Iniciando download: 201911_13685709000110_0101.csv
+2025-12-10 00:50:48 - INFO - [0194]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:50 - INFO - [0194]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:50:50 - INFO - [0110]    ✅ Download completo: 201911_13685709000110_0101.csv (6545 bytes, 1.5s)
+2025-12-10 00:50:50 - INFO - [0110]    ✅ Movido: 201911_13685709000110_0101.csv
+2025-12-10 00:50:50 - INFO - [0110] 📥 Iniciando download: 201912_13685709000110_0101.csv
+2025-12-10 00:50:51 - INFO - [0194]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:50:51 - INFO - [0194] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:50:51 - INFO - [0194] ✅ Protocolo 20231227-273407 concluído com sucesso!
+2025-12-10 00:50:51 - INFO - [0194] 
+2025-12-10 00:50:51 - INFO - [0194] 🎉 CNPJ 00549675000194 concluído!
+2025-12-10 00:50:51 - INFO - [0194]    Sucesso: 1/1
+2025-12-10 00:50:51 - INFO - [0194]    Falhas: 0/1
+2025-12-10 00:50:51 - INFO - [0194]    1 aba(s) abertas no browser
+2025-12-10 00:50:51 - INFO - [0194] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:50:51 - INFO -    ✅ CNPJ 00549675000194 | Protocolo 20231227-273407: sucesso
+2025-12-10 00:50:52 - INFO - [0110]    ✅ Download completo: 201912_13685709000110_0101.csv (5992 bytes, 1.5s)
+2025-12-10 00:50:52 - INFO - [0110]    ✅ Movido: 201912_13685709000110_0101.csv
+2025-12-10 00:50:53 - INFO - [0110] 📥 Iniciando download: 201901_13685709000110_0101.csv
+2025-12-10 00:50:55 - INFO - [0110]    ✅ Download completo: 201901_13685709000110_0101.csv (1459 bytes, 1.5s)
+2025-12-10 00:50:55 - INFO - [0110]    ✅ Movido: 201901_13685709000110_0101.csv
+2025-12-10 00:50:55 - INFO - [0110] 📥 Iniciando download: 201902_13685709000110_0101.csv
+2025-12-10 00:50:57 - INFO - [0110]    ✅ Download completo: 201902_13685709000110_0101.csv (4967 bytes, 1.5s)
+2025-12-10 00:50:57 - INFO - [0110]    ✅ Movido: 201902_13685709000110_0101.csv
+2025-12-10 00:50:58 - INFO - [0110]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:50:59 - INFO - [0110]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:51:00 - INFO - [0110]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:51:00 - INFO - [0110] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:51:00 - INFO - [0110] ✅ Protocolo 20231227-273680 concluído com sucesso!
+2025-12-10 00:51:00 - INFO - [0110] 
+2025-12-10 00:51:00 - INFO - [0110] 🎉 CNPJ 13685709000110 concluído!
+2025-12-10 00:51:00 - INFO - [0110]    Sucesso: 1/1
+2025-12-10 00:51:00 - INFO - [0110]    Falhas: 0/1
+2025-12-10 00:51:00 - INFO - [0110]    1 aba(s) abertas no browser
+2025-12-10 00:51:00 - INFO - [0110] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:51:00 - INFO -    ✅ CNPJ 13685709000110 | Protocolo 20231227-273680: sucesso
+2025-12-10 00:51:11 - INFO - [0135]    ⚠️ Timeout aguardando download: 201801_38035010000135_0101.csv
+2025-12-10 00:51:11 - INFO - [0135] 📥 Iniciando download: 201802_38035010000135_0101.csv
+2025-12-10 00:51:13 - INFO - [0135]    ✅ Download completo: 201802_38035010000135_0101.csv (65191 bytes, 1.5s)
+2025-12-10 00:51:13 - INFO - [0135]    ✅ Movido: 201802_38035010000135_0101.csv
+2025-12-10 00:51:14 - INFO - [0135] 📥 Iniciando download: 201803_38035010000135_0101.csv
+2025-12-10 00:51:16 - INFO - [0135]    ✅ Download completo: 201803_38035010000135_0101.csv (44419 bytes, 1.5s)
+2025-12-10 00:51:16 - INFO - [0135]    ✅ Movido: 201803_38035010000135_0101.csv
+2025-12-10 00:51:17 - INFO - [0135]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:51:17 - INFO - [0135] 📥 Iniciando download: 201804_38035010000135_0101.csv
+2025-12-10 00:51:19 - INFO - [0135]    ✅ Download completo: 201804_38035010000135_0101.csv (48092 bytes, 1.5s)
+2025-12-10 00:51:19 - INFO - [0135]    ✅ Movido: 201804_38035010000135_0101.csv
+2025-12-10 00:51:19 - INFO - [0135] 📥 Iniciando download: 201805_38035010000135_0101.csv
+2025-12-10 00:51:21 - INFO - [0135]    ✅ Download completo: 201805_38035010000135_0101.csv (60545 bytes, 1.5s)
+2025-12-10 00:51:21 - INFO - [0135]    ✅ Movido: 201805_38035010000135_0101.csv
+2025-12-10 00:51:22 - INFO - [0135] 📥 Iniciando download: 201806_38035010000135_0101.csv
+2025-12-10 00:51:24 - INFO - [0135]    ✅ Download completo: 201806_38035010000135_0101.csv (26743 bytes, 1.5s)
+2025-12-10 00:51:24 - INFO - [0135]    ✅ Movido: 201806_38035010000135_0101.csv
+2025-12-10 00:51:24 - INFO - [0135] 📥 Iniciando download: 201807_38035010000135_0101.csv
+2025-12-10 00:51:26 - INFO - [0135]    ✅ Download completo: 201807_38035010000135_0101.csv (58476 bytes, 1.5s)
+2025-12-10 00:51:26 - INFO - [0135]    ✅ Movido: 201807_38035010000135_0101.csv
+2025-12-10 00:51:26 - INFO - [0135] 📥 Iniciando download: 201808_38035010000135_0101.csv
+2025-12-10 00:51:28 - INFO - [0135]    ✅ Download completo: 201808_38035010000135_0101.csv (37689 bytes, 1.5s)
+2025-12-10 00:51:28 - INFO - [0135]    ✅ Movido: 201808_38035010000135_0101.csv
+2025-12-10 00:51:29 - INFO - [0135]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:51:29 - INFO - [0135] 📥 Iniciando download: 201809_38035010000135_0101.csv
+2025-12-10 00:51:31 - INFO - [0135]    ✅ Download completo: 201809_38035010000135_0101.csv (51115 bytes, 1.5s)
+2025-12-10 00:51:31 - INFO - [0135]    ✅ Movido: 201809_38035010000135_0101.csv
+2025-12-10 00:51:32 - INFO - [0135] 📥 Iniciando download: 201810_38035010000135_0101.csv
+2025-12-10 00:51:34 - INFO - [0135]    ✅ Download completo: 201810_38035010000135_0101.csv (83973 bytes, 1.5s)
+2025-12-10 00:51:34 - INFO - [0135]    ✅ Movido: 201810_38035010000135_0101.csv
+2025-12-10 00:51:34 - INFO - [0135] 📥 Iniciando download: 201811_38035010000135_0101.csv
+2025-12-10 00:51:36 - INFO - [0135]    ✅ Download completo: 201811_38035010000135_0101.csv (77455 bytes, 1.5s)
+2025-12-10 00:51:36 - INFO - [0135]    ✅ Movido: 201811_38035010000135_0101.csv
+2025-12-10 00:51:36 - INFO - [0135] 📥 Iniciando download: 201812_38035010000135_0101.csv
+2025-12-10 00:51:38 - INFO - [0135]    ✅ Download completo: 201812_38035010000135_0101.csv (62527 bytes, 1.5s)
+2025-12-10 00:51:38 - INFO - [0135]    ✅ Movido: 201812_38035010000135_0101.csv
+2025-12-10 00:51:39 - INFO - [0135]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:51:40 - INFO - [0135]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:51:41 - INFO - [0135]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:51:41 - INFO - [0135] ✅ Download concluído: 11 sucesso, 25 falhas, 1 página(s)
+2025-12-10 00:51:41 - INFO - [0135] ✅ Protocolo 20231226-272927 concluído com sucesso!
+2025-12-10 00:51:41 - INFO - [0135] 
+2025-12-10 00:51:41 - INFO - [0135] 🎉 CNPJ 38035010000135 concluído!
+2025-12-10 00:51:41 - INFO - [0135]    Sucesso: 1/1
+2025-12-10 00:51:41 - INFO - [0135]    Falhas: 0/1
+2025-12-10 00:51:41 - INFO - [0135]    1 aba(s) abertas no browser
+2025-12-10 00:51:41 - INFO - [0135] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:51:41 - INFO -    ✅ CNPJ 38035010000135 | Protocolo 20231226-272927: sucesso
+2025-12-10 00:51:41 - INFO -    [21] CNPJ: 01542240000180 | Protocolo: 20231227-273498 → Grid (0,0)
+2025-12-10 00:51:41 - INFO - [0180] Iniciando navegador Chrome...
+2025-12-10 00:51:41 - INFO -    [22] CNPJ: 13685709000110 | Protocolo: 20231227-273686 → Grid (0,1)
+2025-12-10 00:51:41 - INFO - [0110] Iniciando navegador Chrome...
+2025-12-10 00:51:41 - INFO -    [23] CNPJ: 28975442000172 | Protocolo: 20231227-273622 → Grid (0,2)
+2025-12-10 00:51:41 - INFO - [0172] Iniciando navegador Chrome...
+2025-12-10 00:51:41 - INFO -    [24] CNPJ: 28975442000172 | Protocolo: 20231227-273601 → Grid (0,3)
+2025-12-10 00:51:41 - INFO - [0172] Iniciando navegador Chrome...
+2025-12-10 00:51:42 - INFO - [0172] Browser posicionado em grid (0,2): 2512,0 (1256x675)
+2025-12-10 00:51:42 - INFO - [0172] 📡 Testando carregamento inicial...
+2025-12-10 00:51:42 - INFO - [0172] Browser posicionado em grid (0,3): 3768,0 (1256x675)
+2025-12-10 00:51:42 - INFO - [0172] 📡 Testando carregamento inicial...
+2025-12-10 00:51:43 - INFO - [0180] Browser posicionado em grid (0,0): 0,0 (1256x675)
+2025-12-10 00:51:43 - INFO - [0180] 📡 Testando carregamento inicial...
+2025-12-10 00:51:43 - INFO - [0110] Browser posicionado em grid (0,1): 1256,0 (1256x675)
+2025-12-10 00:51:43 - INFO - [0110] 📡 Testando carregamento inicial...
+2025-12-10 00:51:45 - INFO - [0172] ✅ Página carregada com sucesso
+2025-12-10 00:51:45 - INFO - [0172] ✅ Navegador configurado e testado!
+2025-12-10 00:51:45 - INFO - [0172] 🌐 Browser criado para CNPJ 28975442000172
+2025-12-10 00:51:45 - INFO - [0172] 📋 1 protocolo(s) para processar
+2025-12-10 00:51:45 - INFO - [0172] 
+2025-12-10 00:51:45 - INFO - [0172] [Aba 1/1] Protocolo: 20231227-273622
+2025-12-10 00:51:45 - INFO - [0172] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:51:45 - INFO - [0110] ✅ Página carregada com sucesso
+2025-12-10 00:51:45 - INFO - [0110] ✅ Navegador configurado e testado!
+2025-12-10 00:51:45 - INFO - [0110] 🌐 Browser criado para CNPJ 13685709000110
+2025-12-10 00:51:45 - INFO - [0110] 📋 1 protocolo(s) para processar
+2025-12-10 00:51:45 - INFO - [0110] 
+2025-12-10 00:51:45 - INFO - [0110] [Aba 1/1] Protocolo: 20231227-273686
+2025-12-10 00:51:45 - INFO - [0110] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:51:45 - INFO - [0172] ✅ Página carregada com sucesso
+2025-12-10 00:51:45 - INFO - [0172] ✅ Navegador configurado e testado!
+2025-12-10 00:51:45 - INFO - [0172] 🌐 Browser criado para CNPJ 28975442000172
+2025-12-10 00:51:45 - INFO - [0172] 📋 1 protocolo(s) para processar
+2025-12-10 00:51:45 - INFO - [0172] 
+2025-12-10 00:51:45 - INFO - [0172] [Aba 1/1] Protocolo: 20231227-273601
+2025-12-10 00:51:45 - INFO - [0172] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:51:45 - INFO - [0180] ✅ Página carregada com sucesso
+2025-12-10 00:51:45 - INFO - [0180] ✅ Navegador configurado e testado!
+2025-12-10 00:51:45 - INFO - [0180] 🌐 Browser criado para CNPJ 01542240000180
+2025-12-10 00:51:45 - INFO - [0180] 📋 1 protocolo(s) para processar
+2025-12-10 00:51:45 - INFO - [0180] 
+2025-12-10 00:51:45 - INFO - [0180] [Aba 1/1] Protocolo: 20231227-273498
+2025-12-10 00:51:45 - INFO - [0180] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 00:51:47 - INFO - [0172] Preenchendo formulário para protocolo 20231227-273622...
+2025-12-10 00:51:47 - INFO - [0172] 📝 Tentativa 1/5
+2025-12-10 00:51:47 - INFO - [0172] Aguardando página carregar...
+2025-12-10 00:51:47 - INFO - [0110] Preenchendo formulário para protocolo 20231227-273686...
+2025-12-10 00:51:47 - INFO - [0110] 📝 Tentativa 1/5
+2025-12-10 00:51:47 - INFO - [0110] Aguardando página carregar...
+2025-12-10 00:51:47 - INFO - [0172] Preenchendo formulário para protocolo 20231227-273601...
+2025-12-10 00:51:47 - INFO - [0172] 📝 Tentativa 1/5
+2025-12-10 00:51:47 - INFO - [0172] Aguardando página carregar...
+2025-12-10 00:51:47 - INFO - [0180] Preenchendo formulário para protocolo 20231227-273498...
+2025-12-10 00:51:47 - INFO - [0180] 📝 Tentativa 1/5
+2025-12-10 00:51:47 - INFO - [0180] Aguardando página carregar...
+2025-12-10 00:51:49 - INFO - [0172] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:51:49 - INFO - [0172]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:51:49 - INFO - [0172] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:51:49 - INFO - [0172] Preenchendo campo de protocolo...
+2025-12-10 00:51:49 - INFO - [0110] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:51:49 - INFO - [0110]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:51:49 - INFO - [0110] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 00:51:49 - INFO - [0110] Preenchendo campo de protocolo...
+2025-12-10 00:51:49 - INFO - [0172] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:51:49 - INFO - [0172]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:51:49 - INFO - [0180] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 00:51:49 - INFO - [0180]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 00:51:50 - INFO - [0172] ✅ Protocolo preenchido
+2025-12-10 00:51:50 - INFO - [0110] ✅ Protocolo preenchido
+2025-12-10 00:51:51 - INFO - [0172] Selecionando CNPJ...
+2025-12-10 00:51:51 - INFO - [0110] Selecionando CNPJ...
+2025-12-10 00:51:52 - INFO - [0172] ✅ CNPJ selecionado
+2025-12-10 00:51:52 - INFO - [0110] ✅ CNPJ selecionado
+2025-12-10 00:51:52 - INFO - [0172] 📝 Usando CNPJ original: 28975442000172
+2025-12-10 00:51:53 - INFO - [0110] 📝 Usando CNPJ original: 13685709000110
+2025-12-10 00:51:54 - INFO - [0172] ✅ CNPJ preenchido (original)
+2025-12-10 00:51:54 - INFO - [0110] ✅ CNPJ preenchido (original)
+2025-12-10 00:51:54 - INFO - [0172] Clicando em Consultar...
+2025-12-10 00:51:54 - INFO - [0110] Clicando em Consultar...
+2025-12-10 00:51:55 - INFO - [0172] Aguardando resultados...
+2025-12-10 00:51:55 - INFO - [0172] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:51:55 - INFO - [0110] Aguardando resultados...
+2025-12-10 00:51:55 - INFO - [0110] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:51:56 - INFO - [0172] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:51:56 - INFO - [0172] ✅ Formulário enviado com sucesso!
+2025-12-10 00:51:56 - INFO - [0172] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:51:56 - INFO - [0110] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:51:56 - INFO - [0110] ✅ Formulário enviado com sucesso!
+2025-12-10 00:51:56 - INFO - [0110] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:51:56 - INFO - [0172] ✅ Modal aberto
+2025-12-10 00:51:57 - INFO - [0110] ✅ Modal aberto
+2025-12-10 00:51:57 - INFO - [0172] 📜 Rolando até o final do histórico...
+2025-12-10 00:51:58 - INFO - [0110] 📜 Rolando até o final do histórico...
+2025-12-10 00:51:58 - INFO - [0172] ✅ Rolagem concluída
+2025-12-10 00:51:58 - INFO - [0172] 📊 Extraindo histórico...
+2025-12-10 00:51:58 - INFO - [0172] ✅ 4 registros extraídos
+2025-12-10 00:51:58 - INFO - [0172] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_28975442000172_20231227-273622.csv
+2025-12-10 00:51:58 - INFO - [0172] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:51:58 - INFO - [0172] 🔍 Buscando anexos...
+2025-12-10 00:51:58 - INFO - [0172] 📄 Página 1...
+2025-12-10 00:51:58 - INFO - [0172]    Encontrados 24 anexo(s)
+2025-12-10 00:51:58 - INFO - [0172]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:51:58 - INFO - [0110] ✅ Rolagem concluída
+2025-12-10 00:51:58 - INFO - [0110] 📊 Extraindo histórico...
+2025-12-10 00:51:58 - INFO - [0110] ✅ 4 registros extraídos
+2025-12-10 00:51:58 - INFO - [0110] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_13685709000110_20231227-273686.csv
+2025-12-10 00:51:58 - INFO - [0110] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:51:58 - INFO - [0110] 🔍 Buscando anexos...
+2025-12-10 00:51:58 - INFO - [0110] 📄 Página 1...
+2025-12-10 00:51:58 - INFO - [0110]    Encontrados 36 anexo(s)
+2025-12-10 00:51:58 - INFO - [0110]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:51:59 - INFO - [0172]    Ainda aguardando... (10s decorridos)
+2025-12-10 00:51:59 - INFO - [0172]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:51:59 - INFO - [0180]    Ainda aguardando... (10s decorridos)
+2025-12-10 00:51:59 - INFO - [0172] 📥 Iniciando download: 201805_28975442000172_0101.csv
+2025-12-10 00:51:59 - INFO - [0110]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:52:00 - INFO - [0110]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:52:00 - INFO - [0110] 📥 Iniciando download: 201801_13685709000110_0101.csv
+2025-12-10 00:52:02 - INFO - [0172]    ✅ Download completo: 201805_28975442000172_0101.csv (130361 bytes, 1.5s)
+2025-12-10 00:52:02 - INFO - [0172]    ✅ Movido: 201805_28975442000172_0101.csv
+2025-12-10 00:52:02 - INFO - [0172] 📥 Iniciando download: 201806_28975442000172_0101.csv
+2025-12-10 00:52:02 - INFO - [0110]    ✅ Download completo: 201801_13685709000110_0101.csv (5680 bytes, 1.5s)
+2025-12-10 00:52:02 - INFO - [0110]    ✅ Movido: 201801_13685709000110_0101.csv
+2025-12-10 00:52:03 - INFO - [0110] 📥 Iniciando download: 201802_13685709000110_0101.csv
+2025-12-10 00:52:04 - INFO - [0172]    ✅ Download completo: 201806_28975442000172_0101.csv (162368 bytes, 1.5s)
+2025-12-10 00:52:04 - INFO - [0172]    ✅ Movido: 201806_28975442000172_0101.csv
+2025-12-10 00:52:05 - INFO - [0110]    ✅ Download completo: 201802_13685709000110_0101.csv (8969 bytes, 1.5s)
+2025-12-10 00:52:05 - INFO - [0110]    ✅ Movido: 201802_13685709000110_0101.csv
+2025-12-10 00:52:05 - INFO - [0172]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:52:05 - INFO - [0110] 📥 Iniciando download: 201803_13685709000110_0101.csv
+2025-12-10 00:52:05 - INFO - [0172] 📥 Iniciando download: 201807_28975442000172_0101.csv
+2025-12-10 00:52:07 - INFO - [0110]    ✅ Download completo: 201803_13685709000110_0101.csv (11038 bytes, 1.5s)
+2025-12-10 00:52:07 - INFO - [0110]    ✅ Movido: 201803_13685709000110_0101.csv
+2025-12-10 00:52:07 - INFO - [0172] ✅ CAPTCHA resolvido! (levou 17.7s, 36 verificações)
+2025-12-10 00:52:07 - INFO - [0172] Preenchendo campo de protocolo...
+2025-12-10 00:52:07 - INFO - [0172]    ✅ Download completo: 201807_28975442000172_0101.csv (196282 bytes, 1.5s)
+2025-12-10 00:52:07 - INFO - [0172]    ✅ Movido: 201807_28975442000172_0101.csv
+2025-12-10 00:52:07 - INFO - [0180] ✅ CAPTCHA resolvido! (levou 17.7s, 36 verificações)
+2025-12-10 00:52:07 - INFO - [0180] Preenchendo campo de protocolo...
+2025-12-10 00:52:07 - INFO - [0172] 📥 Iniciando download: 201808_28975442000172_0101.csv
+2025-12-10 00:52:08 - INFO - [0110]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:52:08 - INFO - [0110] 📥 Iniciando download: 201804_13685709000110_0101.csv
+2025-12-10 00:52:08 - INFO - [0172] ✅ Protocolo preenchido
+2025-12-10 00:52:09 - INFO - [0180] ✅ Protocolo preenchido
+2025-12-10 00:52:09 - INFO - [0172] Selecionando CNPJ...
+2025-12-10 00:52:09 - INFO - [0172]    ✅ Download completo: 201808_28975442000172_0101.csv (123433 bytes, 1.5s)
+2025-12-10 00:52:09 - INFO - [0172]    ✅ Movido: 201808_28975442000172_0101.csv
+2025-12-10 00:52:09 - INFO - [0180] Selecionando CNPJ...
+2025-12-10 00:52:10 - INFO - [0172] 📥 Iniciando download: 201809_28975442000172_0101.csv
+2025-12-10 00:52:10 - INFO - [0172] ✅ CNPJ selecionado
+2025-12-10 00:52:10 - INFO - [0180] ✅ CNPJ selecionado
+2025-12-10 00:52:10 - INFO - [0172] 📝 Usando CNPJ original: 28975442000172
+2025-12-10 00:52:10 - INFO - [0110]    ✅ Download completo: 201804_13685709000110_0101.csv (3873 bytes, 1.5s)
+2025-12-10 00:52:10 - INFO - [0110]    ✅ Movido: 201804_13685709000110_0101.csv
+2025-12-10 00:52:11 - INFO - [0110] 📥 Iniciando download: 201805_13685709000110_0101.csv
+2025-12-10 00:52:11 - INFO - [0180] 📝 Usando CNPJ original: 01542240000180
+2025-12-10 00:52:12 - INFO - [0172] ✅ CNPJ preenchido (original)
+2025-12-10 00:52:12 - INFO - [0172]    ✅ Download completo: 201809_28975442000172_0101.csv (73019 bytes, 1.5s)
+2025-12-10 00:52:12 - INFO - [0172]    ✅ Movido: 201809_28975442000172_0101.csv
+2025-12-10 00:52:12 - INFO - [0180] ✅ CNPJ preenchido (original)
+2025-12-10 00:52:12 - INFO - [0172] 📥 Iniciando download: 201810_28975442000172_0101.csv
+2025-12-10 00:52:12 - INFO - [0172] Clicando em Consultar...
+2025-12-10 00:52:13 - INFO - [0110]    ✅ Download completo: 201805_13685709000110_0101.csv (10835 bytes, 1.5s)
+2025-12-10 00:52:13 - INFO - [0110]    ✅ Movido: 201805_13685709000110_0101.csv
+2025-12-10 00:52:13 - INFO - [0180] Clicando em Consultar...
+2025-12-10 00:52:13 - INFO - [0110] 📥 Iniciando download: 201806_13685709000110_0101.csv
+2025-12-10 00:52:13 - INFO - [0172] Aguardando resultados...
+2025-12-10 00:52:13 - INFO - [0172] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:52:13 - INFO - [0180] Aguardando resultados...
+2025-12-10 00:52:13 - INFO - [0180] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 00:52:14 - INFO - [0172] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:52:14 - INFO - [0172] ✅ Formulário enviado com sucesso!
+2025-12-10 00:52:14 - INFO - [0172] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:52:14 - INFO - [0172]    ✅ Download completo: 201810_28975442000172_0101.csv (76068 bytes, 1.5s)
+2025-12-10 00:52:14 - INFO - [0172]    ✅ Movido: 201810_28975442000172_0101.csv
+2025-12-10 00:52:14 - INFO - [0180] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 00:52:14 - INFO - [0180] ✅ Formulário enviado com sucesso!
+2025-12-10 00:52:14 - INFO - [0180] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 00:52:14 - INFO - [0172] 📥 Iniciando download: 201811_28975442000172_0101.csv
+2025-12-10 00:52:14 - INFO - [0172] ✅ Modal aberto
+2025-12-10 00:52:14 - INFO - [0180] ✅ Modal aberto
+2025-12-10 00:52:15 - INFO - [0110]    ✅ Download completo: 201806_13685709000110_0101.csv (9413 bytes, 1.5s)
+2025-12-10 00:52:15 - INFO - [0110]    ✅ Movido: 201806_13685709000110_0101.csv
+2025-12-10 00:52:15 - INFO - [0110] 📥 Iniciando download: 201807_13685709000110_0101.csv
+2025-12-10 00:52:15 - INFO - [0172] 📜 Rolando até o final do histórico...
+2025-12-10 00:52:15 - INFO - [0180] 📜 Rolando até o final do histórico...
+2025-12-10 00:52:16 - INFO - [0172] ✅ Rolagem concluída
+2025-12-10 00:52:16 - INFO - [0172] 📊 Extraindo histórico...
+2025-12-10 00:52:16 - INFO - [0180] ✅ Rolagem concluída
+2025-12-10 00:52:16 - INFO - [0180] 📊 Extraindo histórico...
+2025-12-10 00:52:16 - INFO - [0172] ✅ 4 registros extraídos
+2025-12-10 00:52:16 - INFO - [0172] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_28975442000172_20231227-273601.csv
+2025-12-10 00:52:16 - INFO - [0172] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:52:16 - INFO - [0172] 🔍 Buscando anexos...
+2025-12-10 00:52:16 - INFO - [0172] 📄 Página 1...
+2025-12-10 00:52:16 - INFO - [0172]    Encontrados 24 anexo(s)
+2025-12-10 00:52:16 - INFO - [0172]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:52:16 - INFO - [0180] ✅ 4 registros extraídos
+2025-12-10 00:52:16 - INFO - [0180] ✅ Histórico salvo: execucoes/jorlan_20251210_004950/historico/historico_completo_01542240000180_20231227-273498.csv
+2025-12-10 00:52:16 - INFO - [0180] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 00:52:16 - INFO - [0180] 🔍 Buscando anexos...
+2025-12-10 00:52:16 - INFO - [0180] 📄 Página 1...
+2025-12-10 00:52:16 - INFO - [0180]    Encontrados 36 anexo(s)
+2025-12-10 00:52:16 - INFO - [0180]    Processando lote 1 (5 arquivo(s))...
+2025-12-10 00:52:16 - INFO - [0172]    ✅ Download completo: 201811_28975442000172_0101.csv (49283 bytes, 1.5s)
+2025-12-10 00:52:16 - INFO - [0172]    ✅ Movido: 201811_28975442000172_0101.csv
+2025-12-10 00:52:17 - INFO - [0172]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:52:17 - INFO - [0180]    Processando lote 2 (5 arquivo(s))...
+2025-12-10 00:52:17 - INFO - [0110]    ✅ Download completo: 201807_13685709000110_0101.csv (15043 bytes, 1.5s)
+2025-12-10 00:52:17 - INFO - [0110]    ✅ Movido: 201807_13685709000110_0101.csv
+2025-12-10 00:52:17 - INFO - [0172] 📥 Iniciando download: 201805_28975442000172_0101.csv
+2025-12-10 00:52:17 - INFO - [0172]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:52:17 - INFO - [0110] 📥 Iniciando download: 201808_13685709000110_0101.csv
+2025-12-10 00:52:17 - INFO - [0172] 📥 Iniciando download: 201812_28975442000172_0101.csv
+2025-12-10 00:52:18 - INFO - [0180]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:52:18 - INFO - [0180] 📥 Iniciando download: 201801_01542240000423_0101.csv
+2025-12-10 00:52:19 - INFO - [0172]    ✅ Download completo: 201805_28975442000172_0101.csv (15737 bytes, 1.5s)
+2025-12-10 00:52:19 - INFO - [0172]    ✅ Movido: 201805_28975442000172_0101.csv
+2025-12-10 00:52:19 - INFO - [0110]    ✅ Download completo: 201808_13685709000110_0101.csv (7639 bytes, 1.5s)
+2025-12-10 00:52:19 - INFO - [0110]    ✅ Movido: 201808_13685709000110_0101.csv
+2025-12-10 00:52:19 - INFO - [0172] 📥 Iniciando download: 201806_28975442000172_0101.csv
+2025-12-10 00:52:20 - INFO - [0172]    ✅ Download completo: 201812_28975442000172_0101.csv (45756 bytes, 1.5s)
+2025-12-10 00:52:20 - INFO - [0172]    ✅ Movido: 201812_28975442000172_0101.csv
+2025-12-10 00:52:20 - INFO - [0180]    ✅ Download completo: 201801_01542240000423_0101.csv (17521 bytes, 1.5s)
+2025-12-10 00:52:20 - INFO - [0110]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:52:20 - INFO - [0180]    ✅ Movido: 201801_01542240000423_0101.csv
+2025-12-10 00:52:21 - INFO - [0172]    Processando lote 5 (4 arquivo(s))...
+2025-12-10 00:52:21 - INFO - [0172] ✅ Download concluído: 8 sucesso, 16 falhas, 1 página(s)
+2025-12-10 00:52:21 - INFO - [0172] ✅ Protocolo 20231227-273622 concluído com sucesso!
+2025-12-10 00:52:21 - INFO - [0172] 
+2025-12-10 00:52:21 - INFO - [0172] 🎉 CNPJ 28975442000172 concluído!
+2025-12-10 00:52:21 - INFO - [0172]    Sucesso: 1/1
+2025-12-10 00:52:21 - INFO - [0172]    Falhas: 0/1
+2025-12-10 00:52:21 - INFO - [0172]    1 aba(s) abertas no browser
+2025-12-10 00:52:21 - INFO - [0172] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:52:21 - INFO -    ✅ CNPJ 28975442000172 | Protocolo 20231227-273622: sucesso
+2025-12-10 00:52:21 - INFO - [0180] 📥 Iniciando download: 201802_01542240000423_0101.csv
+2025-12-10 00:52:21 - INFO - [0110] 📥 Iniciando download: 201809_13685709000110_0101.csv
+2025-12-10 00:52:22 - INFO - [0172]    ✅ Download completo: 201806_28975442000172_0101.csv (13249 bytes, 1.5s)
+2025-12-10 00:52:22 - INFO - [0172]    ✅ Movido: 201806_28975442000172_0101.csv
+2025-12-10 00:52:23 - INFO - [0172]    Processando lote 3 (5 arquivo(s))...
+2025-12-10 00:52:23 - INFO - [0180]    ✅ Download completo: 201802_01542240000423_0101.csv (10935 bytes, 1.5s)
+2025-12-10 00:52:23 - INFO - [0110]    ✅ Download completo: 201809_13685709000110_0101.csv (6458 bytes, 1.5s)
+2025-12-10 00:52:23 - INFO - [0180]    ✅ Movido: 201802_01542240000423_0101.csv
+2025-12-10 00:52:23 - INFO - [0110]    ✅ Movido: 201809_13685709000110_0101.csv
+2025-12-10 00:52:23 - INFO - [0172] 📥 Iniciando download: 201807_28975442000172_0101.csv
+2025-12-10 00:52:23 - INFO - [0110] 📥 Iniciando download: 201810_13685709000110_0101.csv
+2025-12-10 00:52:23 - INFO - [0180] 📥 Iniciando download: 201803_01542240000423_0101.csv
+2025-12-10 00:52:25 - INFO - [0172]    ✅ Download completo: 201807_28975442000172_0101.csv (7567 bytes, 1.5s)
+2025-12-10 00:52:25 - INFO - [0172]    ✅ Movido: 201807_28975442000172_0101.csv
+2025-12-10 00:52:25 - INFO - [0180]    ✅ Download completo: 201803_01542240000423_0101.csv (11628 bytes, 1.5s)
+2025-12-10 00:52:25 - INFO - [0110]    ✅ Download completo: 201810_13685709000110_0101.csv (6389 bytes, 1.5s)
+2025-12-10 00:52:25 - INFO - [0180]    ✅ Movido: 201803_01542240000423_0101.csv
+2025-12-10 00:52:25 - INFO - [0110]    ✅ Movido: 201810_13685709000110_0101.csv
+2025-12-10 00:52:25 - INFO - [0172] 📥 Iniciando download: 201808_28975442000172_0101.csv
+2025-12-10 00:52:25 - INFO - [0110] 📥 Iniciando download: 201811_13685709000110_0101.csv
+2025-12-10 00:52:26 - INFO - [0180]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:52:26 - INFO - [0180] 📥 Iniciando download: 201804_01542240000423_0101.csv
+2025-12-10 00:52:27 - INFO - [0172]    ✅ Download completo: 201808_28975442000172_0101.csv (16958 bytes, 1.5s)
+2025-12-10 00:52:27 - INFO - [0172]    ✅ Movido: 201808_28975442000172_0101.csv
+2025-12-10 00:52:27 - INFO - [0110]    ✅ Download completo: 201811_13685709000110_0101.csv (5087 bytes, 1.5s)
+2025-12-10 00:52:27 - INFO - [0110]    ✅ Movido: 201811_13685709000110_0101.csv
+2025-12-10 00:52:27 - INFO - [0172] 📥 Iniciando download: 201809_28975442000172_0101.csv
+2025-12-10 00:52:27 - INFO - [0110] 📥 Iniciando download: 201812_13685709000110_0101.csv
+2025-12-10 00:52:28 - INFO - [0180]    ✅ Download completo: 201804_01542240000423_0101.csv (3533 bytes, 1.5s)
+2025-12-10 00:52:28 - INFO - [0180]    ✅ Movido: 201804_01542240000423_0101.csv
+2025-12-10 00:52:28 - INFO - [0180] 📥 Iniciando download: 201805_01542240000423_0101.csv
+2025-12-10 00:52:29 - INFO - [0172]    ✅ Download completo: 201809_28975442000172_0101.csv (9856 bytes, 1.5s)
+2025-12-10 00:52:29 - INFO - [0172]    ✅ Movido: 201809_28975442000172_0101.csv
+2025-12-10 00:52:29 - INFO - [0110]    ✅ Download completo: 201812_13685709000110_0101.csv (7402 bytes, 1.5s)
+2025-12-10 00:52:29 - INFO - [0110]    ✅ Movido: 201812_13685709000110_0101.csv
+2025-12-10 00:52:30 - INFO - [0172] 📥 Iniciando download: 201810_28975442000172_0101.csv
+2025-12-10 00:52:30 - INFO - [0110]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:52:30 - INFO - [0180]    ✅ Download completo: 201805_01542240000423_0101.csv (11324 bytes, 1.5s)
+2025-12-10 00:52:30 - INFO - [0180]    ✅ Movido: 201805_01542240000423_0101.csv
+2025-12-10 00:52:31 - INFO - [0180] 📥 Iniciando download: 201806_01542240000423_0101.csv
+2025-12-10 00:52:31 - INFO - [0110]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:52:32 - INFO - [0172]    ✅ Download completo: 201810_28975442000172_0101.csv (17910 bytes, 1.5s)
+2025-12-10 00:52:32 - INFO - [0172]    ✅ Movido: 201810_28975442000172_0101.csv
+2025-12-10 00:52:32 - INFO - [0172] 📥 Iniciando download: 201811_28975442000172_0101.csv
+2025-12-10 00:52:32 - INFO - [0110]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:52:32 - INFO - [0110] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:52:32 - INFO - [0110] ✅ Protocolo 20231227-273686 concluído com sucesso!
+2025-12-10 00:52:32 - INFO - [0110] 
+2025-12-10 00:52:32 - INFO - [0110] 🎉 CNPJ 13685709000110 concluído!
+2025-12-10 00:52:32 - INFO - [0110]    Sucesso: 1/1
+2025-12-10 00:52:32 - INFO - [0110]    Falhas: 0/1
+2025-12-10 00:52:32 - INFO - [0110]    1 aba(s) abertas no browser
+2025-12-10 00:52:32 - INFO - [0110] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:52:33 - INFO -    ✅ CNPJ 13685709000110 | Protocolo 20231227-273686: sucesso
+2025-12-10 00:52:33 - INFO - [0180]    ✅ Download completo: 201806_01542240000423_0101.csv (9334 bytes, 1.5s)
+2025-12-10 00:52:33 - INFO - [0180]    ✅ Movido: 201806_01542240000423_0101.csv
+2025-12-10 00:52:33 - INFO - [0180] 📥 Iniciando download: 201807_01542240000423_0101.csv
+2025-12-10 00:52:34 - INFO - [0172]    ✅ Download completo: 201811_28975442000172_0101.csv (23687 bytes, 1.5s)
+2025-12-10 00:52:34 - INFO - [0172]    ✅ Movido: 201811_28975442000172_0101.csv
+2025-12-10 00:52:35 - INFO - [0172]    Processando lote 4 (5 arquivo(s))...
+2025-12-10 00:52:35 - INFO - [0180]    ✅ Download completo: 201807_01542240000423_0101.csv (12012 bytes, 1.5s)
+2025-12-10 00:52:35 - INFO - [0180]    ✅ Movido: 201807_01542240000423_0101.csv
+2025-12-10 00:52:35 - INFO - [0172] 📥 Iniciando download: 201812_28975442000172_0101.csv
+2025-12-10 00:52:35 - INFO - [0180] 📥 Iniciando download: 201808_01542240000423_0101.csv
+2025-12-10 00:52:37 - INFO - [0172]    ✅ Download completo: 201812_28975442000172_0101.csv (19053 bytes, 1.5s)
+2025-12-10 00:52:37 - INFO - [0172]    ✅ Movido: 201812_28975442000172_0101.csv
+2025-12-10 00:52:37 - INFO - [0180]    ✅ Download completo: 201808_01542240000423_0101.csv (14852 bytes, 1.5s)
+2025-12-10 00:52:37 - INFO - [0180]    ✅ Movido: 201808_01542240000423_0101.csv
+2025-12-10 00:52:38 - INFO - [0172]    Processando lote 5 (4 arquivo(s))...
+2025-12-10 00:52:38 - INFO - [0172] ✅ Download concluído: 8 sucesso, 16 falhas, 1 página(s)
+2025-12-10 00:52:38 - INFO - [0172] ✅ Protocolo 20231227-273601 concluído com sucesso!
+2025-12-10 00:52:38 - INFO - [0172] 
+2025-12-10 00:52:38 - INFO - [0172] 🎉 CNPJ 28975442000172 concluído!
+2025-12-10 00:52:38 - INFO - [0172]    Sucesso: 1/1
+2025-12-10 00:52:38 - INFO - [0172]    Falhas: 0/1
+2025-12-10 00:52:38 - INFO - [0172]    1 aba(s) abertas no browser
+2025-12-10 00:52:38 - INFO - [0172] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:52:38 - INFO -    ✅ CNPJ 28975442000172 | Protocolo 20231227-273601: sucesso
+2025-12-10 00:52:38 - INFO - [0180]    Processando lote 5 (5 arquivo(s))...
+2025-12-10 00:52:38 - INFO - [0180] 📥 Iniciando download: 201809_01542240000423_0101.csv
+2025-12-10 00:52:41 - INFO - [0180]    ✅ Download completo: 201809_01542240000423_0101.csv (11009 bytes, 1.5s)
+2025-12-10 00:52:41 - INFO - [0180]    ✅ Movido: 201809_01542240000423_0101.csv
+2025-12-10 00:52:41 - INFO - [0180] 📥 Iniciando download: 201810_01542240000423_0101.csv
+2025-12-10 00:52:43 - INFO - [0180]    ✅ Download completo: 201810_01542240000423_0101.csv (10585 bytes, 1.5s)
+2025-12-10 00:52:43 - INFO - [0180]    ✅ Movido: 201810_01542240000423_0101.csv
+2025-12-10 00:52:43 - INFO - [0180] 📥 Iniciando download: 201811_01542240000423_0101.csv
+2025-12-10 00:52:45 - INFO - [0180]    ✅ Download completo: 201811_01542240000423_0101.csv (6659 bytes, 1.5s)
+2025-12-10 00:52:45 - INFO - [0180]    ✅ Movido: 201811_01542240000423_0101.csv
+2025-12-10 00:52:45 - INFO - [0180] 📥 Iniciando download: 201812_01542240000423_0101.csv
+2025-12-10 00:52:47 - INFO - [0180]    ✅ Download completo: 201812_01542240000423_0101.csv (8024 bytes, 1.5s)
+2025-12-10 00:52:47 - INFO - [0180]    ✅ Movido: 201812_01542240000423_0101.csv
+2025-12-10 00:52:48 - INFO - [0180]    Processando lote 6 (5 arquivo(s))...
+2025-12-10 00:52:49 - INFO - [0180]    Processando lote 7 (5 arquivo(s))...
+2025-12-10 00:52:50 - INFO - [0180]    Processando lote 8 (1 arquivo(s))...
+2025-12-10 00:52:50 - INFO - [0180] ✅ Download concluído: 12 sucesso, 24 falhas, 1 página(s)
+2025-12-10 00:52:50 - INFO - [0180] ✅ Protocolo 20231227-273498 concluído com sucesso!
+2025-12-10 00:52:50 - INFO - [0180] 
+2025-12-10 00:52:50 - INFO - [0180] 🎉 CNPJ 01542240000180 concluído!
+2025-12-10 00:52:50 - INFO - [0180]    Sucesso: 1/1
+2025-12-10 00:52:50 - INFO - [0180]    Falhas: 0/1
+2025-12-10 00:52:50 - INFO - [0180]    1 aba(s) abertas no browser
+2025-12-10 00:52:50 - INFO - [0180] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 00:52:50 - INFO -    ✅ CNPJ 01542240000180 | Protocolo 20231227-273498: sucesso
+2025-12-10 00:52:50 - INFO - 🎉 Processamento completo!
+2025-12-10 00:52:50 - INFO -    Total: 24 | Sucesso: 24 | Falhas: 0
+2025-12-10 00:52:50 - INFO - 
+2025-12-10 00:52:50 - INFO - 💡 Navegadores permanecem abertos para inspeção
+2025-12-10 00:52:50 - INFO -    Feche as janelas do Chrome manualmente quando terminar

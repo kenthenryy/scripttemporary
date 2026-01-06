@@ -1,0 +1,1518 @@
+2025-12-10 01:23:06 - INFO - Modo: Browsers separados (até 8 simultâneos)
+2025-12-10 01:23:12 - INFO - ✅ Nome da execução: premier
+2025-12-10 01:23:12 - INFO - ✅ 32 protocolo(s) válido(s) encontrado(s)
+2025-12-10 01:23:12 - INFO - 🚀 Modo: Browsers separados (layout em grade)
+2025-12-10 01:23:12 - INFO - 🚀 Iniciando: 32 protocolo(s)
+2025-12-10 01:23:12 - INFO -    Download anexos: OFF
+2025-12-10 01:23:12 - INFO -    Exportar histórico: ON
+2025-12-10 01:23:12 - INFO - 
+2025-12-10 01:23:12 - INFO - 🔢 Máximo de browsers simultâneos: 30
+2025-12-10 01:23:12 - INFO -    [1] CNPJ: 02203159000139 | Protocolo: 20240702-128088 → Grid (0,0)
+2025-12-10 01:23:12 - INFO -    [2] CNPJ: 02203159000481 | Protocolo: 20240702-128093 → Grid (0,1)
+2025-12-10 01:23:12 - INFO - [0139] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [3] CNPJ: 04122142000182 | Protocolo: 20240702-128101 → Grid (0,2)
+2025-12-10 01:23:12 - INFO - [0481] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [4] CNPJ: 04122142000263 | Protocolo: 20240702-128108 → Grid (0,3)
+2025-12-10 01:23:12 - INFO - [0182] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [5] CNPJ: 04122142000425 | Protocolo: 20240702-128119 → Grid (1,0)
+2025-12-10 01:23:12 - INFO - [0263] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO - [0425] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [6] CNPJ: 02203159000139 | Protocolo: 20240731-145785 → Grid (1,1)
+2025-12-10 01:23:12 - INFO -    [7] CNPJ: 02203159000481 | Protocolo: 20240731-145781 → Grid (1,2)
+2025-12-10 01:23:12 - INFO - [0139] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO - [0481] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [8] CNPJ: 04122142000182 | Protocolo: 20240731-145787 → Grid (1,3)
+2025-12-10 01:23:12 - INFO - [0182] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [9] CNPJ: 04122142000263 | Protocolo: 20240731-145798 → Grid (0,0)
+2025-12-10 01:23:12 - INFO - [0263] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [10] CNPJ: 04122142000425 | Protocolo: 20240731-145805 → Grid (0,1)
+2025-12-10 01:23:12 - INFO -    [11] CNPJ: 02203159000139 | Protocolo: 20240829-165409 → Grid (0,2)
+2025-12-10 01:23:12 - INFO - [0425] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO - [0139] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [12] CNPJ: 02203159000481 | Protocolo: 20240829-165420 → Grid (0,3)
+2025-12-10 01:23:12 - INFO - [0481] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [13] CNPJ: 04122142000182 | Protocolo: 20240829-165422 → Grid (1,0)
+2025-12-10 01:23:12 - INFO -    [14] CNPJ: 04122142000263 | Protocolo: 20240829-165425 → Grid (1,1)
+2025-12-10 01:23:12 - INFO - [0182] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [15] CNPJ: 04122142000425 | Protocolo: 20240829-165433 → Grid (1,2)
+2025-12-10 01:23:12 - INFO - [0263] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO - [0425] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [16] CNPJ: 02203159000139 | Protocolo: 20240930-185389 → Grid (1,3)
+2025-12-10 01:23:12 - INFO - [0139] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [17] CNPJ: 02203159000481 | Protocolo: 20240930-185394 → Grid (0,0)
+2025-12-10 01:23:12 - INFO - [0481] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [18] CNPJ: 04122142000182 | Protocolo: 20240930-185397 → Grid (0,1)
+2025-12-10 01:23:12 - INFO - [0182] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [19] CNPJ: 04122142000263 | Protocolo: 20240930-185407 → Grid (0,2)
+2025-12-10 01:23:12 - INFO -    [20] CNPJ: 04122142000425 | Protocolo: 20240930-185416 → Grid (0,3)
+2025-12-10 01:23:12 - INFO - [0263] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO - [0425] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [21] CNPJ: 02203159000139 | Protocolo: 20250130-28050 → Grid (1,0)
+2025-12-10 01:23:12 - INFO - [0139] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [22] CNPJ: 04122142000263 | Protocolo: 20250130-28067 → Grid (1,1)
+2025-12-10 01:23:12 - INFO - [0263] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [23] CNPJ: 04122142000425 | Protocolo: 20250130-28086 → Grid (1,2)
+2025-12-10 01:23:12 - INFO -    [24] CNPJ: 02203159000139 | Protocolo: 20250923-184392 → Grid (1,3)
+2025-12-10 01:23:12 - INFO - [0425] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO - [0139] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [25] CNPJ: 02203159000139 | Protocolo: 20251024-204292 → Grid (0,0)
+2025-12-10 01:23:12 - INFO - [0139] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [26] CNPJ: 02203159000139 | Protocolo: 20251024-204308 → Grid (0,1)
+2025-12-10 01:23:12 - INFO - [0139] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [27] CNPJ: 04122142000263 | Protocolo: 20251024-204355 → Grid (0,2)
+2025-12-10 01:23:12 - INFO - [0263] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [28] CNPJ: 04122142000263 | Protocolo: 20251024-204361 → Grid (0,3)
+2025-12-10 01:23:12 - INFO - [0263] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO -    [29] CNPJ: 04122142000263 | Protocolo: 20251024-204368 → Grid (1,0)
+2025-12-10 01:23:12 - INFO -    [30] CNPJ: 04122142000425 | Protocolo: 20251024-204391 → Grid (1,1)
+2025-12-10 01:23:12 - INFO - [0263] Iniciando navegador Chrome...
+2025-12-10 01:23:12 - INFO - [0425] Iniciando navegador Chrome...
+2025-12-10 01:23:14 - INFO - [0263] ⚠️ Falha ao abrir navegador (tentativa 1/3): Message: session not created: Chrome instance exited. Examine ChromeDriver verbose log to determine the cause.; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+#0 0x58e51dfd938a <unknown>
+#1 0x58e51da93b0b <unknown>
+#2 0x58e51dace03c <unknown>
+#3 0x58e51daca889 <unknown>
+#4 0x58e51db19986 <unknown>
+#5 0x58e51db19106 <unknown>
+#6 0x58e51dad7aaf <unknown>
+#7 0x58e51dad87b1 <unknown>
+#8 0x58e51dfa30ef <unknown>
+#9 0x58e51dfa61c2 <unknown>
+#10 0x58e51df8c3a3 <unknown>
+#11 0x58e51dfa6997 <unknown>
+#12 0x58e51df75ade <unknown>
+#13 0x58e51dfc74e8 <unknown>
+#14 0x58e51dfc7704 <unknown>
+#15 0x58e51dfd815c <unknown>
+#16 0x7db7f818daa4 <unknown>
+#17 0x7db7f821ac6c <unknown>
+
+2025-12-10 01:23:14 - INFO - [0263] 🔄 Tentativa 2/3 de abrir navegador...
+2025-12-10 01:23:14 - INFO - [0139] Browser posicionado em grid (0,0): 0,0 (1256x675)
+2025-12-10 01:23:14 - INFO - [0139] 📡 Testando carregamento inicial...
+2025-12-10 01:23:14 - INFO - [0263] Browser posicionado em grid (0,3): 3768,0 (1256x675)
+2025-12-10 01:23:14 - INFO - [0263] 📡 Testando carregamento inicial...
+2025-12-10 01:23:14 - INFO - [0425] Browser posicionado em grid (1,0): 0,675 (1256x675)
+2025-12-10 01:23:14 - INFO - [0425] 📡 Testando carregamento inicial...
+2025-12-10 01:23:14 - INFO - [0182] Browser posicionado em grid (0,2): 2512,0 (1256x675)
+2025-12-10 01:23:14 - INFO - [0182] 📡 Testando carregamento inicial...
+2025-12-10 01:23:15 - INFO - [0481] ⚠️ Falha ao abrir navegador (tentativa 1/3): Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=142.0.7444.175); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+#0 0x5a65ff6af38a <unknown>
+#1 0x5a65ff169b0b <unknown>
+#2 0x5a65ff15069c <unknown>
+#3 0x5a65ff17874a <unknown>
+#4 0x5a65ff1e987f <unknown>
+#5 0x5a65ff20715c <unknown>
+#6 0x5a65ff1adaaf <unknown>
+#7 0x5a65ff1ae7b1 <unknown>
+#8 0x5a65ff6790ef <unknown>
+#9 0x5a65ff67c1c2 <unknown>
+#10 0x5a65ff6623a3 <unknown>
+#11 0x5a65ff67c997 <unknown>
+#12 0x5a65ff64bade <unknown>
+#13 0x5a65ff69d4e8 <unknown>
+#14 0x5a65ff69d704 <unknown>
+#15 0x5a65ff6ae15c <unknown>
+#16 0x779e8c856aa4 <unknown>
+#17 0x779e8c8e3c6c <unknown>
+
+2025-12-10 01:23:15 - INFO - [0481] 🔄 Tentativa 2/3 de abrir navegador...
+2025-12-10 01:23:16 - INFO - [0139] Browser posicionado em grid (0,0): 0,0 (1256x675)
+2025-12-10 01:23:16 - INFO - [0139] 📡 Testando carregamento inicial...
+2025-12-10 01:23:17 - INFO - [0139] ✅ Página carregada com sucesso
+2025-12-10 01:23:17 - INFO - [0139] ✅ Navegador configurado e testado!
+2025-12-10 01:23:17 - INFO - [0139] 🌐 Browser criado para CNPJ 02203159000139
+2025-12-10 01:23:17 - INFO - [0139] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:17 - INFO - [0139] 
+2025-12-10 01:23:17 - INFO - [0139] [Aba 1/1] Protocolo: 20240702-128088
+2025-12-10 01:23:17 - INFO - [0139] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:17 - INFO - [0263] ✅ Página carregada com sucesso
+2025-12-10 01:23:17 - INFO - [0263] ✅ Navegador configurado e testado!
+2025-12-10 01:23:17 - INFO - [0263] 🌐 Browser criado para CNPJ 04122142000263
+2025-12-10 01:23:17 - INFO - [0263] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:17 - INFO - [0263] 
+2025-12-10 01:23:17 - INFO - [0263] [Aba 1/1] Protocolo: 20240702-128108
+2025-12-10 01:23:17 - INFO - [0263] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:17 - INFO - [0425] ✅ Página carregada com sucesso
+2025-12-10 01:23:17 - INFO - [0425] ✅ Navegador configurado e testado!
+2025-12-10 01:23:17 - INFO - [0425] 🌐 Browser criado para CNPJ 04122142000425
+2025-12-10 01:23:17 - INFO - [0425] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:17 - INFO - [0425] 
+2025-12-10 01:23:17 - INFO - [0425] [Aba 1/1] Protocolo: 20240702-128119
+2025-12-10 01:23:17 - INFO - [0425] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:17 - INFO - [0182] ✅ Página carregada com sucesso
+2025-12-10 01:23:17 - INFO - [0182] ✅ Navegador configurado e testado!
+2025-12-10 01:23:17 - INFO - [0182] 🌐 Browser criado para CNPJ 04122142000182
+2025-12-10 01:23:17 - INFO - [0182] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:17 - INFO - [0182] 
+2025-12-10 01:23:17 - INFO - [0182] [Aba 1/1] Protocolo: 20240702-128101
+2025-12-10 01:23:17 - INFO - [0182] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:18 - INFO - [0182] Browser posicionado em grid (0,1): 1256,0 (1256x675)
+2025-12-10 01:23:18 - INFO - [0182] 📡 Testando carregamento inicial...
+2025-12-10 01:23:19 - INFO - [0139] ✅ Página carregada com sucesso
+2025-12-10 01:23:19 - INFO - [0139] ✅ Navegador configurado e testado!
+2025-12-10 01:23:19 - INFO - [0139] 🌐 Browser criado para CNPJ 02203159000139
+2025-12-10 01:23:19 - INFO - [0139] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:19 - INFO - [0139] 
+2025-12-10 01:23:19 - INFO - [0139] [Aba 1/1] Protocolo: 20251024-204292
+2025-12-10 01:23:19 - INFO - [0139] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:19 - INFO - [0139] Preenchendo formulário para protocolo 20240702-128088...
+2025-12-10 01:23:19 - INFO - [0139] 📝 Tentativa 1/5
+2025-12-10 01:23:19 - INFO - [0139] Aguardando página carregar...
+2025-12-10 01:23:19 - INFO - [0263] Preenchendo formulário para protocolo 20240702-128108...
+2025-12-10 01:23:19 - INFO - [0263] 📝 Tentativa 1/5
+2025-12-10 01:23:19 - INFO - [0263] Aguardando página carregar...
+2025-12-10 01:23:19 - INFO - [0425] Preenchendo formulário para protocolo 20240702-128119...
+2025-12-10 01:23:19 - INFO - [0425] 📝 Tentativa 1/5
+2025-12-10 01:23:19 - INFO - [0425] Aguardando página carregar...
+2025-12-10 01:23:19 - INFO - [0182] Preenchendo formulário para protocolo 20240702-128101...
+2025-12-10 01:23:19 - INFO - [0182] 📝 Tentativa 1/5
+2025-12-10 01:23:19 - INFO - [0182] Aguardando página carregar...
+2025-12-10 01:23:20 - INFO - [0139] Browser posicionado em grid (1,0): 0,675 (1256x675)
+2025-12-10 01:23:20 - INFO - [0139] 📡 Testando carregamento inicial...
+2025-12-10 01:23:20 - INFO - [0425] Browser posicionado em grid (1,2): 2512,675 (1256x675)
+2025-12-10 01:23:20 - INFO - [0425] 📡 Testando carregamento inicial...
+2025-12-10 01:23:20 - INFO - [0182] ✅ Página carregada com sucesso
+2025-12-10 01:23:20 - INFO - [0182] ✅ Navegador configurado e testado!
+2025-12-10 01:23:20 - INFO - [0182] 🌐 Browser criado para CNPJ 04122142000182
+2025-12-10 01:23:20 - INFO - [0182] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:20 - INFO - [0182] 
+2025-12-10 01:23:20 - INFO - [0182] [Aba 1/1] Protocolo: 20240930-185397
+2025-12-10 01:23:20 - INFO - [0182] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:21 - INFO - [0139] Preenchendo formulário para protocolo 20251024-204292...
+2025-12-10 01:23:21 - INFO - [0139] 📝 Tentativa 1/5
+2025-12-10 01:23:21 - INFO - [0139] Aguardando página carregar...
+2025-12-10 01:23:21 - INFO - [0139] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:21 - INFO - [0139]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:21 - INFO - [0139] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:21 - INFO - [0139] Preenchendo campo de protocolo...
+2025-12-10 01:23:21 - INFO - [0263] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:21 - INFO - [0263]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:21 - INFO - [0263] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:21 - INFO - [0263] Preenchendo campo de protocolo...
+2025-12-10 01:23:21 - INFO - [0425] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:21 - INFO - [0425]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:21 - INFO - [0425] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:21 - INFO - [0425] Preenchendo campo de protocolo...
+2025-12-10 01:23:21 - INFO - [0182] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:21 - INFO - [0182]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:21 - INFO - [0182] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:21 - INFO - [0182] Preenchendo campo de protocolo...
+2025-12-10 01:23:22 - INFO - [0139] ✅ Página carregada com sucesso
+2025-12-10 01:23:22 - INFO - [0139] ✅ Navegador configurado e testado!
+2025-12-10 01:23:22 - INFO - [0139] 🌐 Browser criado para CNPJ 02203159000139
+2025-12-10 01:23:22 - INFO - [0139] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:22 - INFO - [0139] 
+2025-12-10 01:23:22 - INFO - [0139] [Aba 1/1] Protocolo: 20250130-28050
+2025-12-10 01:23:22 - INFO - [0139] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:22 - INFO - [0139] ✅ Protocolo preenchido
+2025-12-10 01:23:22 - INFO - [0425] ✅ Protocolo preenchido
+2025-12-10 01:23:22 - INFO - [0263] ✅ Protocolo preenchido
+2025-12-10 01:23:22 - INFO - [0182] Preenchendo formulário para protocolo 20240930-185397...
+2025-12-10 01:23:22 - INFO - [0182] 📝 Tentativa 1/5
+2025-12-10 01:23:22 - INFO - [0182] Aguardando página carregar...
+2025-12-10 01:23:23 - INFO - [0182] ✅ Protocolo preenchido
+2025-12-10 01:23:23 - INFO - [0139] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:23 - INFO - [0139]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:23 - INFO - [0139] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:23 - INFO - [0139] Preenchendo campo de protocolo...
+2025-12-10 01:23:23 - INFO - [0425] Selecionando CNPJ...
+2025-12-10 01:23:23 - INFO - [0425] ✅ Página carregada com sucesso
+2025-12-10 01:23:23 - INFO - [0425] ✅ Navegador configurado e testado!
+2025-12-10 01:23:23 - INFO - [0425] 🌐 Browser criado para CNPJ 04122142000425
+2025-12-10 01:23:23 - INFO - [0425] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:23 - INFO - [0425] 
+2025-12-10 01:23:23 - INFO - [0425] [Aba 1/1] Protocolo: 20240829-165433
+2025-12-10 01:23:23 - INFO - [0425] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:23 - INFO - [0263] Selecionando CNPJ...
+2025-12-10 01:23:23 - INFO - [0263] Browser posicionado em grid (1,1): 1256,675 (1256x675)
+2025-12-10 01:23:23 - INFO - [0263] 📡 Testando carregamento inicial...
+2025-12-10 01:23:23 - INFO - [0139] Selecionando CNPJ...
+2025-12-10 01:23:23 - INFO - [0182] Selecionando CNPJ...
+2025-12-10 01:23:23 - INFO - [0425] ✅ CNPJ selecionado
+2025-12-10 01:23:23 - INFO - [0182] Browser posicionado em grid (1,3): 3768,675 (1256x675)
+2025-12-10 01:23:23 - INFO - [0182] 📡 Testando carregamento inicial...
+2025-12-10 01:23:23 - INFO - [0263] ✅ CNPJ selecionado
+2025-12-10 01:23:24 - INFO - [0182] ✅ CNPJ selecionado
+2025-12-10 01:23:24 - INFO - [0139] ✅ CNPJ selecionado
+2025-12-10 01:23:24 - INFO - [0425] 📝 Usando CNPJ original: 04122142000425
+2025-12-10 01:23:24 - INFO - [0139] Preenchendo formulário para protocolo 20250130-28050...
+2025-12-10 01:23:24 - INFO - [0139] 📝 Tentativa 1/5
+2025-12-10 01:23:24 - INFO - [0139] Aguardando página carregar...
+2025-12-10 01:23:24 - INFO - [0263] 📝 Usando CNPJ original: 04122142000263
+2025-12-10 01:23:24 - INFO - [0182] 📝 Usando CNPJ original: 04122142000182
+2025-12-10 01:23:24 - INFO - [0139] ✅ Protocolo preenchido
+2025-12-10 01:23:24 - INFO - [0182] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:24 - INFO - [0182]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:24 - INFO - [0182] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:24 - INFO - [0182] Preenchendo campo de protocolo...
+2025-12-10 01:23:25 - INFO - [0139] 📝 Usando CNPJ original: 02203159000139
+2025-12-10 01:23:25 - INFO - [0481] Browser posicionado em grid (1,2): 2512,675 (1256x675)
+2025-12-10 01:23:25 - INFO - [0481] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0139] Browser posicionado em grid (1,3): 3768,675 (1256x675)
+2025-12-10 01:23:25 - INFO - [0139] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0425] Preenchendo formulário para protocolo 20240829-165433...
+2025-12-10 01:23:25 - INFO - [0425] 📝 Tentativa 1/5
+2025-12-10 01:23:25 - INFO - [0425] Aguardando página carregar...
+2025-12-10 01:23:25 - INFO - [0481] Browser posicionado em grid (0,3): 3768,0 (1256x675)
+2025-12-10 01:23:25 - INFO - [0481] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0481] Browser posicionado em grid (0,0): 0,0 (1256x675)
+2025-12-10 01:23:25 - INFO - [0481] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0263] Browser posicionado em grid (1,0): 0,675 (1256x675)
+2025-12-10 01:23:25 - INFO - [0263] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0139] Selecionando CNPJ...
+2025-12-10 01:23:25 - INFO - [0263] Browser posicionado em grid (1,1): 1256,675 (1256x675)
+2025-12-10 01:23:25 - INFO - [0263] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0139] Browser posicionado em grid (1,1): 1256,675 (1256x675)
+2025-12-10 01:23:25 - INFO - [0139] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0263] Browser posicionado em grid (0,0): 0,0 (1256x675)
+2025-12-10 01:23:25 - INFO - [0263] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0425] Browser posicionado em grid (0,1): 1256,0 (1256x675)
+2025-12-10 01:23:25 - INFO - [0425] Browser posicionado em grid (0,3): 3768,0 (1256x675)
+2025-12-10 01:23:25 - INFO - [0425] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0425] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0139] Browser posicionado em grid (1,3): 3768,675 (1256x675)
+2025-12-10 01:23:25 - INFO - [0139] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0425] Browser posicionado em grid (1,1): 1256,675 (1256x675)
+2025-12-10 01:23:25 - INFO - [0425] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0263] Browser posicionado em grid (0,2): 2512,0 (1256x675)
+2025-12-10 01:23:25 - INFO - [0263] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0182] Browser posicionado em grid (1,0): 0,675 (1256x675)
+2025-12-10 01:23:25 - INFO - [0182] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0139] Browser posicionado em grid (0,2): 2512,0 (1256x675)
+2025-12-10 01:23:25 - INFO - [0139] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0139] Browser posicionado em grid (0,1): 1256,0 (1256x675)
+2025-12-10 01:23:25 - INFO - [0139] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0263] Browser posicionado em grid (0,3): 3768,0 (1256x675)
+2025-12-10 01:23:25 - INFO - [0263] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0425] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:25 - INFO - [0263] Browser posicionado em grid (0,2): 2512,0 (1256x675)
+2025-12-10 01:23:25 - INFO - [0263] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0425] Browser posicionado em grid (1,2): 2512,675 (1256x675)
+2025-12-10 01:23:25 - INFO - [0425] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0481] Browser posicionado em grid (0,1): 1256,0 (1256x675)
+2025-12-10 01:23:25 - INFO - [0481] 📡 Testando carregamento inicial...
+2025-12-10 01:23:25 - INFO - [0139] ✅ CNPJ selecionado
+2025-12-10 01:23:25 - INFO - [0263] ✅ Página carregada com sucesso
+2025-12-10 01:23:25 - INFO - [0263] ✅ Navegador configurado e testado!
+2025-12-10 01:23:25 - INFO - [0263] 🌐 Browser criado para CNPJ 04122142000263
+2025-12-10 01:23:25 - INFO - [0263] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:25 - INFO - [0263] 
+2025-12-10 01:23:25 - INFO - [0263] [Aba 1/1] Protocolo: 20240829-165425
+2025-12-10 01:23:25 - INFO - [0263] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:26 - INFO - [0263] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:26 - INFO - [0182] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:26 - INFO - [0182] ✅ Página carregada com sucesso
+2025-12-10 01:23:26 - INFO - [0182] ✅ Navegador configurado e testado!
+2025-12-10 01:23:26 - INFO - [0182] 🌐 Browser criado para CNPJ 04122142000182
+2025-12-10 01:23:26 - INFO - [0182] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:26 - INFO - [0182] 
+2025-12-10 01:23:26 - INFO - [0182] [Aba 1/1] Protocolo: 20240731-145787
+2025-12-10 01:23:26 - INFO - [0182] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:26 - INFO - [0139] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:26 - INFO - [0425] Clicando em Consultar...
+2025-12-10 01:23:26 - INFO - [0139] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:26 - INFO - [0139]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:26 - INFO - [0139] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:26 - INFO - [0139] Preenchendo campo de protocolo...
+2025-12-10 01:23:26 - INFO - [0182] ✅ Protocolo preenchido
+2025-12-10 01:23:26 - INFO - [0263] Clicando em Consultar...
+2025-12-10 01:23:26 - INFO - [0139] 📝 Usando CNPJ original: 02203159000139
+2025-12-10 01:23:26 - INFO - [0182] Clicando em Consultar...
+2025-12-10 01:23:27 - INFO - [0425] Aguardando resultados...
+2025-12-10 01:23:27 - INFO - [0425] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:27 - INFO - [0139] Clicando em Consultar...
+2025-12-10 01:23:27 - INFO - [0263] Aguardando resultados...
+2025-12-10 01:23:27 - INFO - [0263] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:27 - INFO - [0425] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:27 - INFO - [0425]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:27 - INFO - [0425] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:27 - INFO - [0425] Preenchendo campo de protocolo...
+2025-12-10 01:23:27 - INFO - [0182] Selecionando CNPJ...
+2025-12-10 01:23:27 - INFO - [0182] Aguardando resultados...
+2025-12-10 01:23:27 - INFO - [0182] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:27 - INFO - [0481] ✅ Página carregada com sucesso
+2025-12-10 01:23:27 - INFO - [0481] ✅ Navegador configurado e testado!
+2025-12-10 01:23:27 - INFO - [0481] 🌐 Browser criado para CNPJ 02203159000481
+2025-12-10 01:23:27 - INFO - [0481] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:27 - INFO - [0481] 
+2025-12-10 01:23:27 - INFO - [0481] [Aba 1/1] Protocolo: 20240731-145781
+2025-12-10 01:23:27 - INFO - [0481] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:27 - INFO - [0139] Aguardando resultados...
+2025-12-10 01:23:27 - INFO - [0139] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:27 - INFO - [0139] ✅ Página carregada com sucesso
+2025-12-10 01:23:27 - INFO - [0139] ✅ Protocolo preenchido
+2025-12-10 01:23:27 - INFO - [0139] ✅ Navegador configurado e testado!
+2025-12-10 01:23:27 - INFO - [0139] 🌐 Browser criado para CNPJ 02203159000139
+2025-12-10 01:23:27 - INFO - [0139] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:27 - INFO - [0139] 
+2025-12-10 01:23:27 - INFO - [0139] [Aba 1/1] Protocolo: 20250923-184392
+2025-12-10 01:23:27 - INFO - [0139] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:28 - INFO - [0263] Preenchendo formulário para protocolo 20240829-165425...
+2025-12-10 01:23:28 - INFO - [0263] 📝 Tentativa 1/5
+2025-12-10 01:23:28 - INFO - [0263] Aguardando página carregar...
+2025-12-10 01:23:28 - INFO - [0182] ✅ CNPJ selecionado
+2025-12-10 01:23:28 - INFO - [0139] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:28 - INFO - [0263] ✅ Página carregada com sucesso
+2025-12-10 01:23:28 - INFO - [0263] ✅ Navegador configurado e testado!
+2025-12-10 01:23:28 - INFO - [0263] 🌐 Browser criado para CNPJ 04122142000263
+2025-12-10 01:23:28 - INFO - [0263] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:28 - INFO - [0263] 
+2025-12-10 01:23:28 - INFO - [0263] [Aba 1/1] Protocolo: 20251024-204368
+2025-12-10 01:23:28 - INFO - [0263] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:28 - INFO - [0481] ✅ Página carregada com sucesso
+2025-12-10 01:23:28 - INFO - [0481] ✅ Navegador configurado e testado!
+2025-12-10 01:23:28 - INFO - [0481] 🌐 Browser criado para CNPJ 02203159000481
+2025-12-10 01:23:28 - INFO - [0481] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:28 - INFO - [0481] 
+2025-12-10 01:23:28 - INFO - [0481] [Aba 1/1] Protocolo: 20240829-165420
+2025-12-10 01:23:28 - INFO - [0481] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:28 - INFO - [0481] ✅ Página carregada com sucesso
+2025-12-10 01:23:28 - INFO - [0481] ✅ Navegador configurado e testado!
+2025-12-10 01:23:28 - INFO - [0481] 🌐 Browser criado para CNPJ 02203159000481
+2025-12-10 01:23:28 - INFO - [0481] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:28 - INFO - [0481] 
+2025-12-10 01:23:28 - INFO - [0481] [Aba 1/1] Protocolo: 20240930-185394
+2025-12-10 01:23:28 - INFO - [0481] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:28 - INFO - [0182] Preenchendo formulário para protocolo 20240731-145787...
+2025-12-10 01:23:28 - INFO - [0182] 📝 Tentativa 1/5
+2025-12-10 01:23:28 - INFO - [0182] Aguardando página carregar...
+2025-12-10 01:23:28 - INFO - [0182] 📝 Usando CNPJ original: 04122142000182
+2025-12-10 01:23:28 - INFO - [0139] Selecionando CNPJ...
+2025-12-10 01:23:28 - INFO - [0425] ✅ Protocolo preenchido
+2025-12-10 01:23:28 - INFO - [0139] ✅ Página carregada com sucesso
+2025-12-10 01:23:28 - INFO - [0139] ✅ Navegador configurado e testado!
+2025-12-10 01:23:28 - INFO - [0139] 🌐 Browser criado para CNPJ 02203159000139
+2025-12-10 01:23:28 - INFO - [0139] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:28 - INFO - [0139] 
+2025-12-10 01:23:28 - INFO - [0139] [Aba 1/1] Protocolo: 20240731-145785
+2025-12-10 01:23:28 - INFO - [0139] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:29 - INFO - [0139] Clicando em Consultar...
+2025-12-10 01:23:29 - INFO - [0263] ✅ Página carregada com sucesso
+2025-12-10 01:23:29 - INFO - [0263] ✅ Página carregada com sucesso
+2025-12-10 01:23:29 - INFO - [0263] ✅ Navegador configurado e testado!
+2025-12-10 01:23:29 - INFO - [0263] 🌐 Browser criado para CNPJ 04122142000263
+2025-12-10 01:23:29 - INFO - [0263] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:29 - INFO - [0263] 
+2025-12-10 01:23:29 - INFO - [0263] [Aba 1/1] Protocolo: 20240731-145798
+2025-12-10 01:23:29 - INFO - [0263] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:29 - INFO - [0263] ✅ Navegador configurado e testado!
+2025-12-10 01:23:29 - INFO - [0263] 🌐 Browser criado para CNPJ 04122142000263
+2025-12-10 01:23:29 - INFO - [0263] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:29 - INFO - [0263] 
+2025-12-10 01:23:29 - INFO - [0263] [Aba 1/1] Protocolo: 20250130-28067
+2025-12-10 01:23:29 - INFO - [0263] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:29 - INFO - [0139] ✅ Página carregada com sucesso
+2025-12-10 01:23:29 - INFO - [0139] ✅ Navegador configurado e testado!
+2025-12-10 01:23:29 - INFO - [0139] 🌐 Browser criado para CNPJ 02203159000139
+2025-12-10 01:23:29 - INFO - [0139] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:29 - INFO - [0139] 
+2025-12-10 01:23:29 - INFO - [0139] [Aba 1/1] Protocolo: 20251024-204308
+2025-12-10 01:23:29 - INFO - [0139] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:29 - INFO - [0481] ✅ Página carregada com sucesso
+2025-12-10 01:23:29 - INFO - [0481] ✅ Navegador configurado e testado!
+2025-12-10 01:23:29 - INFO - [0481] 🌐 Browser criado para CNPJ 02203159000481
+2025-12-10 01:23:29 - INFO - [0481] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:29 - INFO - [0481] 
+2025-12-10 01:23:29 - INFO - [0481] [Aba 1/1] Protocolo: 20240702-128093
+2025-12-10 01:23:29 - INFO - [0481] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:29 - INFO - [0139] ✅ Página carregada com sucesso
+2025-12-10 01:23:29 - INFO - [0139] ✅ Navegador configurado e testado!
+2025-12-10 01:23:29 - INFO - [0139] 🌐 Browser criado para CNPJ 02203159000139
+2025-12-10 01:23:29 - INFO - [0139] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:29 - INFO - [0139] 
+2025-12-10 01:23:29 - INFO - [0139] [Aba 1/1] Protocolo: 20240829-165409
+2025-12-10 01:23:29 - INFO - [0425] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 2.1s)
+2025-12-10 01:23:29 - INFO - [0139] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:29 - INFO - [0425] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:29 - INFO - [0425] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:29 - INFO - [0425] ✅ Página carregada com sucesso
+2025-12-10 01:23:29 - INFO - [0425] ✅ Navegador configurado e testado!
+2025-12-10 01:23:29 - INFO - [0425] 🌐 Browser criado para CNPJ 04122142000425
+2025-12-10 01:23:29 - INFO - [0425] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:29 - INFO - [0425] 
+2025-12-10 01:23:29 - INFO - [0425] [Aba 1/1] Protocolo: 20250130-28086
+2025-12-10 01:23:29 - INFO - [0425] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:29 - INFO - [0263] ✅ Página carregada com sucesso
+2025-12-10 01:23:29 - INFO - [0182] ✅ Página carregada com sucesso
+2025-12-10 01:23:29 - INFO - [0263] ✅ Página carregada com sucesso
+2025-12-10 01:23:29 - INFO - [0425] ✅ Página carregada com sucesso
+2025-12-10 01:23:29 - INFO - [0263] ✅ Navegador configurado e testado!
+2025-12-10 01:23:29 - INFO - [0182] ✅ Navegador configurado e testado!
+2025-12-10 01:23:29 - INFO - [0263] 🌐 Browser criado para CNPJ 04122142000263
+2025-12-10 01:23:29 - INFO - [0182] 🌐 Browser criado para CNPJ 04122142000182
+2025-12-10 01:23:29 - INFO - [0263] ✅ Navegador configurado e testado!
+2025-12-10 01:23:29 - INFO - [0263] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:29 - INFO - [0182] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:29 - INFO - [0263] 🌐 Browser criado para CNPJ 04122142000263
+2025-12-10 01:23:29 - INFO - [0182] 
+2025-12-10 01:23:29 - INFO - [0263] 
+2025-12-10 01:23:29 - INFO - [0263] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:29 - INFO - [0182] [Aba 1/1] Protocolo: 20240829-165422
+2025-12-10 01:23:29 - INFO - [0263] [Aba 1/1] Protocolo: 20251024-204355
+2025-12-10 01:23:29 - INFO - [0263] 
+2025-12-10 01:23:29 - INFO - [0182] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:29 - INFO - [0263] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:29 - INFO - [0263] [Aba 1/1] Protocolo: 20251024-204361
+2025-12-10 01:23:29 - INFO - [0425] ✅ Navegador configurado e testado!
+2025-12-10 01:23:29 - INFO - [0263] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:29 - INFO - [0425] 🌐 Browser criado para CNPJ 04122142000425
+2025-12-10 01:23:29 - INFO - [0139] ✅ CNPJ selecionado
+2025-12-10 01:23:29 - INFO - [0425] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:29 - INFO - [0425] 
+2025-12-10 01:23:29 - INFO - [0425] [Aba 1/1] Protocolo: 20251024-204391
+2025-12-10 01:23:29 - INFO - [0425] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:29 - INFO - [0263] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 2.0s)
+2025-12-10 01:23:29 - INFO - [0263] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:29 - INFO - [0263] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:29 - INFO - [0139] Aguardando resultados...
+2025-12-10 01:23:29 - INFO - [0139] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:29 - INFO - [0425] ✅ Página carregada com sucesso
+2025-12-10 01:23:29 - INFO - [0425] ✅ Navegador configurado e testado!
+2025-12-10 01:23:29 - INFO - [0425] 🌐 Browser criado para CNPJ 04122142000425
+2025-12-10 01:23:29 - INFO - [0425] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:29 - INFO - [0425] 
+2025-12-10 01:23:29 - INFO - [0425] [Aba 1/1] Protocolo: 20240731-145805
+2025-12-10 01:23:29 - INFO - [0425] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:29 - INFO - [0425] ✅ Página carregada com sucesso
+2025-12-10 01:23:29 - INFO - [0425] ✅ Navegador configurado e testado!
+2025-12-10 01:23:29 - INFO - [0425] 🌐 Browser criado para CNPJ 04122142000425
+2025-12-10 01:23:29 - INFO - [0425] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:29 - INFO - [0425] 
+2025-12-10 01:23:29 - INFO - [0425] [Aba 1/1] Protocolo: 20240930-185416
+2025-12-10 01:23:29 - INFO - [0425] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:29 - INFO - [0139] ✅ Página carregada com sucesso
+2025-12-10 01:23:29 - INFO - [0139] ✅ Navegador configurado e testado!
+2025-12-10 01:23:29 - INFO - [0139] 🌐 Browser criado para CNPJ 02203159000139
+2025-12-10 01:23:29 - INFO - [0139] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:29 - INFO - [0139] 
+2025-12-10 01:23:29 - INFO - [0139] [Aba 1/1] Protocolo: 20240930-185389
+2025-12-10 01:23:29 - INFO - [0139] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:29 - INFO - [0263] ✅ Página carregada com sucesso
+2025-12-10 01:23:29 - INFO - [0263] ✅ Navegador configurado e testado!
+2025-12-10 01:23:29 - INFO - [0263] 🌐 Browser criado para CNPJ 04122142000263
+2025-12-10 01:23:29 - INFO - [0263] 📋 1 protocolo(s) para processar
+2025-12-10 01:23:29 - INFO - [0263] 
+2025-12-10 01:23:29 - INFO - [0263] [Aba 1/1] Protocolo: 20240930-185407
+2025-12-10 01:23:29 - INFO - [0263] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:23:29 - INFO - [0182] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 2.0s)
+2025-12-10 01:23:29 - INFO - [0182] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:29 - INFO - [0182] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:29 - INFO - [0425] ✅ Modal aberto
+2025-12-10 01:23:29 - INFO - [0425] Selecionando CNPJ...
+2025-12-10 01:23:29 - INFO - [0481] Preenchendo formulário para protocolo 20240731-145781...
+2025-12-10 01:23:29 - INFO - [0481] 📝 Tentativa 1/5
+2025-12-10 01:23:29 - INFO - [0481] Aguardando página carregar...
+2025-12-10 01:23:29 - INFO - [0182] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:29 - INFO - [0139] 📝 Usando CNPJ original: 02203159000139
+2025-12-10 01:23:29 - INFO - [0139] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 2.0s)
+2025-12-10 01:23:29 - INFO - [0139] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:29 - INFO - [0139] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:29 - INFO - [0263] ✅ Modal aberto
+2025-12-10 01:23:29 - INFO - [0139] Preenchendo formulário para protocolo 20250923-184392...
+2025-12-10 01:23:29 - INFO - [0139] 📝 Tentativa 1/5
+2025-12-10 01:23:29 - INFO - [0139] Aguardando página carregar...
+2025-12-10 01:23:30 - INFO - [0263] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:30 - INFO - [0263]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:30 - INFO - [0263] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:30 - INFO - [0263] Preenchendo campo de protocolo...
+2025-12-10 01:23:30 - INFO - [0182] ✅ Modal aberto
+2025-12-10 01:23:30 - INFO - [0425] ✅ CNPJ selecionado
+2025-12-10 01:23:30 - INFO - [0263] Preenchendo formulário para protocolo 20251024-204368...
+2025-12-10 01:23:30 - INFO - [0263] 📝 Tentativa 1/5
+2025-12-10 01:23:30 - INFO - [0263] Aguardando página carregar...
+2025-12-10 01:23:30 - INFO - [0139] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:30 - INFO - [0139] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:30 - INFO - [0139] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:30 - INFO - [0139] ✅ Modal aberto
+2025-12-10 01:23:30 - INFO - [0481] Preenchendo formulário para protocolo 20240829-165420...
+2025-12-10 01:23:30 - INFO - [0481] 📝 Tentativa 1/5
+2025-12-10 01:23:30 - INFO - [0481] Aguardando página carregar...
+2025-12-10 01:23:30 - INFO - [0481] Preenchendo formulário para protocolo 20240930-185394...
+2025-12-10 01:23:30 - INFO - [0481] 📝 Tentativa 1/5
+2025-12-10 01:23:30 - INFO - [0481] Aguardando página carregar...
+2025-12-10 01:23:30 - INFO - [0182] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:30 - INFO - [0182]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:30 - INFO - [0182] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:30 - INFO - [0182] Preenchendo campo de protocolo...
+2025-12-10 01:23:30 - INFO - [0425] 📝 Usando CNPJ original: 04122142000425
+2025-12-10 01:23:30 - INFO - [0425] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:30 - INFO - [0182] Clicando em Consultar...
+2025-12-10 01:23:30 - INFO - [0139] ✅ Modal aberto
+2025-12-10 01:23:30 - INFO - [0263] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:30 - INFO - [0139] Preenchendo formulário para protocolo 20240731-145785...
+2025-12-10 01:23:30 - INFO - [0139] 📝 Tentativa 1/5
+2025-12-10 01:23:30 - INFO - [0139] Aguardando página carregar...
+2025-12-10 01:23:31 - INFO - [0263] Preenchendo formulário para protocolo 20250130-28067...
+2025-12-10 01:23:31 - INFO - [0263] 📝 Tentativa 1/5
+2025-12-10 01:23:31 - INFO - [0263] Preenchendo formulário para protocolo 20240731-145798...
+2025-12-10 01:23:31 - INFO - [0263] Aguardando página carregar...
+2025-12-10 01:23:31 - INFO - [0263] 📝 Tentativa 1/5
+2025-12-10 01:23:31 - INFO - [0263] Aguardando página carregar...
+2025-12-10 01:23:31 - INFO - [0182] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:31 - INFO - [0139] Preenchendo formulário para protocolo 20251024-204308...
+2025-12-10 01:23:31 - INFO - [0139] 📝 Tentativa 1/5
+2025-12-10 01:23:31 - INFO - [0139] Aguardando página carregar...
+2025-12-10 01:23:31 - INFO - [0481] Preenchendo formulário para protocolo 20240702-128093...
+2025-12-10 01:23:31 - INFO - [0481] 📝 Tentativa 1/5
+2025-12-10 01:23:31 - INFO - [0481] Aguardando página carregar...
+2025-12-10 01:23:31 - INFO - [0139] Preenchendo formulário para protocolo 20240829-165409...
+2025-12-10 01:23:31 - INFO - [0139] 📝 Tentativa 1/5
+2025-12-10 01:23:31 - INFO - [0139] Aguardando página carregar...
+2025-12-10 01:23:31 - INFO - [0425] Preenchendo formulário para protocolo 20250130-28086...
+2025-12-10 01:23:31 - INFO - [0425] 📝 Tentativa 1/5
+2025-12-10 01:23:31 - INFO - [0182] Aguardando resultados...
+2025-12-10 01:23:31 - INFO - [0425] Aguardando página carregar...
+2025-12-10 01:23:31 - INFO - [0182] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:31 - INFO - [0139] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:31 - INFO - [0182] Preenchendo formulário para protocolo 20240829-165422...
+2025-12-10 01:23:31 - INFO - [0182] 📝 Tentativa 1/5
+2025-12-10 01:23:31 - INFO - [0263] Preenchendo formulário para protocolo 20251024-204361...
+2025-12-10 01:23:31 - INFO - [0263] Preenchendo formulário para protocolo 20251024-204355...
+2025-12-10 01:23:31 - INFO - [0182] Aguardando página carregar...
+2025-12-10 01:23:31 - INFO - [0263] 📝 Tentativa 1/5
+2025-12-10 01:23:31 - INFO - [0263] 📝 Tentativa 1/5
+2025-12-10 01:23:31 - INFO - [0263] Aguardando página carregar...
+2025-12-10 01:23:31 - INFO - [0263] Aguardando página carregar...
+2025-12-10 01:23:31 - INFO - [0425] Preenchendo formulário para protocolo 20251024-204391...
+2025-12-10 01:23:31 - INFO - [0425] 📝 Tentativa 1/5
+2025-12-10 01:23:31 - INFO - [0425] ✅ Rolagem concluída
+2025-12-10 01:23:31 - INFO - [0425] Aguardando página carregar...
+2025-12-10 01:23:31 - INFO - [0425] 📊 Extraindo histórico...
+2025-12-10 01:23:31 - INFO - [0425] ✅ 4 registros extraídos
+2025-12-10 01:23:31 - INFO - [0425] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000425_20240702-128119.csv
+2025-12-10 01:23:31 - INFO - [0425] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:31 - INFO - [0425] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:31 - INFO - [0425] ✅ Protocolo 20240702-128119 concluído com sucesso!
+2025-12-10 01:23:31 - INFO - [0425] 
+2025-12-10 01:23:31 - INFO - [0425] 🎉 CNPJ 04122142000425 concluído!
+2025-12-10 01:23:31 - INFO - [0425]    Sucesso: 1/1
+2025-12-10 01:23:31 - INFO - [0425]    Falhas: 0/1
+2025-12-10 01:23:31 - INFO - [0425]    1 aba(s) abertas no browser
+2025-12-10 01:23:31 - INFO - [0425] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:31 - INFO -    ✅ CNPJ 04122142000425 | Protocolo 20240702-128119: sucesso
+2025-12-10 01:23:31 - INFO - [0263] ✅ Protocolo preenchido
+2025-12-10 01:23:31 - INFO - [0263] ✅ Rolagem concluída
+2025-12-10 01:23:31 - INFO - [0263] 📊 Extraindo histórico...
+2025-12-10 01:23:31 - INFO - [0139] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:31 - INFO - [0425] Preenchendo formulário para protocolo 20240731-145805...
+2025-12-10 01:23:31 - INFO - [0425] 📝 Tentativa 1/5
+2025-12-10 01:23:31 - INFO - [0425] Aguardando página carregar...
+2025-12-10 01:23:31 - INFO - [0263] ✅ 3 registros extraídos
+2025-12-10 01:23:31 - INFO - [0263] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000263_20240702-128108.csv
+2025-12-10 01:23:31 - INFO - [0263] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:31 - INFO - [0263] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:31 - INFO - [0263] ✅ Protocolo 20240702-128108 concluído com sucesso!
+2025-12-10 01:23:31 - INFO - [0263] 
+2025-12-10 01:23:31 - INFO - [0263] 🎉 CNPJ 04122142000263 concluído!
+2025-12-10 01:23:31 - INFO - [0263]    Sucesso: 1/1
+2025-12-10 01:23:31 - INFO - [0263]    Falhas: 0/1
+2025-12-10 01:23:31 - INFO - [0263]    1 aba(s) abertas no browser
+2025-12-10 01:23:31 - INFO - [0263] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:31 - INFO -    ✅ CNPJ 04122142000263 | Protocolo 20240702-128108: sucesso
+2025-12-10 01:23:31 - INFO - [0182] ✅ Rolagem concluída
+2025-12-10 01:23:31 - INFO - [0182] 📊 Extraindo histórico...
+2025-12-10 01:23:31 - INFO - [0425] Preenchendo formulário para protocolo 20240930-185416...
+2025-12-10 01:23:31 - INFO - [0425] 📝 Tentativa 1/5
+2025-12-10 01:23:31 - INFO - [0425] Aguardando página carregar...
+2025-12-10 01:23:31 - INFO - [0139] Preenchendo formulário para protocolo 20240930-185389...
+2025-12-10 01:23:31 - INFO - [0139] 📝 Tentativa 1/5
+2025-12-10 01:23:31 - INFO - [0139] Aguardando página carregar...
+2025-12-10 01:23:31 - INFO - [0263] Preenchendo formulário para protocolo 20240930-185407...
+2025-12-10 01:23:31 - INFO - [0263] 📝 Tentativa 1/5
+2025-12-10 01:23:31 - INFO - [0263] Aguardando página carregar...
+2025-12-10 01:23:31 - INFO - [0182] ✅ 4 registros extraídos
+2025-12-10 01:23:31 - INFO - [0182] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000182_20240702-128101.csv
+2025-12-10 01:23:31 - INFO - [0182] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:31 - INFO - [0182] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:31 - INFO - [0182] ✅ Protocolo 20240702-128101 concluído com sucesso!
+2025-12-10 01:23:31 - INFO - [0182] 
+2025-12-10 01:23:31 - INFO - [0182] 🎉 CNPJ 04122142000182 concluído!
+2025-12-10 01:23:31 - INFO - [0182]    Sucesso: 1/1
+2025-12-10 01:23:31 - INFO - [0182]    Falhas: 0/1
+2025-12-10 01:23:31 - INFO - [0182]    1 aba(s) abertas no browser
+2025-12-10 01:23:31 - INFO - [0182] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:31 - INFO -    ✅ CNPJ 04122142000182 | Protocolo 20240702-128101: sucesso
+2025-12-10 01:23:31 - INFO - [0425] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:31 - INFO - [0481] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:31 - INFO - [0481]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:31 - INFO - [0481] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:31 - INFO - [0481] Preenchendo campo de protocolo...
+2025-12-10 01:23:31 - INFO - [0182] ✅ Protocolo preenchido
+2025-12-10 01:23:31 - INFO - [0139] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:31 - INFO - [0139] ✅ Rolagem concluída
+2025-12-10 01:23:31 - INFO - [0139] 📊 Extraindo histórico...
+2025-12-10 01:23:31 - INFO - [0139] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:31 - INFO - [0139]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:31 - INFO - [0139] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:31 - INFO - [0139] Preenchendo campo de protocolo...
+2025-12-10 01:23:31 - INFO - [0263] Selecionando CNPJ...
+2025-12-10 01:23:31 - INFO - [0139] Clicando em Consultar...
+2025-12-10 01:23:32 - INFO - [0139] ✅ 4 registros extraídos
+2025-12-10 01:23:32 - INFO - [0139] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_02203159000139_20240702-128088.csv
+2025-12-10 01:23:32 - INFO - [0139] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:32 - INFO - [0139] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:32 - INFO - [0139] ✅ Protocolo 20240702-128088 concluído com sucesso!
+2025-12-10 01:23:32 - INFO - [0139] 
+2025-12-10 01:23:32 - INFO - [0139] 🎉 CNPJ 02203159000139 concluído!
+2025-12-10 01:23:32 - INFO - [0139]    Sucesso: 1/1
+2025-12-10 01:23:32 - INFO - [0139]    Falhas: 0/1
+2025-12-10 01:23:32 - INFO - [0139]    1 aba(s) abertas no browser
+2025-12-10 01:23:32 - INFO - [0139] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:32 - INFO -    ✅ CNPJ 02203159000139 | Protocolo 20240702-128088: sucesso
+2025-12-10 01:23:32 - INFO - [0182] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:32 - INFO - [0182] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:32 - INFO - [0182] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:32 - INFO - [0263] ✅ CNPJ selecionado
+2025-12-10 01:23:32 - INFO - [0425] Clicando em Consultar...
+2025-12-10 01:23:32 - INFO - [0139] ✅ Rolagem concluída
+2025-12-10 01:23:32 - INFO - [0139] 📊 Extraindo histórico...
+2025-12-10 01:23:32 - INFO - [0139] Aguardando resultados...
+2025-12-10 01:23:32 - INFO - [0139] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:32 - INFO - [0263] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:32 - INFO - [0263]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:32 - INFO - [0263] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:32 - INFO - [0263] Preenchendo campo de protocolo...
+2025-12-10 01:23:32 - INFO - [0481] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:32 - INFO - [0481]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:32 - INFO - [0139] ✅ 2 registros extraídos
+2025-12-10 01:23:32 - INFO - [0139] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_02203159000139_20251024-204292.csv
+2025-12-10 01:23:32 - INFO - [0139] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:32 - INFO - [0139] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:32 - INFO - [0139] ✅ Protocolo 20251024-204292 concluído com sucesso!
+2025-12-10 01:23:32 - INFO - [0139] 
+2025-12-10 01:23:32 - INFO - [0139] 🎉 CNPJ 02203159000139 concluído!
+2025-12-10 01:23:32 - INFO - [0139]    Sucesso: 1/1
+2025-12-10 01:23:32 - INFO - [0139]    Falhas: 0/1
+2025-12-10 01:23:32 - INFO - [0139]    1 aba(s) abertas no browser
+2025-12-10 01:23:32 - INFO - [0139] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:32 - INFO -    ✅ CNPJ 02203159000139 | Protocolo 20251024-204292: sucesso
+2025-12-10 01:23:32 - INFO - [0481] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:32 - INFO - [0481]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:32 - INFO - [0481] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:32 - INFO - [0481] Preenchendo campo de protocolo...
+2025-12-10 01:23:32 - INFO - [0182] Selecionando CNPJ...
+2025-12-10 01:23:32 - INFO - [0182] ✅ Modal aberto
+2025-12-10 01:23:32 - INFO - [0425] Aguardando resultados...
+2025-12-10 01:23:32 - INFO - [0425] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:32 - INFO - [0139] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:32 - INFO - [0139]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:32 - INFO - [0139] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:32 - INFO - [0139] Preenchendo campo de protocolo...
+2025-12-10 01:23:32 - INFO - [0263] 📝 Usando CNPJ original: 04122142000263
+2025-12-10 01:23:33 - INFO - [0263] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:33 - INFO - [0263]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:33 - INFO - [0263] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:33 - INFO - [0263]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:33 - INFO - [0263] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:33 - INFO - [0263] Preenchendo campo de protocolo...
+2025-12-10 01:23:33 - INFO - [0263] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:33 - INFO - [0263] Preenchendo campo de protocolo...
+2025-12-10 01:23:33 - INFO - [0481] ✅ Protocolo preenchido
+2025-12-10 01:23:33 - INFO - [0139] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:33 - INFO - [0139]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:33 - INFO - [0139] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:33 - INFO - [0139] Preenchendo campo de protocolo...
+2025-12-10 01:23:33 - INFO - [0481] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:33 - INFO - [0182] ✅ CNPJ selecionado
+2025-12-10 01:23:33 - INFO - [0481]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:33 - INFO - [0481] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:33 - INFO - [0481] Preenchendo campo de protocolo...
+2025-12-10 01:23:33 - INFO - [0139] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:33 - INFO - [0139]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:33 - INFO - [0139] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:33 - INFO - [0139] Preenchendo campo de protocolo...
+2025-12-10 01:23:33 - INFO - [0425] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:33 - INFO - [0425]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:33 - INFO - [0425] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:33 - INFO - [0425] Preenchendo campo de protocolo...
+2025-12-10 01:23:33 - INFO - [0182] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:33 - INFO - [0263] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:33 - INFO - [0263] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:33 - INFO - [0182]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:33 - INFO - [0263]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:33 - INFO - [0263]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:33 - INFO - [0182] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:33 - INFO - [0182] Preenchendo campo de protocolo...
+2025-12-10 01:23:33 - INFO - [0263] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:33 - INFO - [0263] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:33 - INFO - [0263] Preenchendo campo de protocolo...
+2025-12-10 01:23:33 - INFO - [0263] Preenchendo campo de protocolo...
+2025-12-10 01:23:33 - INFO - [0425] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:33 - INFO - [0425]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:33 - INFO - [0425] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:23:33 - INFO - [0425] Preenchendo campo de protocolo...
+2025-12-10 01:23:33 - INFO - [0139] ✅ Protocolo preenchido
+2025-12-10 01:23:33 - INFO - [0139] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:33 - INFO - [0139] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:33 - INFO - [0139] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:33 - INFO - [0425] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:33 - INFO - [0425]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:33 - INFO - [0425] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:33 - INFO - [0425]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:33 - INFO - [0481] Selecionando CNPJ...
+2025-12-10 01:23:33 - INFO - [0139] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:33 - INFO - [0139]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:33 - INFO - [0263] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:23:33 - INFO - [0263]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:23:33 - INFO - [0263] ✅ Protocolo preenchido
+2025-12-10 01:23:33 - INFO - [0182] 📝 Usando CNPJ original: 04122142000182
+2025-12-10 01:23:33 - INFO - [0481] ✅ Protocolo preenchido
+2025-12-10 01:23:33 - INFO - [0182] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:33 - INFO - [0139] ✅ Modal aberto
+2025-12-10 01:23:33 - INFO - [0139] Selecionando CNPJ...
+2025-12-10 01:23:33 - INFO - [0425] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:33 - INFO - [0425] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:33 - INFO - [0425] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:34 - INFO - [0481] ✅ CNPJ selecionado
+2025-12-10 01:23:34 - INFO - [0263] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:34 - INFO - [0139] ✅ Protocolo preenchido
+2025-12-10 01:23:34 - INFO - [0425] ✅ Protocolo preenchido
+2025-12-10 01:23:34 - INFO - [0182] ✅ Rolagem concluída
+2025-12-10 01:23:34 - INFO - [0182] 📊 Extraindo histórico...
+2025-12-10 01:23:34 - INFO - [0139] ✅ Protocolo preenchido
+2025-12-10 01:23:34 - INFO - [0263] ✅ Protocolo preenchido
+2025-12-10 01:23:34 - INFO - [0139] ✅ CNPJ selecionado
+2025-12-10 01:23:34 - INFO - [0425] ✅ Modal aberto
+2025-12-10 01:23:34 - INFO - [0263] ✅ Protocolo preenchido
+2025-12-10 01:23:34 - INFO - [0182] ✅ 4 registros extraídos
+2025-12-10 01:23:34 - INFO - [0182] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000182_20240930-185397.csv
+2025-12-10 01:23:34 - INFO - [0182] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:34 - INFO - [0182] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:34 - INFO - [0182] ✅ Protocolo 20240930-185397 concluído com sucesso!
+2025-12-10 01:23:34 - INFO - [0182] 
+2025-12-10 01:23:34 - INFO - [0182] 🎉 CNPJ 04122142000182 concluído!
+2025-12-10 01:23:34 - INFO - [0182]    Sucesso: 1/1
+2025-12-10 01:23:34 - INFO - [0182]    Falhas: 0/1
+2025-12-10 01:23:34 - INFO - [0182]    1 aba(s) abertas no browser
+2025-12-10 01:23:34 - INFO - [0182] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:34 - INFO -    ✅ CNPJ 04122142000182 | Protocolo 20240930-185397: sucesso
+2025-12-10 01:23:34 - INFO - [0263] ✅ Protocolo preenchido
+2025-12-10 01:23:34 - INFO - [0182] ✅ Protocolo preenchido
+2025-12-10 01:23:34 - INFO - [0481] ✅ Protocolo preenchido
+2025-12-10 01:23:34 - INFO - [0139] ✅ Protocolo preenchido
+2025-12-10 01:23:34 - INFO - [0263] ✅ Protocolo preenchido
+2025-12-10 01:23:34 - INFO - [0263] Selecionando CNPJ...
+2025-12-10 01:23:34 - INFO - [0481] Selecionando CNPJ...
+2025-12-10 01:23:34 - INFO - [0425] ✅ Protocolo preenchido
+2025-12-10 01:23:34 - INFO - [0139] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:34 - INFO - [0481] 📝 Usando CNPJ original: 02203159000481
+2025-12-10 01:23:34 - INFO - [0139] Selecionando CNPJ...
+2025-12-10 01:23:34 - INFO - [0139] Selecionando CNPJ...
+2025-12-10 01:23:34 - INFO - [0263] Selecionando CNPJ...
+2025-12-10 01:23:34 - INFO - [0425] Selecionando CNPJ...
+2025-12-10 01:23:34 - INFO - [0139] 📝 Usando CNPJ original: 02203159000139
+2025-12-10 01:23:34 - INFO - [0182] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:35 - INFO - [0263] Clicando em Consultar...
+2025-12-10 01:23:35 - INFO - [0182] Selecionando CNPJ...
+2025-12-10 01:23:35 - INFO - [0263] ✅ CNPJ selecionado
+2025-12-10 01:23:35 - INFO - [0263] Selecionando CNPJ...
+2025-12-10 01:23:35 - INFO - [0481] ✅ CNPJ selecionado
+2025-12-10 01:23:35 - INFO - [0139] ✅ CNPJ selecionado
+2025-12-10 01:23:35 - INFO - [0139] Selecionando CNPJ...
+2025-12-10 01:23:35 - INFO - [0139] ✅ Rolagem concluída
+2025-12-10 01:23:35 - INFO - [0139] 📊 Extraindo histórico...
+2025-12-10 01:23:35 - INFO - [0425] Selecionando CNPJ...
+2025-12-10 01:23:35 - INFO - [0263] Selecionando CNPJ...
+2025-12-10 01:23:35 - INFO - [0263] ✅ CNPJ selecionado
+2025-12-10 01:23:35 - INFO - [0425] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:35 - INFO - [0425] ✅ CNPJ selecionado
+2025-12-10 01:23:35 - INFO - [0481] Selecionando CNPJ...
+2025-12-10 01:23:35 - INFO - [0263] Selecionando CNPJ...
+2025-12-10 01:23:35 - INFO - [0263] ✅ CNPJ selecionado
+2025-12-10 01:23:35 - INFO - [0139] ✅ 4 registros extraídos
+2025-12-10 01:23:35 - INFO - [0139] ✅ CNPJ selecionado
+2025-12-10 01:23:35 - INFO - [0139] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_02203159000139_20250130-28050.csv
+2025-12-10 01:23:35 - INFO - [0139] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:35 - INFO - [0139] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:35 - INFO - [0139] ✅ Protocolo 20250130-28050 concluído com sucesso!
+2025-12-10 01:23:35 - INFO - [0139] 
+2025-12-10 01:23:35 - INFO - [0139] 🎉 CNPJ 02203159000139 concluído!
+2025-12-10 01:23:35 - INFO - [0139]    Sucesso: 1/1
+2025-12-10 01:23:35 - INFO - [0139]    Falhas: 0/1
+2025-12-10 01:23:35 - INFO - [0139]    1 aba(s) abertas no browser
+2025-12-10 01:23:35 - INFO - [0139] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:35 - INFO -    ✅ CNPJ 02203159000139 | Protocolo 20250130-28050: sucesso
+2025-12-10 01:23:35 - INFO - [0182] ✅ CNPJ selecionado
+2025-12-10 01:23:35 - INFO - [0263] Aguardando resultados...
+2025-12-10 01:23:35 - INFO - [0263] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:35 - INFO - [0481] 📝 Usando CNPJ original: 02203159000481
+2025-12-10 01:23:35 - INFO - [0139] ✅ CNPJ selecionado
+2025-12-10 01:23:35 - INFO - [0263] ✅ CNPJ selecionado
+2025-12-10 01:23:35 - INFO - [0425] ✅ CNPJ selecionado
+2025-12-10 01:23:35 - INFO - [0425] ✅ Rolagem concluída
+2025-12-10 01:23:35 - INFO - [0425] 📊 Extraindo histórico...
+2025-12-10 01:23:35 - INFO - [0139] 📝 Usando CNPJ original: 02203159000139
+2025-12-10 01:23:35 - INFO - [0182] Clicando em Consultar...
+2025-12-10 01:23:35 - INFO - [0263] 📝 Usando CNPJ original: 04122142000263
+2025-12-10 01:23:35 - INFO - [0425] 📝 Usando CNPJ original: 04122142000425
+2025-12-10 01:23:35 - INFO - [0263] ✅ CNPJ selecionado
+2025-12-10 01:23:35 - INFO - [0481] ✅ CNPJ selecionado
+2025-12-10 01:23:36 - INFO - [0425] ✅ 4 registros extraídos
+2025-12-10 01:23:36 - INFO - [0425] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000425_20240829-165433.csv
+2025-12-10 01:23:36 - INFO - [0425] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:36 - INFO - [0425] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:36 - INFO - [0425] ✅ Protocolo 20240829-165433 concluído com sucesso!
+2025-12-10 01:23:36 - INFO - [0425] 
+2025-12-10 01:23:36 - INFO - [0425] 🎉 CNPJ 04122142000425 concluído!
+2025-12-10 01:23:36 - INFO - [0425]    Sucesso: 1/1
+2025-12-10 01:23:36 - INFO - [0425]    Falhas: 0/1
+2025-12-10 01:23:36 - INFO - [0425]    1 aba(s) abertas no browser
+2025-12-10 01:23:36 - INFO - [0425] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:36 - INFO -    ✅ CNPJ 04122142000425 | Protocolo 20240829-165433: sucesso
+2025-12-10 01:23:36 - INFO - [0263] 📝 Usando CNPJ original: 04122142000263
+2025-12-10 01:23:36 - INFO - [0263] 📝 Usando CNPJ original: 04122142000263
+2025-12-10 01:23:36 - INFO - [0481] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:36 - INFO - [0139] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:36 - INFO - [0182] 📝 Usando CNPJ original: 04122142000182
+2025-12-10 01:23:36 - INFO - [0139] 📝 Usando CNPJ original: 02203159000139
+2025-12-10 01:23:36 - INFO - [0139] 📝 Usando CNPJ original: 02203159000139
+2025-12-10 01:23:36 - INFO - [0182] Aguardando resultados...
+2025-12-10 01:23:36 - INFO - [0182] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:36 - INFO - [0425] 📝 Usando CNPJ original: 04122142000425
+2025-12-10 01:23:36 - INFO - [0263] 📝 Usando CNPJ original: 04122142000263
+2025-12-10 01:23:36 - INFO - [0263] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:36 - INFO - [0263] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:36 - INFO - [0263] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:36 - INFO - [0263] 📝 Usando CNPJ original: 04122142000263
+2025-12-10 01:23:36 - INFO - [0481] 📝 Usando CNPJ original: 02203159000481
+2025-12-10 01:23:36 - INFO - [0481] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:36 - INFO - [0481] Clicando em Consultar...
+2025-12-10 01:23:37 - INFO - [0425] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:37 - INFO - [0139] Clicando em Consultar...
+2025-12-10 01:23:37 - INFO - [0263] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:37 - INFO - [0139] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:37 - INFO - [0263] ✅ Modal aberto
+2025-12-10 01:23:37 - INFO - [0481] Aguardando resultados...
+2025-12-10 01:23:37 - INFO - [0481] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:37 - INFO - [0263] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:37 - INFO - [0481] Clicando em Consultar...
+2025-12-10 01:23:37 - INFO - [0182] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:37 - INFO - [0182] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:37 - INFO - [0182] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:37 - INFO - [0182] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:37 - INFO - [0139] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:37 - INFO - [0425] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:37 - INFO - [0263] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:37 - INFO - [0139] Aguardando resultados...
+2025-12-10 01:23:37 - INFO - [0139] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:37 - INFO - [0425] Clicando em Consultar...
+2025-12-10 01:23:37 - INFO - [0139] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:37 - INFO - [0263] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:37 - INFO - [0263] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:38 - INFO - [0263] Clicando em Consultar...
+2025-12-10 01:23:38 - INFO - [0481] Aguardando resultados...
+2025-12-10 01:23:38 - INFO - [0481] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:38 - INFO - [0481] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:38 - INFO - [0263] Clicando em Consultar...
+2025-12-10 01:23:38 - INFO - [0182] ✅ Modal aberto
+2025-12-10 01:23:38 - INFO - [0425] Aguardando resultados...
+2025-12-10 01:23:38 - INFO - [0425] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:38 - INFO - [0139] Clicando em Consultar...
+2025-12-10 01:23:38 - INFO - [0263] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:38 - INFO - [0481] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:38 - INFO - [0481] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:38 - INFO - [0481] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:38 - INFO - [0263] Clicando em Consultar...
+2025-12-10 01:23:38 - INFO - [0139] Clicando em Consultar...
+2025-12-10 01:23:38 - INFO - [0182] Clicando em Consultar...
+2025-12-10 01:23:38 - INFO - [0263] Aguardando resultados...
+2025-12-10 01:23:38 - INFO - [0263] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:38 - INFO - [0425] Clicando em Consultar...
+2025-12-10 01:23:38 - INFO - [0139] Aguardando resultados...
+2025-12-10 01:23:38 - INFO - [0139] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:38 - INFO - [0263] Aguardando resultados...
+2025-12-10 01:23:38 - INFO - [0263] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:38 - INFO - [0139] Clicando em Consultar...
+2025-12-10 01:23:38 - INFO - [0263] Clicando em Consultar...
+2025-12-10 01:23:38 - INFO - [0263] Clicando em Consultar...
+2025-12-10 01:23:38 - INFO - [0139] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:38 - INFO - [0139] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:38 - INFO - [0139] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:38 - INFO - [0481] ✅ Modal aberto
+2025-12-10 01:23:38 - INFO - [0263] ✅ Rolagem concluída
+2025-12-10 01:23:38 - INFO - [0263] 📊 Extraindo histórico...
+2025-12-10 01:23:38 - INFO - [0481] Clicando em Consultar...
+2025-12-10 01:23:38 - INFO - [0263] Aguardando resultados...
+2025-12-10 01:23:38 - INFO - [0263] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:38 - INFO - [0139] Aguardando resultados...
+2025-12-10 01:23:38 - INFO - [0139] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:38 - INFO - [0182] Aguardando resultados...
+2025-12-10 01:23:38 - INFO - [0182] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:38 - INFO - [0263] ✅ 4 registros extraídos
+2025-12-10 01:23:38 - INFO - [0263] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000263_20240829-165425.csv
+2025-12-10 01:23:38 - INFO - [0263] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:38 - INFO - [0263] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:38 - INFO - [0263] ✅ Protocolo 20240829-165425 concluído com sucesso!
+2025-12-10 01:23:38 - INFO - [0263] 
+2025-12-10 01:23:38 - INFO - [0263] 🎉 CNPJ 04122142000263 concluído!
+2025-12-10 01:23:38 - INFO - [0263]    Sucesso: 1/1
+2025-12-10 01:23:38 - INFO - [0263]    Falhas: 0/1
+2025-12-10 01:23:38 - INFO - [0263]    1 aba(s) abertas no browser
+2025-12-10 01:23:38 - INFO - [0263] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:38 - INFO -    ✅ CNPJ 04122142000263 | Protocolo 20240829-165425: sucesso
+2025-12-10 01:23:39 - INFO - [0425] Aguardando resultados...
+2025-12-10 01:23:39 - INFO - [0425] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:39 - INFO - [0481] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:39 - INFO - [0481] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:39 - INFO - [0481] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:39 - INFO - [0139] Aguardando resultados...
+2025-12-10 01:23:39 - INFO - [0139] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:39 - INFO - [0182] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:39 - INFO - [0425] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:39 - INFO - [0425] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:39 - INFO - [0425] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:39 - INFO - [0263] Aguardando resultados...
+2025-12-10 01:23:39 - INFO - [0263] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:39 - INFO - [0263] Aguardando resultados...
+2025-12-10 01:23:39 - INFO - [0263] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:39 - INFO - [0139] ✅ Modal aberto
+2025-12-10 01:23:39 - INFO - [0481] Aguardando resultados...
+2025-12-10 01:23:39 - INFO - [0481] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:39 - INFO - [0481] ✅ CAPTCHA resolvido! (levou 7.1s, 15 verificações)
+2025-12-10 01:23:39 - INFO - [0481] Preenchendo campo de protocolo...
+2025-12-10 01:23:39 - INFO - [0263] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:39 - INFO - [0263] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:39 - INFO - [0263] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:39 - INFO - [0425] ✅ Modal aberto
+2025-12-10 01:23:39 - INFO - [0139] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:39 - INFO - [0139] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:39 - INFO - [0139] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:39 - INFO - [0182] ✅ Rolagem concluída
+2025-12-10 01:23:39 - INFO - [0182] 📊 Extraindo histórico...
+2025-12-10 01:23:39 - INFO - [0263] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:39 - INFO - [0263] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:39 - INFO - [0263] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:39 - INFO - [0481] ✅ Modal aberto
+2025-12-10 01:23:39 - INFO - [0481] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:39 - INFO - [0182] ✅ 4 registros extraídos
+2025-12-10 01:23:39 - INFO - [0182] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000182_20240731-145787.csv
+2025-12-10 01:23:39 - INFO - [0182] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:39 - INFO - [0182] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:39 - INFO - [0182] ✅ Protocolo 20240731-145787 concluído com sucesso!
+2025-12-10 01:23:39 - INFO - [0182] 
+2025-12-10 01:23:39 - INFO - [0182] 🎉 CNPJ 04122142000182 concluído!
+2025-12-10 01:23:39 - INFO - [0182]    Sucesso: 1/1
+2025-12-10 01:23:39 - INFO - [0182]    Falhas: 0/1
+2025-12-10 01:23:39 - INFO - [0182]    1 aba(s) abertas no browser
+2025-12-10 01:23:39 - INFO - [0182] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:39 - INFO -    ✅ CNPJ 04122142000182 | Protocolo 20240731-145787: sucesso
+2025-12-10 01:23:39 - INFO - [0263] ✅ Modal aberto
+2025-12-10 01:23:40 - INFO - [0139] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:40 - INFO - [0139] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:40 - INFO - [0139] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:40 - INFO - [0182] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:40 - INFO - [0182] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:40 - INFO - [0182] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:40 - INFO - [0425] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:40 - INFO - [0425] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:40 - INFO - [0425] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:40 - INFO - [0139] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:40 - INFO - [0139] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:40 - INFO - [0139] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:40 - INFO - [0263] ✅ Modal aberto
+2025-12-10 01:23:40 - INFO - [0139] ✅ Modal aberto
+2025-12-10 01:23:40 - INFO - [0263] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:40 - INFO - [0263] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:40 - INFO - [0263] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:40 - INFO - [0481] ✅ Rolagem concluída
+2025-12-10 01:23:40 - INFO - [0481] 📊 Extraindo histórico...
+2025-12-10 01:23:40 - INFO - [0139] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:40 - INFO - [0263] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:40 - INFO - [0263] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:40 - INFO - [0263] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:40 - INFO - [0182] ✅ Modal aberto
+2025-12-10 01:23:40 - INFO - [0481] ✅ 4 registros extraídos
+2025-12-10 01:23:40 - INFO - [0481] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_02203159000481_20240731-145781.csv
+2025-12-10 01:23:40 - INFO - [0481] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:40 - INFO - [0481] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:40 - INFO - [0481] ✅ Protocolo 20240731-145781 concluído com sucesso!
+2025-12-10 01:23:40 - INFO - [0481] 
+2025-12-10 01:23:40 - INFO - [0481] 🎉 CNPJ 02203159000481 concluído!
+2025-12-10 01:23:40 - INFO - [0481]    Sucesso: 1/1
+2025-12-10 01:23:40 - INFO - [0481]    Falhas: 0/1
+2025-12-10 01:23:40 - INFO - [0481]    1 aba(s) abertas no browser
+2025-12-10 01:23:40 - INFO - [0481] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:40 - INFO -    ✅ CNPJ 02203159000481 | Protocolo 20240731-145781: sucesso
+2025-12-10 01:23:40 - INFO - [0481] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:40 - INFO - [0481] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:40 - INFO - [0481] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:40 - INFO - [0139] ✅ Modal aberto
+2025-12-10 01:23:40 - INFO - [0425] ✅ Modal aberto
+2025-12-10 01:23:40 - INFO - [0139] ✅ Modal aberto
+2025-12-10 01:23:40 - INFO - [0425] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:40 - INFO - [0481] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:40 - INFO - [0481] ✅ Protocolo preenchido
+2025-12-10 01:23:40 - INFO - [0139] ✅ Rolagem concluída
+2025-12-10 01:23:40 - INFO - [0139] 📊 Extraindo histórico...
+2025-12-10 01:23:40 - INFO - [0263] ✅ Modal aberto
+2025-12-10 01:23:40 - INFO - [0263] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 2.0s)
+2025-12-10 01:23:40 - INFO - [0263] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:40 - INFO - [0263] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:40 - INFO - [0263] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:40 - INFO - [0263] ✅ Modal aberto
+2025-12-10 01:23:40 - INFO - [0139] ✅ 2 registros extraídos
+2025-12-10 01:23:40 - INFO - [0139] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_02203159000139_20250923-184392.csv
+2025-12-10 01:23:40 - INFO - [0139] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:40 - INFO - [0139] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:40 - INFO - [0139] ✅ Protocolo 20250923-184392 concluído com sucesso!
+2025-12-10 01:23:40 - INFO - [0139] 
+2025-12-10 01:23:40 - INFO - [0139] 🎉 CNPJ 02203159000139 concluído!
+2025-12-10 01:23:40 - INFO - [0139]    Sucesso: 1/1
+2025-12-10 01:23:40 - INFO - [0139]    Falhas: 0/1
+2025-12-10 01:23:40 - INFO - [0139]    1 aba(s) abertas no browser
+2025-12-10 01:23:40 - INFO - [0139] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:40 - INFO -    ✅ CNPJ 02203159000139 | Protocolo 20250923-184392: sucesso
+2025-12-10 01:23:41 - INFO - [0481] ✅ Modal aberto
+2025-12-10 01:23:41 - INFO - [0425] ✅ Rolagem concluída
+2025-12-10 01:23:41 - INFO - [0425] 📊 Extraindo histórico...
+2025-12-10 01:23:41 - INFO - [0263] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:41 - INFO - [0481] ✅ Rolagem concluída
+2025-12-10 01:23:41 - INFO - [0481] 📊 Extraindo histórico...
+2025-12-10 01:23:41 - INFO - [0425] ✅ 4 registros extraídos
+2025-12-10 01:23:41 - INFO - [0425] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000425_20250130-28086.csv
+2025-12-10 01:23:41 - INFO - [0425] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:41 - INFO - [0425] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:41 - INFO - [0425] ✅ Protocolo 20250130-28086 concluído com sucesso!
+2025-12-10 01:23:41 - INFO - [0425] 
+2025-12-10 01:23:41 - INFO - [0425] 🎉 CNPJ 04122142000425 concluído!
+2025-12-10 01:23:41 - INFO - [0425]    Sucesso: 1/1
+2025-12-10 01:23:41 - INFO - [0425]    Falhas: 0/1
+2025-12-10 01:23:41 - INFO - [0425]    1 aba(s) abertas no browser
+2025-12-10 01:23:41 - INFO - [0425] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:41 - INFO -    ✅ CNPJ 04122142000425 | Protocolo 20250130-28086: sucesso
+2025-12-10 01:23:41 - INFO - [0139] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:41 - INFO - [0481] ✅ 4 registros extraídos
+2025-12-10 01:23:41 - INFO - [0481] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_02203159000481_20240930-185394.csv
+2025-12-10 01:23:41 - INFO - [0481] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:41 - INFO - [0481] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:41 - INFO - [0481] ✅ Protocolo 20240930-185394 concluído com sucesso!
+2025-12-10 01:23:41 - INFO - [0481] 
+2025-12-10 01:23:41 - INFO - [0481] 🎉 CNPJ 02203159000481 concluído!
+2025-12-10 01:23:41 - INFO - [0481]    Sucesso: 1/1
+2025-12-10 01:23:41 - INFO - [0481]    Falhas: 0/1
+2025-12-10 01:23:41 - INFO - [0481]    1 aba(s) abertas no browser
+2025-12-10 01:23:41 - INFO - [0481] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:41 - INFO -    ✅ CNPJ 02203159000481 | Protocolo 20240930-185394: sucesso
+2025-12-10 01:23:41 - INFO - [0263] ✅ Modal aberto
+2025-12-10 01:23:41 - INFO - [0182] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:41 - INFO - [0263] ✅ Rolagem concluída
+2025-12-10 01:23:41 - INFO - [0263] 📊 Extraindo histórico...
+2025-12-10 01:23:41 - INFO - [0139] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:41 - INFO - [0139] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:41 - INFO - [0425] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:41 - INFO - [0263] ✅ 3 registros extraídos
+2025-12-10 01:23:41 - INFO - [0263] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000263_20240731-145798.csv
+2025-12-10 01:23:41 - INFO - [0263] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:41 - INFO - [0263] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:41 - INFO - [0263] ✅ Protocolo 20240731-145798 concluído com sucesso!
+2025-12-10 01:23:41 - INFO - [0263] 
+2025-12-10 01:23:41 - INFO - [0263] 🎉 CNPJ 04122142000263 concluído!
+2025-12-10 01:23:41 - INFO - [0263]    Sucesso: 1/1
+2025-12-10 01:23:41 - INFO - [0263]    Falhas: 0/1
+2025-12-10 01:23:41 - INFO - [0263]    1 aba(s) abertas no browser
+2025-12-10 01:23:41 - INFO - [0263] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:41 - INFO -    ✅ CNPJ 04122142000263 | Protocolo 20240731-145798: sucesso
+2025-12-10 01:23:41 - INFO - [0481] Selecionando CNPJ...
+2025-12-10 01:23:41 - INFO - [0263] ✅ Rolagem concluída
+2025-12-10 01:23:41 - INFO - [0263] 📊 Extraindo histórico...
+2025-12-10 01:23:41 - INFO - [0139] ✅ Rolagem concluída
+2025-12-10 01:23:41 - INFO - [0139] 📊 Extraindo histórico...
+2025-12-10 01:23:41 - INFO - [0263] ✅ 2 registros extraídos
+2025-12-10 01:23:41 - INFO - [0263] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000263_20251024-204368.csv
+2025-12-10 01:23:41 - INFO - [0263] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:41 - INFO - [0263] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:41 - INFO - [0263] ✅ Protocolo 20251024-204368 concluído com sucesso!
+2025-12-10 01:23:41 - INFO - [0263] 
+2025-12-10 01:23:41 - INFO - [0263] 🎉 CNPJ 04122142000263 concluído!
+2025-12-10 01:23:41 - INFO - [0263]    Sucesso: 1/1
+2025-12-10 01:23:41 - INFO - [0263]    Falhas: 0/1
+2025-12-10 01:23:41 - INFO - [0263]    1 aba(s) abertas no browser
+2025-12-10 01:23:41 - INFO - [0263] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:41 - INFO -    ✅ CNPJ 04122142000263 | Protocolo 20251024-204368: sucesso
+2025-12-10 01:23:41 - INFO - [0263] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:41 - INFO - [0139] ✅ 4 registros extraídos
+2025-12-10 01:23:41 - INFO - [0139] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_02203159000139_20240731-145785.csv
+2025-12-10 01:23:41 - INFO - [0139] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:41 - INFO - [0139] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:41 - INFO - [0139] ✅ Protocolo 20240731-145785 concluído com sucesso!
+2025-12-10 01:23:41 - INFO - [0139] 
+2025-12-10 01:23:41 - INFO - [0139] 🎉 CNPJ 02203159000139 concluído!
+2025-12-10 01:23:41 - INFO - [0139]    Sucesso: 1/1
+2025-12-10 01:23:41 - INFO - [0139]    Falhas: 0/1
+2025-12-10 01:23:41 - INFO - [0139]    1 aba(s) abertas no browser
+2025-12-10 01:23:41 - INFO - [0139] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:41 - INFO -    ✅ CNPJ 02203159000139 | Protocolo 20240731-145785: sucesso
+2025-12-10 01:23:41 - INFO - [0182] ✅ Rolagem concluída
+2025-12-10 01:23:41 - INFO - [0182] 📊 Extraindo histórico...
+2025-12-10 01:23:41 - INFO - [0263] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:42 - INFO - [0139] ✅ Rolagem concluída
+2025-12-10 01:23:42 - INFO - [0139] 📊 Extraindo histórico...
+2025-12-10 01:23:42 - INFO - [0139] ✅ Rolagem concluída
+2025-12-10 01:23:42 - INFO - [0425] ✅ Rolagem concluída
+2025-12-10 01:23:42 - INFO - [0139] 📊 Extraindo histórico...
+2025-12-10 01:23:42 - INFO - [0425] 📊 Extraindo histórico...
+2025-12-10 01:23:42 - INFO - [0481] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:42 - INFO - [0182] ✅ 4 registros extraídos
+2025-12-10 01:23:42 - INFO - [0182] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000182_20240829-165422.csv
+2025-12-10 01:23:42 - INFO - [0182] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:42 - INFO - [0182] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:42 - INFO - [0182] ✅ Protocolo 20240829-165422 concluído com sucesso!
+2025-12-10 01:23:42 - INFO - [0182] 
+2025-12-10 01:23:42 - INFO - [0182] 🎉 CNPJ 04122142000182 concluído!
+2025-12-10 01:23:42 - INFO - [0182]    Sucesso: 1/1
+2025-12-10 01:23:42 - INFO - [0182]    Falhas: 0/1
+2025-12-10 01:23:42 - INFO - [0182]    1 aba(s) abertas no browser
+2025-12-10 01:23:42 - INFO - [0182] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:42 - INFO -    ✅ CNPJ 04122142000182 | Protocolo 20240829-165422: sucesso
+2025-12-10 01:23:42 - INFO - [0139] ✅ 2 registros extraídos
+2025-12-10 01:23:42 - INFO - [0139] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_02203159000139_20251024-204308.csv
+2025-12-10 01:23:42 - INFO - [0139] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:42 - INFO - [0139] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:42 - INFO - [0139] ✅ Protocolo 20251024-204308 concluído com sucesso!
+2025-12-10 01:23:42 - INFO - [0139] 
+2025-12-10 01:23:42 - INFO - [0139] 🎉 CNPJ 02203159000139 concluído!
+2025-12-10 01:23:42 - INFO - [0139]    Sucesso: 1/1
+2025-12-10 01:23:42 - INFO - [0139]    Falhas: 0/1
+2025-12-10 01:23:42 - INFO - [0139]    1 aba(s) abertas no browser
+2025-12-10 01:23:42 - INFO - [0139] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:42 - INFO -    ✅ CNPJ 02203159000139 | Protocolo 20251024-204308: sucesso
+2025-12-10 01:23:42 - INFO - [0425] ✅ 2 registros extraídos
+2025-12-10 01:23:42 - INFO - [0425] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000425_20251024-204391.csv
+2025-12-10 01:23:42 - INFO - [0425] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:42 - INFO - [0425] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:42 - INFO - [0425] ✅ Protocolo 20251024-204391 concluído com sucesso!
+2025-12-10 01:23:42 - INFO - [0425] 
+2025-12-10 01:23:42 - INFO - [0425] 🎉 CNPJ 04122142000425 concluído!
+2025-12-10 01:23:42 - INFO - [0425]    Sucesso: 1/1
+2025-12-10 01:23:42 - INFO - [0425]    Falhas: 0/1
+2025-12-10 01:23:42 - INFO - [0425]    1 aba(s) abertas no browser
+2025-12-10 01:23:42 - INFO - [0425] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:42 - INFO -    ✅ CNPJ 04122142000425 | Protocolo 20251024-204391: sucesso
+2025-12-10 01:23:42 - INFO - [0139] ✅ 4 registros extraídos
+2025-12-10 01:23:42 - INFO - [0139] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_02203159000139_20240829-165409.csv
+2025-12-10 01:23:42 - INFO - [0139] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:42 - INFO - [0139] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:42 - INFO - [0139] ✅ Protocolo 20240829-165409 concluído com sucesso!
+2025-12-10 01:23:42 - INFO - [0139] 
+2025-12-10 01:23:42 - INFO - [0139] 🎉 CNPJ 02203159000139 concluído!
+2025-12-10 01:23:42 - INFO - [0139]    Sucesso: 1/1
+2025-12-10 01:23:42 - INFO - [0139]    Falhas: 0/1
+2025-12-10 01:23:42 - INFO - [0139]    1 aba(s) abertas no browser
+2025-12-10 01:23:42 - INFO - [0139] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:42 - INFO -    ✅ CNPJ 02203159000139 | Protocolo 20240829-165409: sucesso
+2025-12-10 01:23:42 - INFO - [0481] ✅ CNPJ selecionado
+2025-12-10 01:23:42 - INFO - [0263] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:42 - INFO - [0263] ✅ Rolagem concluída
+2025-12-10 01:23:42 - INFO - [0263] 📊 Extraindo histórico...
+2025-12-10 01:23:42 - INFO - [0263] ✅ Rolagem concluída
+2025-12-10 01:23:42 - INFO - [0263] 📊 Extraindo histórico...
+2025-12-10 01:23:42 - INFO - [0263] ✅ 2 registros extraídos
+2025-12-10 01:23:42 - INFO - [0263] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000263_20251024-204355.csv
+2025-12-10 01:23:42 - INFO - [0263] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:42 - INFO - [0263] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:42 - INFO - [0263] ✅ Protocolo 20251024-204355 concluído com sucesso!
+2025-12-10 01:23:42 - INFO - [0263] 
+2025-12-10 01:23:42 - INFO - [0263] 🎉 CNPJ 04122142000263 concluído!
+2025-12-10 01:23:42 - INFO - [0263]    Sucesso: 1/1
+2025-12-10 01:23:42 - INFO - [0263]    Falhas: 0/1
+2025-12-10 01:23:42 - INFO - [0263]    1 aba(s) abertas no browser
+2025-12-10 01:23:42 - INFO - [0263] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:42 - INFO -    ✅ CNPJ 04122142000263 | Protocolo 20251024-204355: sucesso
+2025-12-10 01:23:42 - INFO - [0481] ✅ Rolagem concluída
+2025-12-10 01:23:42 - INFO - [0481] 📊 Extraindo histórico...
+2025-12-10 01:23:42 - INFO - [0263] ✅ 2 registros extraídos
+2025-12-10 01:23:42 - INFO - [0263] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000263_20251024-204361.csv
+2025-12-10 01:23:42 - INFO - [0263] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:42 - INFO - [0263] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:42 - INFO - [0263] ✅ Protocolo 20251024-204361 concluído com sucesso!
+2025-12-10 01:23:42 - INFO - [0263] 
+2025-12-10 01:23:42 - INFO - [0263] 🎉 CNPJ 04122142000263 concluído!
+2025-12-10 01:23:42 - INFO - [0263]    Sucesso: 1/1
+2025-12-10 01:23:42 - INFO - [0263]    Falhas: 0/1
+2025-12-10 01:23:42 - INFO - [0263]    1 aba(s) abertas no browser
+2025-12-10 01:23:42 - INFO - [0263] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:42 - INFO -    ✅ CNPJ 04122142000263 | Protocolo 20251024-204361: sucesso
+2025-12-10 01:23:42 - INFO - [0481] ✅ 4 registros extraídos
+2025-12-10 01:23:42 - INFO - [0481] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_02203159000481_20240702-128093.csv
+2025-12-10 01:23:42 - INFO - [0481] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:42 - INFO - [0481] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:42 - INFO - [0481] ✅ Protocolo 20240702-128093 concluído com sucesso!
+2025-12-10 01:23:42 - INFO - [0481] 
+2025-12-10 01:23:42 - INFO - [0481] 🎉 CNPJ 02203159000481 concluído!
+2025-12-10 01:23:42 - INFO - [0481]    Sucesso: 1/1
+2025-12-10 01:23:42 - INFO - [0481]    Falhas: 0/1
+2025-12-10 01:23:42 - INFO - [0481]    1 aba(s) abertas no browser
+2025-12-10 01:23:42 - INFO - [0481] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:42 - INFO -    ✅ CNPJ 02203159000481 | Protocolo 20240702-128093: sucesso
+2025-12-10 01:23:42 - INFO - [0481] 📝 Usando CNPJ original: 02203159000481
+2025-12-10 01:23:42 - INFO - [0263] ✅ Rolagem concluída
+2025-12-10 01:23:42 - INFO - [0263] 📊 Extraindo histórico...
+2025-12-10 01:23:43 - INFO - [0425]    Ainda aguardando... (10s decorridos)
+2025-12-10 01:23:43 - INFO - [0263] ✅ 4 registros extraídos
+2025-12-10 01:23:43 - INFO - [0263] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000263_20250130-28067.csv
+2025-12-10 01:23:43 - INFO - [0263] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:43 - INFO - [0263] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:43 - INFO - [0263] ✅ Protocolo 20250130-28067 concluído com sucesso!
+2025-12-10 01:23:43 - INFO - [0263] 
+2025-12-10 01:23:43 - INFO - [0263] 🎉 CNPJ 04122142000263 concluído!
+2025-12-10 01:23:43 - INFO - [0263]    Sucesso: 1/1
+2025-12-10 01:23:43 - INFO - [0263]    Falhas: 0/1
+2025-12-10 01:23:43 - INFO - [0263]    1 aba(s) abertas no browser
+2025-12-10 01:23:43 - INFO - [0263] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:43 - INFO -    ✅ CNPJ 04122142000263 | Protocolo 20250130-28067: sucesso
+2025-12-10 01:23:43 - INFO - [0425]    Ainda aguardando... (10s decorridos)
+2025-12-10 01:23:43 - INFO - [0263]    Ainda aguardando... (10s decorridos)
+2025-12-10 01:23:43 - INFO - [0139]    Ainda aguardando... (10s decorridos)
+2025-12-10 01:23:43 - INFO - [0481] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:44 - INFO - [0481] Clicando em Consultar...
+2025-12-10 01:23:45 - INFO - [0481] Aguardando resultados...
+2025-12-10 01:23:45 - INFO - [0481] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:46 - INFO - [0481] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:46 - INFO - [0481] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:46 - INFO - [0481] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:46 - INFO - [0481] ✅ Modal aberto
+2025-12-10 01:23:47 - INFO - [0481] 📜 Rolando até o final do histórico...
+2025-12-10 01:23:48 - INFO - [0481] ✅ Rolagem concluída
+2025-12-10 01:23:48 - INFO - [0481] 📊 Extraindo histórico...
+2025-12-10 01:23:48 - INFO - [0481] ✅ 4 registros extraídos
+2025-12-10 01:23:48 - INFO - [0481] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_02203159000481_20240829-165420.csv
+2025-12-10 01:23:48 - INFO - [0481] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:23:48 - INFO - [0481] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:23:48 - INFO - [0481] ✅ Protocolo 20240829-165420 concluído com sucesso!
+2025-12-10 01:23:48 - INFO - [0481] 
+2025-12-10 01:23:48 - INFO - [0481] 🎉 CNPJ 02203159000481 concluído!
+2025-12-10 01:23:48 - INFO - [0481]    Sucesso: 1/1
+2025-12-10 01:23:48 - INFO - [0481]    Falhas: 0/1
+2025-12-10 01:23:48 - INFO - [0481]    1 aba(s) abertas no browser
+2025-12-10 01:23:48 - INFO - [0481] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:23:48 - INFO -    ✅ CNPJ 02203159000481 | Protocolo 20240829-165420: sucesso
+2025-12-10 01:23:51 - INFO - [0263] ✅ CAPTCHA resolvido! (levou 18.1s, 37 verificações)
+2025-12-10 01:23:51 - INFO - [0263] Preenchendo campo de protocolo...
+2025-12-10 01:23:53 - INFO - [0425]    Ainda aguardando... (20s decorridos)
+2025-12-10 01:23:53 - INFO - [0263] ✅ Protocolo preenchido
+2025-12-10 01:23:53 - INFO - [0425]    Ainda aguardando... (20s decorridos)
+2025-12-10 01:23:53 - INFO - [0139]    Ainda aguardando... (20s decorridos)
+2025-12-10 01:23:54 - INFO - [0263] Selecionando CNPJ...
+2025-12-10 01:23:54 - INFO - [0263] ✅ CNPJ selecionado
+2025-12-10 01:23:55 - INFO - [0263] 📝 Usando CNPJ original: 04122142000263
+2025-12-10 01:23:56 - INFO - [0263] ✅ CNPJ preenchido (original)
+2025-12-10 01:23:57 - INFO - [0263] Clicando em Consultar...
+2025-12-10 01:23:57 - INFO - [0263] Aguardando resultados...
+2025-12-10 01:23:57 - INFO - [0263] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:23:58 - INFO - [0263] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:23:58 - INFO - [0263] ✅ Formulário enviado com sucesso!
+2025-12-10 01:23:58 - INFO - [0263] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:23:59 - INFO - [0263] ✅ Modal aberto
+2025-12-10 01:24:00 - INFO - [0263] 📜 Rolando até o final do histórico...
+2025-12-10 01:24:00 - INFO - [0263] ✅ Rolagem concluída
+2025-12-10 01:24:00 - INFO - [0263] 📊 Extraindo histórico...
+2025-12-10 01:24:00 - INFO - [0263] ✅ 4 registros extraídos
+2025-12-10 01:24:00 - INFO - [0263] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000263_20240930-185407.csv
+2025-12-10 01:24:00 - INFO - [0263] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:24:00 - INFO - [0263] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:24:00 - INFO - [0263] ✅ Protocolo 20240930-185407 concluído com sucesso!
+2025-12-10 01:24:00 - INFO - [0263] 
+2025-12-10 01:24:00 - INFO - [0263] 🎉 CNPJ 04122142000263 concluído!
+2025-12-10 01:24:00 - INFO - [0263]    Sucesso: 1/1
+2025-12-10 01:24:00 - INFO - [0263]    Falhas: 0/1
+2025-12-10 01:24:00 - INFO - [0263]    1 aba(s) abertas no browser
+2025-12-10 01:24:00 - INFO - [0263] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:24:00 - INFO -    ✅ CNPJ 04122142000263 | Protocolo 20240930-185407: sucesso
+2025-12-10 01:24:02 - INFO - [0425] ✅ CAPTCHA resolvido! (levou 29.2s, 59 verificações)
+2025-12-10 01:24:02 - INFO - [0425] Preenchendo campo de protocolo...
+2025-12-10 01:24:02 - INFO - [0139] ✅ CAPTCHA resolvido! (levou 29.4s, 59 verificações)
+2025-12-10 01:24:02 - INFO - [0139] Preenchendo campo de protocolo...
+2025-12-10 01:24:03 - INFO - [0425]    Ainda aguardando... (30s decorridos)
+2025-12-10 01:24:03 - INFO - [0425] ❌ Timeout aguardando CAPTCHA
+2025-12-10 01:24:03 - INFO - [0425] ⚠️ CAPTCHA não resolveu no tempo esperado
+2025-12-10 01:24:03 - INFO - [0425] 🔄 Aguardando 5.5s antes de recarregar...
+2025-12-10 01:24:04 - INFO - [0425] ✅ Protocolo preenchido
+2025-12-10 01:24:04 - INFO - [0139] ✅ Protocolo preenchido
+2025-12-10 01:24:04 - INFO - [0425] Selecionando CNPJ...
+2025-12-10 01:24:04 - INFO - [0139] Selecionando CNPJ...
+2025-12-10 01:24:05 - INFO - [0425] ✅ CNPJ selecionado
+2025-12-10 01:24:05 - INFO - [0139] ✅ CNPJ selecionado
+2025-12-10 01:24:05 - INFO - [0425] 📝 Usando CNPJ original: 04122142000425
+2025-12-10 01:24:06 - INFO - [0139] 📝 Usando CNPJ original: 02203159000139
+2025-12-10 01:24:07 - INFO - [0425] ✅ CNPJ preenchido (original)
+2025-12-10 01:24:07 - INFO - [0139] ✅ CNPJ preenchido (original)
+2025-12-10 01:24:07 - INFO - [0425] Clicando em Consultar...
+2025-12-10 01:24:08 - INFO - [0425] Aguardando resultados...
+2025-12-10 01:24:08 - INFO - [0425] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:24:08 - INFO - [0139] Clicando em Consultar...
+2025-12-10 01:24:09 - INFO - [0139] Aguardando resultados...
+2025-12-10 01:24:09 - INFO - [0139] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:24:09 - INFO - [0425] Recarregando página...
+2025-12-10 01:24:09 - INFO - [0425] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:24:09 - INFO - [0425] ✅ Formulário enviado com sucesso!
+2025-12-10 01:24:09 - INFO - [0425] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:24:09 - INFO - [0425] ✅ Modal aberto
+2025-12-10 01:24:10 - INFO - [0139] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:24:10 - INFO - [0139] ✅ Formulário enviado com sucesso!
+2025-12-10 01:24:10 - INFO - [0139] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:24:10 - INFO - [0139] ✅ Modal aberto
+2025-12-10 01:24:10 - INFO - [0425] 📜 Rolando até o final do histórico...
+2025-12-10 01:24:11 - INFO - [0425] 📝 Tentativa 2/5
+2025-12-10 01:24:11 - INFO - [0425] Aguardando página carregar...
+2025-12-10 01:24:11 - INFO - [0425] ✅ Rolagem concluída
+2025-12-10 01:24:11 - INFO - [0425] 📊 Extraindo histórico...
+2025-12-10 01:24:11 - INFO - [0425] ✅ 3 registros extraídos
+2025-12-10 01:24:11 - INFO - [0425] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000425_20240930-185416.csv
+2025-12-10 01:24:11 - INFO - [0425] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:24:11 - INFO - [0425] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:24:11 - INFO - [0425] ✅ Protocolo 20240930-185416 concluído com sucesso!
+2025-12-10 01:24:11 - INFO - [0425] 
+2025-12-10 01:24:11 - INFO - [0425] 🎉 CNPJ 04122142000425 concluído!
+2025-12-10 01:24:11 - INFO - [0425]    Sucesso: 1/1
+2025-12-10 01:24:11 - INFO - [0425]    Falhas: 0/1
+2025-12-10 01:24:11 - INFO - [0425]    1 aba(s) abertas no browser
+2025-12-10 01:24:11 - INFO - [0425] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:24:11 - INFO -    ✅ CNPJ 04122142000425 | Protocolo 20240930-185416: sucesso
+2025-12-10 01:24:11 - INFO - [0139] 📜 Rolando até o final do histórico...
+2025-12-10 01:24:12 - INFO - [0139] ✅ Rolagem concluída
+2025-12-10 01:24:12 - INFO - [0139] 📊 Extraindo histórico...
+2025-12-10 01:24:12 - INFO - [0139] ✅ 4 registros extraídos
+2025-12-10 01:24:12 - INFO - [0139] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_02203159000139_20240930-185389.csv
+2025-12-10 01:24:12 - INFO - [0139] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:24:12 - INFO - [0139] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:24:12 - INFO - [0139] ✅ Protocolo 20240930-185389 concluído com sucesso!
+2025-12-10 01:24:12 - INFO - [0139] 
+2025-12-10 01:24:12 - INFO - [0139] 🎉 CNPJ 02203159000139 concluído!
+2025-12-10 01:24:12 - INFO - [0139]    Sucesso: 1/1
+2025-12-10 01:24:12 - INFO - [0139]    Falhas: 0/1
+2025-12-10 01:24:12 - INFO - [0139]    1 aba(s) abertas no browser
+2025-12-10 01:24:12 - INFO - [0139] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:24:12 - INFO -    ✅ CNPJ 02203159000139 | Protocolo 20240930-185389: sucesso
+2025-12-10 01:24:13 - INFO - [0425] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:24:13 - INFO - [0425]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:24:22 - INFO - [0425]    Ainda aguardando... (10s decorridos)
+2025-12-10 01:24:32 - INFO - [0425]    Ainda aguardando... (20s decorridos)
+2025-12-10 01:24:36 - INFO - [0425] ✅ CAPTCHA resolvido! (levou 23.7s, 48 verificações)
+2025-12-10 01:24:36 - INFO - [0425] Preenchendo campo de protocolo...
+2025-12-10 01:24:38 - INFO - [0425] ✅ Protocolo preenchido
+2025-12-10 01:24:39 - INFO - [0425] Selecionando CNPJ...
+2025-12-10 01:24:39 - INFO - [0425] ✅ CNPJ selecionado
+2025-12-10 01:24:40 - INFO - [0425] 📝 Usando CNPJ original: 04122142000425
+2025-12-10 01:24:41 - INFO - [0425] ✅ CNPJ preenchido (original)
+2025-12-10 01:24:42 - INFO - [0425] Clicando em Consultar...
+2025-12-10 01:24:42 - INFO - [0425] Aguardando resultados...
+2025-12-10 01:24:42 - INFO - [0425] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:24:43 - INFO - [0425] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:24:43 - INFO - [0425] ✅ Formulário enviado com sucesso!
+2025-12-10 01:24:43 - INFO - [0425] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:24:44 - INFO - [0425] ✅ Modal aberto
+2025-12-10 01:24:45 - INFO - [0425] 📜 Rolando até o final do histórico...
+2025-12-10 01:24:45 - INFO - [0425] ✅ Rolagem concluída
+2025-12-10 01:24:45 - INFO - [0425] 📊 Extraindo histórico...
+2025-12-10 01:24:46 - INFO - [0425] ✅ 4 registros extraídos
+2025-12-10 01:24:46 - INFO - [0425] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000425_20240731-145805.csv
+2025-12-10 01:24:46 - INFO - [0425] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:24:46 - INFO - [0425] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:24:46 - INFO - [0425] ✅ Protocolo 20240731-145805 concluído com sucesso!
+2025-12-10 01:24:46 - INFO - [0425] 
+2025-12-10 01:24:46 - INFO - [0425] 🎉 CNPJ 04122142000425 concluído!
+2025-12-10 01:24:46 - INFO - [0425]    Sucesso: 1/1
+2025-12-10 01:24:46 - INFO - [0425]    Falhas: 0/1
+2025-12-10 01:24:46 - INFO - [0425]    1 aba(s) abertas no browser
+2025-12-10 01:24:46 - INFO - [0425] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:24:46 - INFO -    ✅ CNPJ 04122142000425 | Protocolo 20240731-145805: sucesso
+2025-12-10 01:24:46 - INFO -    [31] CNPJ: 04122142000425 | Protocolo: 20251024-204396 → Grid (0,0)
+2025-12-10 01:24:46 - INFO -    [32] CNPJ: 04122142000425 | Protocolo: 20251024-204402 → Grid (0,1)
+2025-12-10 01:24:46 - INFO - [0425] Iniciando navegador Chrome...
+2025-12-10 01:24:46 - INFO - [0425] Iniciando navegador Chrome...
+2025-12-10 01:24:46 - INFO - [0425] Browser posicionado em grid (0,0): 0,0 (1256x675)
+2025-12-10 01:24:46 - INFO - [0425] 📡 Testando carregamento inicial...
+2025-12-10 01:24:47 - INFO - [0425] Browser posicionado em grid (0,1): 1256,0 (1256x675)
+2025-12-10 01:24:47 - INFO - [0425] 📡 Testando carregamento inicial...
+2025-12-10 01:24:49 - INFO - [0425] ✅ Página carregada com sucesso
+2025-12-10 01:24:49 - INFO - [0425] ✅ Navegador configurado e testado!
+2025-12-10 01:24:49 - INFO - [0425] 🌐 Browser criado para CNPJ 04122142000425
+2025-12-10 01:24:49 - INFO - [0425] 📋 1 protocolo(s) para processar
+2025-12-10 01:24:49 - INFO - [0425] 
+2025-12-10 01:24:49 - INFO - [0425] [Aba 1/1] Protocolo: 20251024-204396
+2025-12-10 01:24:49 - INFO - [0425] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:24:49 - INFO - [0425] ✅ Página carregada com sucesso
+2025-12-10 01:24:49 - INFO - [0425] ✅ Navegador configurado e testado!
+2025-12-10 01:24:49 - INFO - [0425] 🌐 Browser criado para CNPJ 04122142000425
+2025-12-10 01:24:49 - INFO - [0425] 📋 1 protocolo(s) para processar
+2025-12-10 01:24:49 - INFO - [0425] 
+2025-12-10 01:24:49 - INFO - [0425] [Aba 1/1] Protocolo: 20251024-204402
+2025-12-10 01:24:49 - INFO - [0425] 🌐 Acessando https://www2.agencianet.fazenda.df.gov.br/Atendimento/SAC#/Consultar...
+2025-12-10 01:24:51 - INFO - [0425] Preenchendo formulário para protocolo 20251024-204396...
+2025-12-10 01:24:51 - INFO - [0425] 📝 Tentativa 1/5
+2025-12-10 01:24:51 - INFO - [0425] Aguardando página carregar...
+2025-12-10 01:24:51 - INFO - [0425] Preenchendo formulário para protocolo 20251024-204402...
+2025-12-10 01:24:51 - INFO - [0425] 📝 Tentativa 1/5
+2025-12-10 01:24:51 - INFO - [0425] Aguardando página carregar...
+2025-12-10 01:24:53 - INFO - [0425] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:24:53 - INFO - [0425]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:24:53 - INFO - [0425] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:24:53 - INFO - [0425] Preenchendo campo de protocolo...
+2025-12-10 01:24:53 - INFO - [0425] ⏳ Aguardando resolução do CAPTCHA...
+2025-12-10 01:24:53 - INFO - [0425]    (Geralmente resolve automaticamente em 2-5 segundos)
+2025-12-10 01:24:53 - INFO - [0425] ✅ CAPTCHA resolvido! (levou 0.0s, 1 verificações)
+2025-12-10 01:24:53 - INFO - [0425] Preenchendo campo de protocolo...
+2025-12-10 01:24:54 - INFO - [0425] ✅ Protocolo preenchido
+2025-12-10 01:24:55 - INFO - [0425] ✅ Protocolo preenchido
+2025-12-10 01:24:55 - INFO - [0425] Selecionando CNPJ...
+2025-12-10 01:24:55 - INFO - [0425] ✅ CNPJ selecionado
+2025-12-10 01:24:55 - INFO - [0425] Selecionando CNPJ...
+2025-12-10 01:24:56 - INFO - [0425] ✅ CNPJ selecionado
+2025-12-10 01:24:56 - INFO - [0425] 📝 Usando CNPJ original: 04122142000425
+2025-12-10 01:24:57 - INFO - [0425] 📝 Usando CNPJ original: 04122142000425
+2025-12-10 01:24:57 - INFO - [0425] ✅ CNPJ preenchido (original)
+2025-12-10 01:24:58 - INFO - [0425] ✅ CNPJ preenchido (original)
+2025-12-10 01:24:58 - INFO - [0425] Clicando em Consultar...
+2025-12-10 01:24:58 - INFO - [0425] Clicando em Consultar...
+2025-12-10 01:24:59 - INFO - [0425] Aguardando resultados...
+2025-12-10 01:24:59 - INFO - [0425] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:24:59 - INFO - [0425] Aguardando resultados...
+2025-12-10 01:24:59 - INFO - [0425] ⏳ Aguardando página de resultados carregar completamente...
+2025-12-10 01:25:00 - INFO - [0425] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:25:00 - INFO - [0425] ✅ Formulário enviado com sucesso!
+2025-12-10 01:25:00 - INFO - [0425] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:25:00 - INFO - [0425] ✅ Página de resultados carregada! Botão 'Histórico Completo' encontrado (levou 1.0s)
+2025-12-10 01:25:00 - INFO - [0425] ✅ Formulário enviado com sucesso!
+2025-12-10 01:25:00 - INFO - [0425] 📋 Abrindo 'Histórico Completo'...
+2025-12-10 01:25:00 - INFO - [0425] ✅ Modal aberto
+2025-12-10 01:25:00 - INFO - [0425] ✅ Modal aberto
+2025-12-10 01:25:01 - INFO - [0425] 📜 Rolando até o final do histórico...
+2025-12-10 01:25:01 - INFO - [0425] 📜 Rolando até o final do histórico...
+2025-12-10 01:25:02 - INFO - [0425] ✅ Rolagem concluída
+2025-12-10 01:25:02 - INFO - [0425] 📊 Extraindo histórico...
+2025-12-10 01:25:02 - INFO - [0425] ✅ 2 registros extraídos
+2025-12-10 01:25:02 - INFO - [0425] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000425_20251024-204396.csv
+2025-12-10 01:25:02 - INFO - [0425] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:25:02 - INFO - [0425] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:25:02 - INFO - [0425] ✅ Protocolo 20251024-204396 concluído com sucesso!
+2025-12-10 01:25:02 - INFO - [0425] 
+2025-12-10 01:25:02 - INFO - [0425] 🎉 CNPJ 04122142000425 concluído!
+2025-12-10 01:25:02 - INFO - [0425]    Sucesso: 1/1
+2025-12-10 01:25:02 - INFO - [0425]    Falhas: 0/1
+2025-12-10 01:25:02 - INFO - [0425]    1 aba(s) abertas no browser
+2025-12-10 01:25:02 - INFO - [0425] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:25:02 - INFO -    ✅ CNPJ 04122142000425 | Protocolo 20251024-204396: sucesso
+2025-12-10 01:25:02 - INFO - [0425] ✅ Rolagem concluída
+2025-12-10 01:25:02 - INFO - [0425] 📊 Extraindo histórico...
+2025-12-10 01:25:02 - INFO - [0425] ✅ 2 registros extraídos
+2025-12-10 01:25:02 - INFO - [0425] ✅ Histórico salvo: execucoes/premier_20251210_012312/historico/historico_completo_04122142000425_20251024-204402.csv
+2025-12-10 01:25:02 - INFO - [0425] 📝 Modal 'Histórico Completo' permanece aberto para inspeção
+2025-12-10 01:25:02 - INFO - [0425] 📥 Download de anexos desabilitado (toggle OFF)
+2025-12-10 01:25:02 - INFO - [0425] ✅ Protocolo 20251024-204402 concluído com sucesso!
+2025-12-10 01:25:02 - INFO - [0425] 
+2025-12-10 01:25:02 - INFO - [0425] 🎉 CNPJ 04122142000425 concluído!
+2025-12-10 01:25:02 - INFO - [0425]    Sucesso: 1/1
+2025-12-10 01:25:02 - INFO - [0425]    Falhas: 0/1
+2025-12-10 01:25:02 - INFO - [0425]    1 aba(s) abertas no browser
+2025-12-10 01:25:02 - INFO - [0425] ⚠️ Navegador permanecerá aberto para inspeção
+2025-12-10 01:25:02 - INFO -    ✅ CNPJ 04122142000425 | Protocolo 20251024-204402: sucesso
+2025-12-10 01:25:02 - INFO - 🎉 Processamento completo!
+2025-12-10 01:25:02 - INFO -    Total: 32 | Sucesso: 32 | Falhas: 0
+2025-12-10 01:25:02 - INFO - 
+2025-12-10 01:25:02 - INFO - 💡 Navegadores permanecem abertos para inspeção
+2025-12-10 01:25:02 - INFO -    Feche as janelas do Chrome manualmente quando terminar
